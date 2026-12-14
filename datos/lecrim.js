@@ -2,49 +2,49 @@
 var lecrimData = {
   intro: "<h3>LECrim & ISES 10/2025 — Estructura</h3>"
     + "<p>La Ley de Enjuiciamiento Criminal (Real Decreto de 14 de septiembre de 1882, actualizada) es la norma procesal penal que regula la actuación de FFCCS desde la noticia del delito hasta la entrega a la autoridad judicial.</p>"
-    + "<p style=\"margin-top:.6rem\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policíal, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. Deroga la ISES 1/2024.</p>"
-    + "<p style=\"margin-top:.6rem;color:var(--accent2)\">Materias de interes policíal:</p>"
+    + "<p class=\"mt-06\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policíal, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. Deroga la ISES 1/2024.</p>"
+    + "<p class=\"mt-06 c-dorado\">Materias de interes policíal:</p>"
     + "<p>Policía Judicial (282-298) · Detención (489-501) · Derechos del detenido (520) · Entrada y registro (545-578) · Intervención de comunicaciónes (579-588) · Juicio rápido (795-803) · Proc. abreviado (757-794) · Delito leve (962-977)</p>"
     + ref("ref-lecrim"),
 
   procedimientos: "<h3>Tipos de procedimiento penal (LECrim)</h3>"
-    + "<p style='margin-bottom:.6rem;font-size:12px'>El tipo de procedimiento lo determina el Juez seg&uacute;n la pena del delito. La PJ no lo elige, pero debe conocerlo para actuar correctamente (detener/citar, juzgado de destino, urgencia del atestado). Fuentes: arts. 14, 757, 795, 962 LECrim &middot; LO 1/2015 &middot; LO 1/2025.</p>"
-    + "<table style='width:100%;border-collapse:collapse;font-size:12px;margin-bottom:.8rem'>"
+    + "<p class='mb-06 fs-12'>El tipo de procedimiento lo determina el Juez seg&uacute;n la pena del delito. La PJ no lo elige, pero debe conocerlo para actuar correctamente (detener/citar, juzgado de destino, urgencia del atestado). Fuentes: arts. 14, 757, 795, 962 LECrim &middot; LO 1/2015 &middot; LO 1/2025.</p>"
+    + "<table class='tabla fs-12 mb-08'>"
     + "<thead><tr>"
-    + "<th style='padding:7px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>Procedimiento</th>"
-    + "<th style='padding:7px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>Base legal</th>"
-    + "<th style='padding:7px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>&Aacute;mbito — pena</th>"
-    + "<th style='padding:7px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>&Oacute;rgano competente</th>"
-    + "<th style='padding:7px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>Actuaci&oacute;n PJ clave</th>"
+    + "<th class='celda-amplia encabezado'>Procedimiento</th>"
+    + "<th class='celda-amplia encabezado'>Base legal</th>"
+    + "<th class='celda-amplia encabezado'>&Aacute;mbito — pena</th>"
+    + "<th class='celda-amplia encabezado'>&Oacute;rgano competente</th>"
+    + "<th class='celda-amplia encabezado'>Actuaci&oacute;n PJ clave</th>"
     + "</tr></thead><tbody>"
-    + "<tr style='background:#fde8e8'><td style='padding:7px 8px;border:1px solid var(--border);font-weight:700;color:var(--danger)'>&#128308; ORDINARIO</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Arts. 259&ndash;649 LECrim</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Delitos <strong>graves</strong>: pena privativa de libertad <strong>&gt;5 a&ntilde;os</strong></td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Audiencia Provincial</strong> o <strong>Audiencia Nacional</strong> (terrorismo, crimen organizado)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Atestado al JI. Detenido en 72h. Toda prueba requiere autorizaci&oacute;n judicial. Instrucci&oacute;n larga.</td></tr>"
-    + "<tr style='background:#fdf3d8'><td style='padding:7px 8px;border:1px solid var(--border);font-weight:700;color:var(--warn)'>&#128993; ABREVIADO</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Arts. 757&ndash;803 LECrim</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Pena privativa de libertad <strong>3 meses&ndash;5 a&ntilde;os</strong>, o cualquier otra pena de distinta naturaleza superior a 6 meses (art. 757 LECrim)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Juzgado de lo Penal</strong> (pena &le;5 a&ntilde;os) o <strong>AP</strong> (pena &gt;5 a&ntilde;os por acumulaci&oacute;n)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Atestado al JI de guardia. Diligencias urgentes PJ (art. 770). Plazo: 72h. Instrucci&oacute;n m&aacute;s &aacute;gil.</td></tr>"
-    + "<tr style='background:#e8eef8'><td style='padding:7px 8px;border:1px solid var(--border);font-weight:700;color:var(--accent)'>&#9889; JUICIO R&Aacute;PIDO</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Arts. 795&ndash;803 LECrim (Ley 38/2002 + LO 1/2025)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Delitos menos graves <strong>&le;5 a&ntilde;os</strong> + flagrancia o autor conocido + instrucci&oacute;n sencilla. LO 1/2025: a&ntilde;ade allanamiento (202 CP) y usurpaci&oacute;n (245 CP)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'><strong>Juzgado de Guardia</strong> (fase inicial). Juicio oral: <strong>Juzgado de lo Penal</strong>. Conformidad posible en el propio Juzgado de Guardia (art. 801)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Atestado e imputado al Juzgado de Guardia de forma inmediata. PJ practica diligencias in situ. Si conformidad: sentencia en horas.</td></tr>"
-    + "<tr style='background:#e0f4ea'><td style='padding:7px 8px;border:1px solid var(--border);font-weight:700;color:var(--ok)'>&#128994; DELITO LEVE</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Arts. 962&ndash;977 LECrim (LO 1/2015)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Delitos leves: pena de multa o privativa de libertad <strong>&le;3 meses</strong>. Sustituye a las antiguas faltas (derogadas LO 1/2015)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'><strong>Juzgado de Instrucci&oacute;n</strong>. Si es flagrante (lesi&oacute;n leve, hurto flagrante, amenaza leve, coacci&oacute;n leve, injuria): juicio inmediato ante <strong>Juzgado de Guardia</strong> (art. 962 LECrim)</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'><strong>NO detenci&oacute;n</strong> salvo sin domicilio o no presta fianza (art. 495 LECrim). Citar. Atestado al JI.</td></tr>"
-    + "<tr style='background:var(--surface2)'><td style='padding:7px 8px;border:1px solid var(--border);font-weight:700;color:var(--muted)'>&#9878; JURADO</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>LO 5/1995 LOTJ &middot; art. 1 LOTJ</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Cat&aacute;logo tasado: homicidio (138-140), allanamiento (202), cohecho, tr&aacute;fico influencias, malversaci&oacute;n, fraudes, delitos contra el honor</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Instrucci&oacute;n: Magistrado-Presidente (JPI designado) &middot; Juicio: <strong>Audiencia Provincial</strong> con 9 jurados populares</td>"
-    + "<td style='padding:7px 8px;border:1px solid var(--border);font-size:11px'>Igual que ordinario. Atestado al JI designado. <strong>Atenci&oacute;n:</strong> allanamiento (202 CP) puede ser juicio r&aacute;pido O jurado seg&uacute;n requisitos LO 1/2025 &mdash; conflicto pendiente.</td></tr>"
+    + "<tr class='bg-rojo'><td class='celda-amplia fw-700 c-rojo'>&#128308; ORDINARIO</td>"
+    + "<td class='celda-amplia fs-11'>Arts. 259&ndash;649 LECrim</td>"
+    + "<td class='celda-amplia fs-11'>Delitos <strong>graves</strong>: pena privativa de libertad <strong>&gt;5 a&ntilde;os</strong></td>"
+    + "<td class='celda-amplia fs-11'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Audiencia Provincial</strong> o <strong>Audiencia Nacional</strong> (terrorismo, crimen organizado)</td>"
+    + "<td class='celda-amplia fs-11'>Atestado al JI. Detenido en 72h. Toda prueba requiere autorizaci&oacute;n judicial. Instrucci&oacute;n larga.</td></tr>"
+    + "<tr class='bg-ambar'><td class='celda-amplia fw-700 c-ambar'>&#128993; ABREVIADO</td>"
+    + "<td class='celda-amplia fs-11'>Arts. 757&ndash;803 LECrim</td>"
+    + "<td class='celda-amplia fs-11'>Pena privativa de libertad <strong>3 meses&ndash;5 a&ntilde;os</strong>, o cualquier otra pena de distinta naturaleza superior a 6 meses (art. 757 LECrim)</td>"
+    + "<td class='celda-amplia fs-11'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Juzgado de lo Penal</strong> (pena &le;5 a&ntilde;os) o <strong>AP</strong> (pena &gt;5 a&ntilde;os por acumulaci&oacute;n)</td>"
+    + "<td class='celda-amplia fs-11'>Atestado al JI de guardia. Diligencias urgentes PJ (art. 770). Plazo: 72h. Instrucci&oacute;n m&aacute;s &aacute;gil.</td></tr>"
+    + "<tr class='bg-azul'><td class='celda-amplia fw-700 c-marino'>&#9889; JUICIO R&Aacute;PIDO</td>"
+    + "<td class='celda-amplia fs-11'>Arts. 795&ndash;803 LECrim (Ley 38/2002 + LO 1/2025)</td>"
+    + "<td class='celda-amplia fs-11'>Delitos menos graves <strong>&le;5 a&ntilde;os</strong> + flagrancia o autor conocido + instrucci&oacute;n sencilla. LO 1/2025: a&ntilde;ade allanamiento (202 CP) y usurpaci&oacute;n (245 CP)</td>"
+    + "<td class='celda-amplia fs-11'><strong>Juzgado de Guardia</strong> (fase inicial). Juicio oral: <strong>Juzgado de lo Penal</strong>. Conformidad posible en el propio Juzgado de Guardia (art. 801)</td>"
+    + "<td class='celda-amplia fs-11'>Atestado e imputado al Juzgado de Guardia de forma inmediata. PJ practica diligencias in situ. Si conformidad: sentencia en horas.</td></tr>"
+    + "<tr class='bg-verde'><td class='celda-amplia fw-700 c-verde'>&#128994; DELITO LEVE</td>"
+    + "<td class='celda-amplia fs-11'>Arts. 962&ndash;977 LECrim (LO 1/2015)</td>"
+    + "<td class='celda-amplia fs-11'>Delitos leves: pena de multa o privativa de libertad <strong>&le;3 meses</strong>. Sustituye a las antiguas faltas (derogadas LO 1/2015)</td>"
+    + "<td class='celda-amplia fs-11'><strong>Juzgado de Instrucci&oacute;n</strong>. Si es flagrante (lesi&oacute;n leve, hurto flagrante, amenaza leve, coacci&oacute;n leve, injuria): juicio inmediato ante <strong>Juzgado de Guardia</strong> (art. 962 LECrim)</td>"
+    + "<td class='celda-amplia fs-11'><strong>NO detenci&oacute;n</strong> salvo sin domicilio o no presta fianza (art. 495 LECrim). Citar. Atestado al JI.</td></tr>"
+    + "<tr class='bg-gris'><td class='celda-amplia fw-700 c-gris'>&#9878; JURADO</td>"
+    + "<td class='celda-amplia fs-11'>LO 5/1995 LOTJ &middot; art. 1 LOTJ</td>"
+    + "<td class='celda-amplia fs-11'>Cat&aacute;logo tasado: homicidio (138-140), allanamiento (202), cohecho, tr&aacute;fico influencias, malversaci&oacute;n, fraudes, delitos contra el honor</td>"
+    + "<td class='celda-amplia fs-11'>Instrucci&oacute;n: Magistrado-Presidente (JPI designado) &middot; Juicio: <strong>Audiencia Provincial</strong> con 9 jurados populares</td>"
+    + "<td class='celda-amplia fs-11'>Igual que ordinario. Atestado al JI designado. <strong>Atenci&oacute;n:</strong> allanamiento (202 CP) puede ser juicio r&aacute;pido O jurado seg&uacute;n requisitos LO 1/2025 &mdash; conflicto pendiente.</td></tr>"
     + "</tbody></table>"
-    + "<div style='margin-top:.5rem;padding:.6rem .8rem;background:var(--surface2);border:1px solid var(--border);border-radius:4px;font-size:11px'>"
-    + "<strong style='color:var(--accent)'>Regla pr&aacute;ctica:</strong> La PJ no elige el procedimiento &mdash; lo determina el Juez. La PJ identifica el tipo de delito, act&uacute;a en consecuencia (detener/citar) y remite el atestado al juzgado competente. En duda entre abreviado y r&aacute;pido: al Juzgado de Guardia."
+    + "<div class='caja-nota mt-05'>"
+    + "<strong class='c-marino'>Regla pr&aacute;ctica:</strong> La PJ no elige el procedimiento &mdash; lo determina el Juez. La PJ identifica el tipo de delito, act&uacute;a en consecuencia (detener/citar) y remite el atestado al juzgado competente. En duda entre abreviado y r&aacute;pido: al Juzgado de Guardia."
     + "</div>",
 
   policía: "<h3>Policía Judicial (Arts. 282-298 LECrim)</h3>" + TBL
@@ -64,7 +64,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   detención: "<h3>Detención (Arts. 489-501 LECrim) <span class=\"ises-badge\">ISES 10/2025</span></h3>"
-    + "<p style=\"margin-bottom:.6rem;color:var(--accent2)\">Marco legal: Art. 17 CE · Arts. 489-501 y 520 LECrim · ISES 10/2025</p>"
+    + "<p class=\"mb-06 c-dorado\">Marco legal: Art. 17 CE · Arts. 489-501 y 520 LECrim · ISES 10/2025</p>"
     + TBL
     + tr("Art. 489","Toda persona constituida en autoridad o agente de la misma que tenga conocimiento de que se va a cometer o se esta cometiendo un delito tiene OBLIGACION de detener al delincuente.")
     + tr("Art. 490","Cualquier persona puede detener al delincuente en los siguientes casos: 1) delincuente in fraganti; 2) fugado de establecimiento penal; 3) fugado al ser conducido; 4) con auto de prision dictado; 5) procesado en rebeldía.")
@@ -80,14 +80,14 @@ var lecrimData = {
     + tr("Art. 500","La detención no durara mas tiempo que el estrictamente necesario para los fines investigadores y nunca mas de 72 horas.")
     + tr("Art. 501","Se exceptuan de los plazos generales los detenidos por terrorismo, cuya detención puede prorrogarse 48 horas adicionales con autorización judicial motivada.")
     + TBE
-    + "<h3 style=\"margin-top:1rem\">ISES 10/2025 — Procedimiento Integral de Detención</h3>"
-    + "<p style=\"margin-bottom:.5rem\">Públicada el 15/09/2025 por la Secretaria de Estado de Seguridad (Ana Maria Calvo Sastre). Deroga la ISES 1/2024. Aplicable a CNP y GC.</p>"
+    + "<h3 class=\"mt-1\">ISES 10/2025 — Procedimiento Integral de Detención</h3>"
+    + "<p class=\"mb-05\">Públicada el 15/09/2025 por la Secretaria de Estado de Seguridad (Ana Maria Calvo Sastre). Deroga la ISES 1/2024. Aplicable a CNP y GC.</p>"
     + TBL
     + tr("Sec. 1 — Finalidad","Regula las actuaciónes de las FCSE desde el inicio de la privación de libertad hasta el cese definitivo de la custodia. La detención debe practicarse en la forma que menos perjudique a la persona en su persona, reputacion y patrimonio (LECrim).")
     + tr("Sec. 2 — Oportunidad","Valorar momento, lugar e interes de la investigación, peligrosidad y urgencia. Evitar vulnerar honor, intimidad, imagen y protección de datos. Evitar detener en lugares públicos concurridos o en el trabajo, salvo riesgo de fuga o urgencia. Personal no uniformado debe identificarse claramente. Personas con intoxicacion o trastorno mental: garantizar asistencia sanitaria urgente.")
     + tr("Sec. 3 — Empleo de la fuerza","Principios: OPORTUNIDAD (necesidad de recurrir a la fuerza), CONGRUENCIA (medio mas idoneo) y PROPORCIONALIDAD (intensidad minima necesaria). Orden de medios de menos a mas lesivo: tecnicas manuales, defensa, spray, DIE, arma de fuego (ultimo recurso). El arma de fuego solo si riesgo grave e inminente para la vida. Disparar a zonas no vitales si posible.")
     + tr("Sec. 4 — Inmovilizacion y grilletes","Registro personal inmediato tras la detención. Grilletes con maños en la espalda como regla general. Valorar no ponerlos en menores, mujeres gestantes, personas con limitaciones fisicas o cuando preserve la discrecion. Nunca causar sufrimientos innecesarios.")
-    + tr("<strong style=\"color:var(--danger)\">Sec. 5 — Duracion CLAVE</strong>","<strong>Máximo 72 horas</strong> desde el momento de la detención (no desde la entrada en dependencias). Puesta en libertad o a disposición judicial dentro de ese plazo. <strong>Terrorismo: +48 horas adicionales</strong> con autorización judicial expresa solicitada en las primeras 48h y resuelta en las 24h siguientes.")
+    + tr("<strong class=\"c-rojo\">Sec. 5 — Duracion CLAVE</strong>","<strong>Máximo 72 horas</strong> desde el momento de la detención (no desde la entrada en dependencias). Puesta en libertad o a disposición judicial dentro de ese plazo. <strong>Terrorismo: +48 horas adicionales</strong> con autorización judicial expresa solicitada en las primeras 48h y resuelta en las 24h siguientes.")
     + tr("Sec. 6 — Derechos (Art. 520 LECrim)","Informar INMEDIATAMENTE de derechos, hechos atribuidos y razones de la privación. En lenguaje comprensible (lectura facil, pictogramas, braille, lengua de signos, intérprete). Derechos: silencio, no declarar contra si mismo, acceso a abogado, médico, comunicar la detención, habeas corpus, acceso a elementos esenciales del atestado.")
     + tr("Sec. 7 — Identificación y reseña","Reseña decadactilar obligatoria. Reseña genetica: solo si hay autorización legal (delitos graves). Fotografia y filiacion. Datos registrados en el sistema informatico ACUDE.")
     + tr("Sec. 8 — Estancia en dependencias","Area de Custodia de Detenidos (ACUDE). Separacion de detenidos por sexo, edad y peligrosidad. Informar al ingreso de normas de la celda. Garantizar alimentacion, descanso, asistencia médica y comunicación con familiar o abogado. Formulario de ingreso (Apendice II). Medidas singulares para personas vulnerables o con riesgo de autolesion.")
@@ -100,10 +100,10 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   derechos: "<h3>Derechos del detenido (Art. 520 LECrim)</h3>"
-    + "<p style=\"margin-bottom:.6rem\">El art. 520 es el eje central de los derechos de la persona detenida. Toda la actuación policíal posterior a la detención gira en torno a su cumplimiento.</p>"
+    + "<p class=\"mb-06\">El art. 520 es el eje central de los derechos de la persona detenida. Toda la actuación policíal posterior a la detención gira en torno a su cumplimiento.</p>"
     + TBL
     + tr("520.1","La detención y la prision provisional debera practicarse en la forma que menos perjudique al detenido en su persona, reputacion y patrimonio.")
-    + tr("<strong style=\"color:var(--danger)\">520.2 CLAVE</strong>","<strong>Derechos que se informan INMEDIATAMENTE:</strong><br>a) Derecho a guardar silencio y a no declarar contra si mismo<br>b) Derecho a no confesarse culpable<br>c) Derecho a designar abogado y a solicitar su presencia en las diligencias<br>d) Derecho a acceder a los elementos esenciales de las actuaciónes para impugnar la legalidad de la detención<br>e) Derecho a ser asistido gratuitamente por intérprete<br>f) Derecho a que se ponga en conocimiento del familiar o persona que desee la detención, su lugar de custodia y cualquier cambio<br>g) Derecho a ser asistido por médico<br>h) Derecho a habeas corpus")
+    + tr("<strong class=\"c-rojo\">520.2 CLAVE</strong>","<strong>Derechos que se informan INMEDIATAMENTE:</strong><br>a) Derecho a guardar silencio y a no declarar contra si mismo<br>b) Derecho a no confesarse culpable<br>c) Derecho a designar abogado y a solicitar su presencia en las diligencias<br>d) Derecho a acceder a los elementos esenciales de las actuaciónes para impugnar la legalidad de la detención<br>e) Derecho a ser asistido gratuitamente por intérprete<br>f) Derecho a que se ponga en conocimiento del familiar o persona que desee la detención, su lugar de custodia y cualquier cambio<br>g) Derecho a ser asistido por médico<br>h) Derecho a habeas corpus")
     + tr("520.3","Si el detenido es menor de edad o persona con discapacidad necesitada de especial protección, la informacion de derechos se comunicara inmediatamente a sus representantes legales.")
     + tr("520.4","La asistencia del abogado consistira en: 1) solicitar informacion sobre las circunstancias de la detención; 2) intervenir en las diligencias de declaración del detenido; 3) entrevistarse reservadamente con el detenido.")
     + tr("520.5","Si el detenido no designa abogado, se le nombrara de oficio. El abogado de oficio debe comparecer en el plazo máximo de 3 horas desde la notificación.")
@@ -113,7 +113,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   habeas: "<h3>Habeas Corpus (LO 6/1984 y Art. 17.4 CE)</h3>"
-    + "<p style=\"margin-bottom:.6rem\">Procedimiento judicial urgente para controlar la legalidad de cualquier detención. Regulado en la LO 6/1984, de 24 de mayo.</p>"
+    + "<p class=\"mb-06\">Procedimiento judicial urgente para controlar la legalidad de cualquier detención. Regulado en la LO 6/1984, de 24 de mayo.</p>"
     + TBL
     + tr("Legitimados","El detenido, su conyuge o pareja, ascendientes, descendientes, hermaños; representantes legales de menores e incapaces; el Ministerio Fiscal; el Defensor del Pueblo; el abogado del detenido; el propio Juez de oficio.")
     + tr("Competencia","Juez de Instrucción del lugar donde se encuentre el detenido. En delitos de terrorismo: Juzgado Central de Instrucción.")
@@ -138,7 +138,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   comunicaciónes: "<h3>Intervención de comunicaciónes (Arts. 579-588 LECrim)</h3>"
-    + "<p style=\"margin-bottom:.5rem;color:var(--danger)\">Requiere siempre autorización judicial previa. Nula sin auto motivado.</p>"
+    + "<p class=\"mb-05 c-rojo\">Requiere siempre autorización judicial previa. Nula sin auto motivado.</p>"
     + TBL
     + tr("Art. 579","El Juez puede acordar la observacion de comunicaciónes postales, telegraficas o telefonicas del procesado si hay indicios de que obtendra el descubrimiento o comprobacion de algun hecho relevante para la causa.")
     + tr("Art. 579 bis","Hallazgo casual: si durante la intervención se descubren hechos delictivos distintos al investigado, se dara conocimiento inmediato al Juez para que decida sobre la procedencia de la investigación.")
@@ -153,7 +153,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   atestado: "<h3>El atestado policíal (Arts. 292-298 LECrim)</h3>"
-    + "<p style=\"margin-bottom:.5rem\">El atestado es el documento en el que la PJ hace constar todas las diligencias practicadas.</p>"
+    + "<p class=\"mb-05\">El atestado es el documento en el que la PJ hace constar todas las diligencias practicadas.</p>"
     + TBL
     + tr("Art. 292","Forma: se redactara dando fe de las diligencias practicadas, reproduciendo exactamente las declaraciónes e informes recibidos, describiendo minuciosamente las circunstancias del delito.")
     + tr("Art. 293","Remision: el Jefe de la dependencia lo remite al Juez competente, poniendo a disposición al detenido y los efectos del delito.")
@@ -164,7 +164,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   diligencias: "<h3>Diligencias urgentes de la PJ (Arts. 770-797 LECrim) <span class=\"ises-badge\">LO 1/2025</span></h3>"
-    + "<p style=\"margin-bottom:.5rem\">Marco de actuaci&oacute;n policial en los primeros momentos tras conocer un delito. LO 1/2025 (3/4/2025) refuerza protecci&oacute;n a v&iacute;ctimas y limita denuncia telem&aacute;tica.</p>"
+    + "<p class=\"mb-05\">Marco de actuaci&oacute;n policial en los primeros momentos tras conocer un delito. LO 1/2025 (3/4/2025) refuerza protecci&oacute;n a v&iacute;ctimas y limita denuncia telem&aacute;tica.</p>"
     + TBL
     + tr("Art. 266 <span class=\"badge badge-warn\">LO 1/2025</span>", "<strong>Denuncia telem&aacute;tica LIMITADA.</strong> No se puede denunciar por v&iacute;a telem&aacute;tica cuando: hay violencia o intimidaci&oacute;n · el autor es conocido · existen testigos · el denunciante es menor de edad · el delito es flagrante · los hechos son de naturaleza violenta o sexual. En estos casos: <strong>denuncia presencial obligatoria.</strong>")
     + tr("Art. 770", "En los delitos flagrantes y en las 72 horas siguientes, la PJ deber&aacute; practicar: 1) acta del estado de personas, cosas y lugar; 2) manifestaciones del denunciante y testigos; 3) protecci&oacute;n de vestigios y pruebas; 4) identificaci&oacute;n de testigos; 5) informar al detenido de sus derechos (art. 520 LECrim).")
@@ -175,19 +175,19 @@ var lecrimData = {
     + TBE,
 
   rápido: "<h3>Juicio r&aacute;pido (Arts. 795-803 LECrim) <span class=\"ises-badge\">LO 1/2025</span></h3>"
-    + "<p style=\"margin-bottom:.5rem\">Para delitos con pena no superior a 5 a&ntilde;os de prisi&oacute;n o cualquier otra pena de distinta naturaleza, cuando el delincuente sea detenido o citado. <strong>LO 1/2025 (en vigor 3/4/2025):</strong> a&ntilde;ade allanamiento (art. 202 CP) y usurpaci&oacute;n (art. 245 CP).</p>"
+    + "<p class=\"mb-05\">Para delitos con pena no superior a 5 a&ntilde;os de prisi&oacute;n o cualquier otra pena de distinta naturaleza, cuando el delincuente sea detenido o citado. <strong>LO 1/2025 (en vigor 3/4/2025):</strong> a&ntilde;ade allanamiento (art. 202 CP) y usurpaci&oacute;n (art. 245 CP).</p>"
     + TBL
     + tr("Art. 795 (redacci&oacute;n LO 1/2025)", "&#193;mbito: delitos cuya instrucci&oacute;n sea sencilla, cometidos en flagrancia o con autor conocido, con pena no superior a 5 a&ntilde;os. <strong>Novedad LO 1/2025:</strong> se incorporan expresamente delitos de allanamiento de morada (art. 202 CP) y usurpaci&oacute;n de bienes inmuebles (art. 245 CP). Requisitos: detenido o citado + instrucci&oacute;n sencilla. Si no concurren requisitos: remisi&oacute;n al procedimiento ordinario (Circular FGE 1/2025).")
     + tr("Art. 797", "El Juez de Guardia puede dictar sentencia de conformidad en el acto si el investigado acepta la pena solicitada por la acusaci&oacute;n. LO 1/2025 ampl&iacute;a los supuestos de conformidad (art. 655 LECrim): sin restricci&oacute;n de pena m&aacute;xima. El MF debe consultar a la v&iacute;ctima antes de la conformidad en delitos graves.")
     + tr("Art. 800", "Si no hay conformidad: juicio oral ante el Juzgado de lo Penal en el plazo m&aacute;s breve posible. Las diligencias urgentes practicadas por la PJ tienen valor de prueba preconstituida.")
     + tr("Art. 802", "Recursos: apelaci&oacute;n ante la Audiencia Provincial. LO 1/2025: el acusado puede pedir declarar en &uacute;ltimo lugar (art. 701 LECrim).")
     + TBE
-    + "<div style=\"margin-top:.6rem;padding:.6rem .8rem;background:#fdf3d8;border:1px solid var(--border);border-radius:4px;font-size:11px\">"
-    + "<strong style=\"color:var(--warn)\">&#9888; Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
+    + "<div class=\"mt-06 p-06-08 bg-ambar borde r-4 fs-11\">"
+    + "<strong class=\"c-ambar\">&#9888; Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
     + "</div>",
 
   abreviado: "<h3>Procedimiento abreviado (Arts. 757-794 LECrim)</h3>"
-    + "<p style=\"margin-bottom:.5rem\">Para delitos con pena de prision de hasta 9 años o de cualquier otra pena de distinta naturaleza.</p>"
+    + "<p class=\"mb-05\">Para delitos con pena de prision de hasta 9 años o de cualquier otra pena de distinta naturaleza.</p>"
     + TBL
     + tr("Art. 757","Ámbito: delitos sancionados con pena de prision de hasta 9 años, o con penas de distinta naturaleza sin limite.")
     + tr("Art. 760","La instrucción se denomina 'diligencias previas'. El Juez la inicia de oficio, a instancia del Fiscal o mediante denuncia o atestado policíal.")
@@ -203,7 +203,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   leve: "<h3>Delito leve (Arts. 962-977 LECrim)</h3>"
-    + "<p style=\"margin-bottom:.5rem\">Desde la reforma de 2015, las antiguas faltas se reconvierten en delitos leves (pena maxima: multa o arresto de fin de semana). No hay detención salvo casos excepcionales.</p>"
+    + "<p class=\"mb-05\">Desde la reforma de 2015, las antiguas faltas se reconvierten en delitos leves (pena maxima: multa o arresto de fin de semana). No hay detención salvo casos excepcionales.</p>"
     + TBL
     + tr("Art. 962","Ámbito: delitos leves (pena de multa de hasta 3 meses). El Juez de Instrucción es competente.")
     + tr("Art. 963","La policía cita al denunciado ante el Juzgado de guardia. No hay detención salvo que el denunciado no tenga domicilio conocido o exista peligro de fuga.")
@@ -217,7 +217,7 @@ var lecrimData = {
     + TBE + ref("ref-lecrim"),
 
   extranjeros: "<h3>Detención de extranjeros (Art. 520.3 LECrim + LO 4/2000)</h3>" +
-    "<p style='margin-bottom:.6rem;font-size:12px'>Marco legal: Art. 520.3 LECrim &middot; Art. 36 Convenio de Viena sobre Relaciones Consulares (1963) &middot; LO 4/2000 (arts. 60-64) &middot; ISES 10/2025 Sec. 10.4 &middot; RD 1155/2024 (Reglamento Extranjeria)</p>" +
+    "<p class='mb-06 fs-12'>Marco legal: Art. 520.3 LECrim &middot; Art. 36 Convenio de Viena sobre Relaciones Consulares (1963) &middot; LO 4/2000 (arts. 60-64) &middot; ISES 10/2025 Sec. 10.4 &middot; RD 1155/2024 (Reglamento Extranjeria)</p>" +
     TBL +
     tr("Art. 520.3 LECrim", "Si el detenido es extranjero, se comunica INMEDIATAMENTE al consul de su pais el hecho de la detencion y el lugar de custodia. Se le permite la comunicacion con la autoridad consular. Si tiene dos o mas nacionalidades, el detenido ELIGE con que consulado comunicarse.") +
     tr("Convenio de Viena 1963 Art. 36", "El extranjero debe ser informado SIN DILACION de su derecho a comunicarse con el consulado. Este derecho es automatico e irrenunciable por parte del Estado. El consulado puede enviar a un representante, comunicarse con el detenido y prestarle asistencia. La omision de esta comunicacion puede generar nulidad de actuaciones.") +
@@ -230,7 +230,7 @@ var lecrimData = {
     TBE + ref("ref-lecrim"),
 
   diplomaticos: "<h3>Inmunidad diplomatica y consular (Convenio de Viena 1961)</h3>" +
-    "<p style='margin-bottom:.6rem;font-size:12px'>Marco: Convenio de Viena sobre Relaciones Diplomaticas (18/04/1961) &middot; Convenio de Viena sobre Relaciones Consulares (24/04/1963) &middot; Ley 24/1992 (Privilegios e Inmunidades) &middot; Real Decreto 175/2020</p>" +
+    "<p class='mb-06 fs-12'>Marco: Convenio de Viena sobre Relaciones Diplomaticas (18/04/1961) &middot; Convenio de Viena sobre Relaciones Consulares (24/04/1963) &middot; Ley 24/1992 (Privilegios e Inmunidades) &middot; Real Decreto 175/2020</p>" +
     TBL +
     tr("Agentes diplomaticos (plena inmunidad)", "Embajadores, ministros plenipotenciarios, encargados de negocios y su familia: INMUNIDAD TOTAL de arresto, detencion e inviolabilidad personal (art. 29 CV 1961). No pueden ser detenidos bajo ningun concepto. Solo cabe invitarles a abandonar el pais (persona non grata).") +
     tr("Personal administrativo y tecnico", "Inmunidad de jurisdiccion penal plena, pero no de ejecucion civil y administrativa por actos fuera de sus funciones. No pueden ser detenidos.") +

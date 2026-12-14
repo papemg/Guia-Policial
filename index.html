@@ -8,17 +8,18 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/estilos.css"/>
+  <link rel="stylesheet" href="css/contenido.css"/>
 </head>
 <body>
 
 <!-- REFERENCIAS ESTATICAS (leidas por JS con getElementById) -->
-<div id="ref-losc" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442" target="_blank">BOE — Texto consolidado LOSC 4/2015</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.html" target="_blank">Noticias Jurídicas — LOSC</a></div></div>
-<div id="ref-art35" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a35" target="_blank">BOE — Art. 35 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a35" target="_blank">Noticias Jurídicas — Art. 35</a></div></div>
-<div id="ref-art36" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a36" target="_blank">BOE — Art. 36 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a36" target="_blank">Noticias Jurídicas — Art. 36</a></div></div>
-<div id="ref-art37" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a37" target="_blank">BOE — Art. 37 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a37" target="_blank">Noticias Jurídicas — Art. 37</a></div></div>
-<div id="ref-sanc" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a39" target="_blank">BOE — Arts. 38-43 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a39" target="_blank">Noticias Jurídicas</a></div></div>
-<div id="ref-proc" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a44" target="_blank">BOE — Arts. 44-54 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a44" target="_blank">Noticias Jurídicas</a></div></div>
-<div id="ref-lecrim" style="display:none"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036" target="_blank">BOE — LECrim (texto consolidado)</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Penal/lecr.html" target="_blank">Noticias Jurídicas — LECrim</a>  |  <a href="https://run.gob.es/hsblF8yLcR" target="_blank">ISES 10/2025 (doc. oficial)</a></div></div>
+<div class="oculto" id="ref-losc"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442" target="_blank">BOE — Texto consolidado LOSC 4/2015</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.html" target="_blank">Noticias Jurídicas — LOSC</a></div></div>
+<div class="oculto" id="ref-art35"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a35" target="_blank">BOE — Art. 35 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a35" target="_blank">Noticias Jurídicas — Art. 35</a></div></div>
+<div class="oculto" id="ref-art36"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a36" target="_blank">BOE — Art. 36 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a36" target="_blank">Noticias Jurídicas — Art. 36</a></div></div>
+<div class="oculto" id="ref-art37"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a37" target="_blank">BOE — Art. 37 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a37" target="_blank">Noticias Jurídicas — Art. 37</a></div></div>
+<div class="oculto" id="ref-sanc"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a39" target="_blank">BOE — Arts. 38-43 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a39" target="_blank">Noticias Jurídicas</a></div></div>
+<div class="oculto" id="ref-proc"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442#a44" target="_blank">BOE — Arts. 44-54 LOSC</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Admin/lo4-2015.t5.html#a44" target="_blank">Noticias Jurídicas</a></div></div>
+<div class="oculto" id="ref-lecrim"><div class="ref-box"><div class="ref-title">Referencias</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036" target="_blank">BOE — LECrim (texto consolidado)</a>  |  <a href="https://noticias.jurídicas.com/base_datos/Penal/lecr.html" target="_blank">Noticias Jurídicas — LECrim</a>  |  <a href="https://run.gob.es/hsblF8yLcR" target="_blank">ISES 10/2025 (doc. oficial)</a></div></div>
 
 <div class="bandera-top">
   <div class="b-roja"></div>
@@ -46,16 +47,16 @@
     <h1 class="section-title">Código Penal — Libros I y II</h1>
     <p class="section-desc">Libro I: parte general (arts. 1-137). Libro II: delitos con estructura Título → Capítulo, pena, detención y procedimiento.</p>
   </div>
-  <div style="display:flex;gap:.4rem;margin-bottom:1rem">
+  <div class="flex gap-04 mb-1">
     <button id="btn-l1" class="filter-btn active" onclick="showL(1)">Libro I — Parte General</button>
     <button id="btn-l2" class="filter-btn" onclick="showL(2)">Libro II — Delitos</button>
   </div>
 
   <!-- LIBRO I -->
-  <div id="libro1-wrap" style="display:none">
+  <div class="oculto" id="libro1-wrap">
     <div class="lecrim-layout">
       <div class="lecrim-sidebar" id="l1-sidebar">
-      <select id="l1-select" style="width:calc(100% - 1rem);margin:.4rem .5rem .2rem;background:var(--surface);border:1.5px solid var(--border);color:var(--text);font-family:var(--sans);font-size:11px;padding:.4rem .5rem;border-radius:var(--radius);cursor:pointer;outline:none">
+      <select class="selector w-casi-100 m-selector-lateral fs-11 p-04-05 puntero sin-contorno" id="l1-select">
 
         <option value="">— Ir a apartado —</option>
         <option value="tpreliminar">Título Preliminar — Garantías penales (Arts. 1–9)</option>
@@ -108,8 +109,8 @@
     <div class="stat"><div class="stat-num" id="stat-det">0</div><div class="stat-label">Con detención</div></div>
     <div class="stat"><div class="stat-num" id="stat-visible">0</div><div class="stat-label">Visibles</div></div>
   </div>
-  <div style="margin-bottom:.6rem">
-    <select id="cp-titulo-select" style="width:100%;background:var(--surface);border:1.5px solid var(--border);color:var(--text);font-family:var(--sans);font-size:13px;padding:.5rem .8rem;border-radius:var(--radius);cursor:pointer;outline:none">
+  <div class="mb-06">
+    <select class="selector w-100 fs-13 p-05-08 puntero sin-contorno" id="cp-titulo-select">
 
       <option value="">— Todos los títulos —</option>
       <option value="TÍTULO I — Del homicidio y sus formas (Arts. 138–1">TÍTULO I — Del homicidio y sus formas (Arts. 138–143 bis)</option>
@@ -151,18 +152,18 @@
     <button class="filter-btn" data-filter="proc-rap">Rápido</button>
     <button class="filter-btn" data-filter="proc-lev">Leve</button>
   </div>
-  <div style="font-size:10px;color:var(--muted);padding:.3rem .2rem .6rem;line-height:1.5">
+  <div class="leyenda fs-10 c-gris">
     🔴 <strong>Sí (grave)</strong> — Detención procedente. Delito grave: pena privativa de libertad &gt;5 años &nbsp;·&nbsp;
     🟡 <strong>Sí (menos grave)</strong> — Detención procedente. Delito menos grave: pena privativa de libertad 3 meses – 5 años &nbsp;·&nbsp;
     🟢 <strong>No (leve)</strong> — Delito leve: pena ≤3 meses o multa. Solo detención si sin domicilio conocido o no presta fianza (art. 495 LECrim)
   </div>
   <table class="cp-table">
     <thead><tr>
-      <th style="width:75px">Art.</th>
+      <th class="w-75px">Art.</th>
       <th>Delito / Contenido</th>
       <th>Pena principal</th>
-      <th style="width:115px">Detención</th>
-      <th style="width:110px">Procedimiento</th>
+      <th class="w-115px">Detención</th>
+      <th class="w-110px">Procedimiento</th>
     </tr></thead>
     <tbody id="cp-body"></tbody>
   </table>
@@ -199,7 +200,7 @@
       <div class="lecrim-sidebar-item" data-prac="estafa">📋 Estafa y fraude</div>
       <div class="lecrim-sidebar-item" data-prac="falsedades">🪪 Falsedades documentales</div>
     </div>
-    <div class="lecrim-content" id="practico-content"><p style="color:var(--muted)">Selecciona un grupo de delitos.</p></div>
+    <div class="lecrim-content" id="practico-content"><p class="c-gris">Selecciona un grupo de delitos.</p></div>
   </div>
 </section>
 
@@ -282,7 +283,7 @@
       <div class="lecrim-sidebar-item" data-ley="penitenciaria">LO 1/1979 &mdash; Penitenciaria</div>
       <div class="lecrim-sidebar-item" data-ley="segpriv">Ley 23/1992 &mdash; Seg. Privada</div>
     </div>
-    <div class="lecrim-content" id="leyes-content"><p style="color:var(--muted)">Selecciona una ley.</p></div>
+    <div class="lecrim-content" id="leyes-content"><p class="c-gris">Selecciona una ley.</p></div>
   </div>
 </section>
 
@@ -319,32 +320,32 @@
   </div>
 
   <!-- LEGISLACIÓN PENAL Y PROCESAL -->
-  <div class="lecrim-sidebar-sep" style="padding:.6rem 0 .3rem;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:600">⚖️ Legislación penal y procesal</div>
+  <div class="lecrim-sidebar-sep rotulo">⚖️ Legislación penal y procesal</div>
   <div class="card-grid">
-    <div class="card"><div class="card-tag">RD 14/9/1882 · LECrim</div><div class="card-title">Ley de Enjuiciamiento Criminal</div><div class="card-sub">Arts. 282-298 (PJ) · 489-501 (Detención) · 520 (Derechos) · 795-803 (Juicio Rápido) · Modificada por LO 1/2025</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — texto consolidado</a></div>
-    <div class="card"><div class="card-tag">LO 10/1995 · Código Penal</div><div class="card-title">Código Penal</div><div class="card-sub">Texto consolidado · Últimas reformas: LO 10/2022 (libertad sexual), LO 14/2022 (desórdenes públicos), LO 3/2023 (maltrato animal), LO 4/2023 (corrección solo sí es sí), LO 1/2025 (allanamiento/usurpación a juicio rápido)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — texto consolidado</a></div>
-    <div class="card"><div class="card-tag">LO 5/2000 · LORPM</div><div class="card-title">Ley Orgánica de Responsabilidad Penal del Menor</div><div class="card-sub">Arts. 17, 22 y 23 · Detención de menores · Plazo máx. 24h · Puesto a disposición del MF · Abogado de oficio obligatorio</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-641" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LORPM</a></div>
-    <div class="card"><div class="card-tag">LO 1/2015 · 30 marzo</div><div class="card-title">LO 1/2015 — Reforma del Código Penal</div><div class="card-sub">Reforma general del CP · Despenaliza resistencia leve a agentes (ahora LOSC) · Nuevo esquema de atentado (arts. 550-556) · Suprime faltas e introduce delitos leves · Modifica seguridad vial · Introduce prisión permanente revisable</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3439" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 1/2015</a></div>
-    <div class="card"><div class="card-tag">LO 6/1984 · Hábeas Corpus</div><div class="card-title">Ley de Hábeas Corpus</div><div class="card-sub">Control judicial de detenciones · Plazo: 24 horas · Juez competente: JI del lugar de custodia</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1984-13158" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 6/1984</a></div>
-    <div class="card"><div class="card-tag">LO 6/1985 · LOPJ</div><div class="card-title">Ley Orgánica del Poder Judicial</div><div class="card-sub">Organización y competencias judiciales · Modificada por LO 1/2025 (Tribunales de Instancia)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LOPJ</a></div>
-    <div class="card"><div class="card-tag">LO 10/2022 + LO 4/2023</div><div class="card-title">Garantía integral de la libertad sexual</div><div class="card-sub">Unifica agresión y abuso sexual · El consentimiento es el eje del tipo · Arts. 178-181 CP reformados · LO 4/2023 corrige penas mínimas en violación con violencia (6-12 años)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 10/2022</a></div>
-    <div class="card"><div class="card-tag">LO 14/2022 · 22 diciembre</div><div class="card-title">Desórdenes públicos y supresión de la sedición</div><div class="card-sub">En vigor: 12/1/2023 · Suprime el delito de sedición (art. 544 derogado) · Nuevo tipo agravado de desórdenes públicos (art. 557 bis) · Modifica malversación</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-21800" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 14/2022</a></div>
-    <div class="card"><div class="card-tag">LO 3/2023 · 28 marzo</div><div class="card-title">Maltrato animal — ampliación a silvestres</div><div class="card-sub">Amplía la protección del art. 337 CP a animales silvestres en libertad · Endurece penas · Nuevo art. 337 bis para animales silvestres no amenazados</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-7707" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 3/2023</a></div>
-    <div class="card"><div class="card-tag">LO 1/2025 · 2 enero</div><div class="card-title">LO 1/2025 — Eficiencia del Servicio Público de Justicia</div><div class="card-sub">En vigor: 3/4/2025 · Allanamiento (art. 202 CP) y usurpación (art. 245 CP) al juicio rápido · Limita denuncia telemática (art. 266 LECrim) · Refuerza derechos víctimas (arts. 771-776) · Nuevo art. 988 bis LECrim (ejecución penal)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-76" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 1/2025</a></div>
-    <div class="card"><div class="card-tag">LO 1/2026 · 8 abril</div><div class="card-title">LO 1/2026 — Multirreincidencia en hurto y estafa</div><div class="card-sub">En vigor: 10/4/2026 · Art. 234.2: multirreincidencia en hurto leve (≥3 condenas, 1 leve) → pena de prisión · Art. 235.1.10ª NUEVO: hurto agravado de teléfonos móviles y dispositivos con datos · Art. 235.1.7ª: solo computan condenas MG o graves · Reforma arts. 22, 66, 80 y 248 CP</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-7966" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 1/2026</a></div>
+    <div class="card"><div class="card-tag">RD 14/9/1882 · LECrim</div><div class="card-title">Ley de Enjuiciamiento Criminal</div><div class="card-sub">Arts. 282-298 (PJ) · 489-501 (Detención) · 520 (Derechos) · 795-803 (Juicio Rápido) · Modificada por LO 1/2025</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036" target="_blank">BOE — texto consolidado</a></div>
+    <div class="card"><div class="card-tag">LO 10/1995 · Código Penal</div><div class="card-title">Código Penal</div><div class="card-sub">Texto consolidado · Últimas reformas: LO 10/2022 (libertad sexual), LO 14/2022 (desórdenes públicos), LO 3/2023 (maltrato animal), LO 4/2023 (corrección solo sí es sí), LO 1/2025 (allanamiento/usurpación a juicio rápido)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444" target="_blank">BOE — texto consolidado</a></div>
+    <div class="card"><div class="card-tag">LO 5/2000 · LORPM</div><div class="card-title">Ley Orgánica de Responsabilidad Penal del Menor</div><div class="card-sub">Arts. 17, 22 y 23 · Detención de menores · Plazo máx. 24h · Puesto a disposición del MF · Abogado de oficio obligatorio</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-641" target="_blank">BOE — LORPM</a></div>
+    <div class="card"><div class="card-tag">LO 1/2015 · 30 marzo</div><div class="card-title">LO 1/2015 — Reforma del Código Penal</div><div class="card-sub">Reforma general del CP · Despenaliza resistencia leve a agentes (ahora LOSC) · Nuevo esquema de atentado (arts. 550-556) · Suprime faltas e introduce delitos leves · Modifica seguridad vial · Introduce prisión permanente revisable</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3439" target="_blank">BOE — LO 1/2015</a></div>
+    <div class="card"><div class="card-tag">LO 6/1984 · Hábeas Corpus</div><div class="card-title">Ley de Hábeas Corpus</div><div class="card-sub">Control judicial de detenciones · Plazo: 24 horas · Juez competente: JI del lugar de custodia</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-1984-13158" target="_blank">BOE — LO 6/1984</a></div>
+    <div class="card"><div class="card-tag">LO 6/1985 · LOPJ</div><div class="card-title">Ley Orgánica del Poder Judicial</div><div class="card-sub">Organización y competencias judiciales · Modificada por LO 1/2025 (Tribunales de Instancia)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666" target="_blank">BOE — LOPJ</a></div>
+    <div class="card"><div class="card-tag">LO 10/2022 + LO 4/2023</div><div class="card-title">Garantía integral de la libertad sexual</div><div class="card-sub">Unifica agresión y abuso sexual · El consentimiento es el eje del tipo · Arts. 178-181 CP reformados · LO 4/2023 corrige penas mínimas en violación con violencia (6-12 años)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630" target="_blank">BOE — LO 10/2022</a></div>
+    <div class="card"><div class="card-tag">LO 14/2022 · 22 diciembre</div><div class="card-title">Desórdenes públicos y supresión de la sedición</div><div class="card-sub">En vigor: 12/1/2023 · Suprime el delito de sedición (art. 544 derogado) · Nuevo tipo agravado de desórdenes públicos (art. 557 bis) · Modifica malversación</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-21800" target="_blank">BOE — LO 14/2022</a></div>
+    <div class="card"><div class="card-tag">LO 3/2023 · 28 marzo</div><div class="card-title">Maltrato animal — ampliación a silvestres</div><div class="card-sub">Amplía la protección del art. 337 CP a animales silvestres en libertad · Endurece penas · Nuevo art. 337 bis para animales silvestres no amenazados</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-7707" target="_blank">BOE — LO 3/2023</a></div>
+    <div class="card"><div class="card-tag">LO 1/2025 · 2 enero</div><div class="card-title">LO 1/2025 — Eficiencia del Servicio Público de Justicia</div><div class="card-sub">En vigor: 3/4/2025 · Allanamiento (art. 202 CP) y usurpación (art. 245 CP) al juicio rápido · Limita denuncia telemática (art. 266 LECrim) · Refuerza derechos víctimas (arts. 771-776) · Nuevo art. 988 bis LECrim (ejecución penal)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-76" target="_blank">BOE — LO 1/2025</a></div>
+    <div class="card"><div class="card-tag">LO 1/2026 · 8 abril</div><div class="card-title">LO 1/2026 — Multirreincidencia en hurto y estafa</div><div class="card-sub">En vigor: 10/4/2026 · Art. 234.2: multirreincidencia en hurto leve (≥3 condenas, 1 leve) → pena de prisión · Art. 235.1.10ª NUEVO: hurto agravado de teléfonos móviles y dispositivos con datos · Art. 235.1.7ª: solo computan condenas MG o graves · Reforma arts. 22, 66, 80 y 248 CP</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-7966" target="_blank">BOE — LO 1/2026</a></div>
   </div>
 
   <!-- LEGISLACIÓN FFCCS -->
-  <div class="lecrim-sidebar-sep" style="padding:.6rem 0 .3rem;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:600">🛡️ Legislación FFCCS y seguridad</div>
+  <div class="lecrim-sidebar-sep rotulo">🛡️ Legislación FFCCS y seguridad</div>
   <div class="card-grid">
-    <div class="card"><div class="card-tag">LO 2/1986</div><div class="card-title">Ley Orgánica de FFCCS</div><div class="card-sub">Arts. 5 y 8 · Principios básicos de actuación · Uso de armas · Proporcionalidad</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 2/1986</a></div>
-    <div class="card"><div class="card-tag">LO 1/2004</div><div class="card-title">Ley Orgánica de Violencia de Género</div><div class="card-sub">Arts. 31, 43-44 (JVM) · Arts. 61-69 (medidas protección) · Orden de protección (72h) · Sistema VioGén</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 1/2004</a></div>
-    <div class="card"><div class="card-tag">LO 4/2000 · Extranjería</div><div class="card-title">Ley Orgánica de Extranjería</div><div class="card-sub">Arts. 52-54 (infracciones) · Art. 57 (expulsión) · Art. 61 (medidas cautelares) · Art. 62 (CIE, máx. 60 días)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-544" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LO 4/2000</a></div>
-    <div class="card"><div class="card-tag">LO 4/2015 · LOSC</div><div class="card-title">Ley Orgánica de Seguridad Ciudadana</div><div class="card-sub">Arts. 35-37 (infracciones) · Art. 44-54 (procedimiento) · Art. 52 (medidas cautelares) · <strong>Reforma en tramitación parlamentaria</strong> (pendiente de aprobación)</div><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — LOSC 4/2015 (texto vigente)</a></div>
+    <div class="card"><div class="card-tag">LO 2/1986</div><div class="card-title">Ley Orgánica de FFCCS</div><div class="card-sub">Arts. 5 y 8 · Principios básicos de actuación · Uso de armas · Proporcionalidad</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859" target="_blank">BOE — LO 2/1986</a></div>
+    <div class="card"><div class="card-tag">LO 1/2004</div><div class="card-title">Ley Orgánica de Violencia de Género</div><div class="card-sub">Arts. 31, 43-44 (JVM) · Arts. 61-69 (medidas protección) · Orden de protección (72h) · Sistema VioGén</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760" target="_blank">BOE — LO 1/2004</a></div>
+    <div class="card"><div class="card-tag">LO 4/2000 · Extranjería</div><div class="card-title">Ley Orgánica de Extranjería</div><div class="card-sub">Arts. 52-54 (infracciones) · Art. 57 (expulsión) · Art. 61 (medidas cautelares) · Art. 62 (CIE, máx. 60 días)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2000-544" target="_blank">BOE — LO 4/2000</a></div>
+    <div class="card"><div class="card-tag">LO 4/2015 · LOSC</div><div class="card-title">Ley Orgánica de Seguridad Ciudadana</div><div class="card-sub">Arts. 35-37 (infracciones) · Art. 44-54 (procedimiento) · Art. 52 (medidas cautelares) · <strong>Reforma en tramitación parlamentaria</strong> (pendiente de aprobación)</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442" target="_blank">BOE — LOSC 4/2015 (texto vigente)</a></div>
   </div>
 
   <!-- ISES -->
-  <div class="lecrim-sidebar-sep" style="padding:.6rem 0 .3rem;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:600">📋 Instrucciones Secretaría de Estado de Seguridad (ISES)</div>
+  <div class="lecrim-sidebar-sep rotulo">📋 Instrucciones Secretaría de Estado de Seguridad (ISES)</div>
   <div class="card-grid">
     <div class="card"><div class="card-tag">ISES 6/2016</div><div class="card-title">ISES 6/2016 — Trata de seres humanos</div><div class="card-sub">Identificación de víctimas de TSH · Período de reflexión 90 días · Suspensión expediente expulsión · Coordinación institucional</div></div>
     <div class="card"><div class="card-tag">ISES 1/2017</div><div class="card-title">ISES 1/2017 — Menores</div><div class="card-sub">Protocolo de actuación policial con menores · Detención · Derechos · Separación de adultos · Comunicación al MF y a padres/tutores</div></div>
@@ -357,24 +358,24 @@
   </div>
 
   <!-- JURISPRUDENCIA -->
-  <div class="lecrim-sidebar-sep" style="padding:.6rem 0 .3rem;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:600">🏛️ Jurisprudencia y circulares</div>
+  <div class="lecrim-sidebar-sep rotulo">🏛️ Jurisprudencia y circulares</div>
   <div class="card-grid">
-    <div class="card"><div class="card-tag">Acuerdo Pleno TS 19/11/2001</div><div class="card-title">TS — Notoria importancia en tráfico de drogas</div><div class="card-sub">Fija cantidades para la agravante de notoria importancia (art. 369.1 CP) · Cocaína ≥750g · Heroína ≥300g · Marihuana ≥10kg · Cálculo sobre sustancia pura</div><a href="https://www.poderjudicial.es" target="_blank" style="font-size:11px;color:var(--accent2)">CENDOJ — Buscador TS</a></div>
-    <div class="card"><div class="card-tag">STS 856/2014</div><div class="card-title">STS 856/2014 — VG entre mujeres</div><div class="card-sub">El art. 153.1 CP aplica también cuando la víctima es mujer y la agresora su pareja mujer · JVM competente · Sistema VioGén aplicable</div><a href="https://www.poderjudicial.es/search/AN/openDocument/ac38a1ca41d88529/20141103" target="_blank" style="font-size:11px;color:var(--accent2)">CENDOJ — STS 856/2014</a></div>
+    <div class="card"><div class="card-tag">Acuerdo Pleno TS 19/11/2001</div><div class="card-title">TS — Notoria importancia en tráfico de drogas</div><div class="card-sub">Fija cantidades para la agravante de notoria importancia (art. 369.1 CP) · Cocaína ≥750g · Heroína ≥300g · Marihuana ≥10kg · Cálculo sobre sustancia pura</div><a class="fs-11 c-dorado" href="https://www.poderjudicial.es" target="_blank">CENDOJ — Buscador TS</a></div>
+    <div class="card"><div class="card-tag">STS 856/2014</div><div class="card-title">STS 856/2014 — VG entre mujeres</div><div class="card-sub">El art. 153.1 CP aplica también cuando la víctima es mujer y la agresora su pareja mujer · JVM competente · Sistema VioGén aplicable</div><a class="fs-11 c-dorado" href="https://www.poderjudicial.es/search/AN/openDocument/ac38a1ca41d88529/20141103" target="_blank">CENDOJ — STS 856/2014</a></div>
     <div class="card"><div class="card-tag">STS 351 y 352/2026</div><div class="card-title">STS 351 y 352/2026 — Interpretación LO 1/2026 (hurto)</div><div class="card-sub">Fecha: 20/5/2026 · Casaciones 3642/2023 y 4559/2023 · Art. 234.2: al menos 1 de las 3 condenas previas debe ser leve · Art. 235.1.7ª: las 3 deben ser MG o graves · Art. 235.1.10ª: hurto de móvil es agravado aunque valor &lt;400€ · Condenas anteriores al 10/4/2026 sí computan</div></div>
-    <div class="card"><div class="card-tag">Circular FGE 1/2025</div><div class="card-title">Circular FGE 1/2025 — Allanamiento y usurpación</div><div class="card-sub">Criterios del MF sobre tramitación del art. 202 y 245 CP por juicio rápido tras LO 1/2025 · Requisitos del art. 795 LECrim · Si no hay conformidad: remisión al procedimiento ordinario</div><a href="https://www.fiscalia.es" target="_blank" style="font-size:11px;color:var(--accent2)">Fiscalía General del Estado</a></div>
+    <div class="card"><div class="card-tag">Circular FGE 1/2025</div><div class="card-title">Circular FGE 1/2025 — Allanamiento y usurpación</div><div class="card-sub">Criterios del MF sobre tramitación del art. 202 y 245 CP por juicio rápido tras LO 1/2025 · Requisitos del art. 795 LECrim · Si no hay conformidad: remisión al procedimiento ordinario</div><a class="fs-11 c-dorado" href="https://www.fiscalia.es" target="_blank">Fiscalía General del Estado</a></div>
   </div>
 
   <!-- DERECHO INTERNACIONAL -->
-  <div class="lecrim-sidebar-sep" style="padding:.6rem 0 .3rem;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:600">🌍 Convenios internacionales</div>
+  <div class="lecrim-sidebar-sep rotulo">🌍 Convenios internacionales</div>
   <div class="card-grid">
-    <div class="card"><div class="card-tag">Convenio de Viena 1961</div><div class="card-title">Convenio de Viena sobre Relaciones Diplomáticas</div><div class="card-sub">Arts. 29-31 · Inviolabilidad personal del diplomático · Art. 41 (consular) · No detención bajo ningún concepto · Lista MAEC para verificar acreditación</div><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-1968-1073" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — Convenio Viena 1961</a></div>
-    <div class="card"><div class="card-tag">Convenio de Viena 1963</div><div class="card-title">Convenio de Viena sobre Relaciones Consulares</div><div class="card-sub">Art. 36 · Comunicación consular obligatoria e inmediata al detener a un extranjero · Derecho irrenunciable por el Estado · Su omisión puede anular actuaciones</div><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-1970-243" target="_blank" style="font-size:11px;color:var(--accent2)">BOE — Convenio Viena 1963</a></div>
+    <div class="card"><div class="card-tag">Convenio de Viena 1961</div><div class="card-title">Convenio de Viena sobre Relaciones Diplomáticas</div><div class="card-sub">Arts. 29-31 · Inviolabilidad personal del diplomático · Art. 41 (consular) · No detención bajo ningún concepto · Lista MAEC para verificar acreditación</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/doc.php?id=BOE-A-1968-1073" target="_blank">BOE — Convenio Viena 1961</a></div>
+    <div class="card"><div class="card-tag">Convenio de Viena 1963</div><div class="card-title">Convenio de Viena sobre Relaciones Consulares</div><div class="card-sub">Art. 36 · Comunicación consular obligatoria e inmediata al detener a un extranjero · Derecho irrenunciable por el Estado · Su omisión puede anular actuaciones</div><a class="fs-11 c-dorado" href="https://www.boe.es/buscar/doc.php?id=BOE-A-1970-243" target="_blank">BOE — Convenio Viena 1963</a></div>
   </div>
 
   <!-- AVISO -->
-  <div style="margin-top:1.5rem;padding:.8rem 1rem;background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);font-size:11px;color:var(--muted)">
-    <strong style="color:var(--accent)">⚠️ Aviso de uso:</strong> Este compendio es una herramienta de apoyo formativo e interno. Verificar siempre la versión consolidada vigente en el <a href="https://www.boe.es" target="_blank" style="color:var(--accent2)">BOE</a> antes de aplicar cualquier precepto. Última revisión del CJP: junio 2026.<br><span style="color:var(--muted);font-size:10px;margin-top:.3rem;display:block"><strong>Siglas frecuentes:</strong> CP = Código Penal · LECrim = Ley de Enjuiciamiento Criminal · BOE = Boletín Oficial del Estado · FFCCS/FCSE = Fuerzas y Cuerpos de Seguridad del Estado · MF = Ministerio Fiscal · PJ = Policía Judicial · JI = Juzgado de Instrucción · JVM = Juzgado de Violencia sobre la Mujer · AN = Audiencia Nacional · TS = Tribunal Supremo · TC = Tribunal Constitucional · TSJ = Tribunal Superior de Justicia · AP = Audiencia Provincial · ISES = Instrucción Secretaría Estado Seguridad · SIRAJ = Registro Central de Penados (Ministerio de Justicia) · SAID = Sistema Automático de Identificación Dactilar · SIS II = Sistema de Información Schengen · UFAM = Unidad de Atención a la Familia y a la Mujer · CIE = Centro de Internamiento de Extranjeros · MAEC = Ministerio de Asuntos Exteriores, UE y Cooperación · TSH = Trata de Seres Humanos · VPR = Valoración Policial del Riesgo (formulario inicial tras denuncia) · VPER = Valoración Policial de Evolución del Riesgo (seguimiento periódico) · SAVA = Protocolo de actuación en delitos contra la libertad sexual · TBC = Trabajos en Beneficio de la Comunidad · LO 1/2015 = reforma CP que despenalizó faltas y resistencia leve a agentes</span>
+  <div class="aviso-uso mt-15 fs-11 c-gris">
+    <strong class="c-marino">⚠️ Aviso de uso:</strong> Este compendio es una herramienta de apoyo formativo e interno. Verificar siempre la versión consolidada vigente en el <a class="c-dorado" href="https://www.boe.es" target="_blank">BOE</a> antes de aplicar cualquier precepto. Última revisión del CJP: junio 2026.<br><span class="c-gris fs-10 mt-03 bloque"><strong>Siglas frecuentes:</strong> CP = Código Penal · LECrim = Ley de Enjuiciamiento Criminal · BOE = Boletín Oficial del Estado · FFCCS/FCSE = Fuerzas y Cuerpos de Seguridad del Estado · MF = Ministerio Fiscal · PJ = Policía Judicial · JI = Juzgado de Instrucción · JVM = Juzgado de Violencia sobre la Mujer · AN = Audiencia Nacional · TS = Tribunal Supremo · TC = Tribunal Constitucional · TSJ = Tribunal Superior de Justicia · AP = Audiencia Provincial · ISES = Instrucción Secretaría Estado Seguridad · SIRAJ = Registro Central de Penados (Ministerio de Justicia) · SAID = Sistema Automático de Identificación Dactilar · SIS II = Sistema de Información Schengen · UFAM = Unidad de Atención a la Familia y a la Mujer · CIE = Centro de Internamiento de Extranjeros · MAEC = Ministerio de Asuntos Exteriores, UE y Cooperación · TSH = Trata de Seres Humanos · VPR = Valoración Policial del Riesgo (formulario inicial tras denuncia) · VPER = Valoración Policial de Evolución del Riesgo (seguimiento periódico) · SAVA = Protocolo de actuación en delitos contra la libertad sexual · TBC = Trabajos en Beneficio de la Comunidad · LO 1/2015 = reforma CP que despenalizó faltas y resistencia leve a agentes</span>
   </div>
 </section>
 

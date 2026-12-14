@@ -78,11 +78,11 @@ function renderTable(query) {
       var uid = "r" + visible;
       var uid = "r" + visible;
       var uid = "r" + visible;
-      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + "</td>" + "<td class=\"td-pena\" style=\"color:var(--text2)\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span style=\"color:var(--muted);font-size:10px\">Pena: </span>" + (row.pena||"") + "<br><span style=\"color:var(--muted);font-size:10px\">Procedimiento: </span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
+      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + "</td>" + "<td class=\"td-pena c-texto2\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span class=\"c-gris fs-10\">Pena: </span>" + (row.pena||"") + "<br><span class=\"c-gris fs-10\">Procedimiento: </span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
     }
   }
 
-  if (!html) html = "<tr><td colspan=\"5\" style=\"text-align:center;padding:2rem;color:var(--muted)\">Sin resultados para &ldquo;" + q + "&rdquo;</td></tr>";
+  if (!html) html = "<tr><td class=\"ta-centro p-2 c-gris\" colspan=\"5\">Sin resultados para &ldquo;" + q + "&rdquo;</td></tr>";
   tbody.innerHTML = html;
   document.getElementById("stat-total").textContent = total;
   document.getElementById("stat-det").textContent = dets;

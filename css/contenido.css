@@ -1,0 +1,140 @@
+/* Clases para el contenido de las tablas y paneles.
+ * Sustituyen a los antiguos estilos en línea (style="...").
+ * Están fuera de @layer, así que siempre ganan a css/estilos.css (igual que antes el estilo en línea).
+ * Componentes primero; después, utilidades de una sola propiedad. */
+
+/* ── Componentes ── */
+/* Tabla a todo el ancho */
+.tabla { width: 100%; border-collapse: collapse; }
+/* Celda con borde completo */
+.celda { padding: 6px 8px; border: 1px solid var(--border); }
+/* Celda con borde completo, algo más alta */
+.celda-amplia { padding: 7px 8px; border: 1px solid var(--border); }
+/* Celda con línea inferior (tablas de artículos) */
+.celda-fila { padding: 6px 8px; border-bottom: 1px solid var(--border); }
+/* Celda pequeña con línea inferior */
+.celda-compacta { padding: 4px 6px; border-bottom: 1px solid var(--border); }
+/* Celda de las tablas de umbrales (arts. 368-370 CP) */
+.celda-umbral { border: 1px solid #b8c0d8; padding: 3px 6px; }
+/* Cabecera gris de tabla */
+.encabezado { background: var(--surface2); font-size: 10px; color: var(--muted); text-transform: uppercase; }
+/* Número de artículo en la columna izquierda */
+.num-articulo { white-space: nowrap; vertical-align: top; font-weight: 600; font-size: 12px; font-family: var(--mono); }
+/* Recuadro gris de nota */
+.caja-nota { padding: .6rem .8rem; background: var(--surface2); border: 1px solid var(--border); border-radius: 4px; font-size: 11px; }
+/* Recuadro gris de nota, más bajo */
+.caja-nota-compacta { padding: .5rem .8rem; background: var(--surface2); border: 1px solid var(--border); border-radius: 4px; font-size: 11px; }
+/* Recuadro con barra de color a la izquierda (combinar con bl-* y bg-*) */
+.aviso { border-radius: 0 4px 4px 0; }
+/* Rótulo de grupo en menús laterales */
+.rotulo { padding: .6rem 0 .3rem; font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; font-weight: 600; }
+/* Nivel del esquema de tribunales (LOPJ) */
+.piramide { padding: 10px 14px; text-align: center; }
+/* Desplegable <select> */
+.selector { background: var(--surface); border: 1.5px solid var(--border); color: var(--text); font-family: var(--sans); border-radius: var(--radius); }
+/* Recuadro del aviso de uso */
+.aviso-uso { padding: .8rem 1rem; background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); }
+/* Leyenda bajo los filtros */
+.leyenda { padding: .3rem .2rem .6rem; line-height: 1.5; }
+
+/* ── Color de texto ── */
+.c-rojo { color: var(--danger); }
+.c-marino { color: var(--accent); }
+.c-dorado { color: var(--accent2); }
+.c-gris { color: var(--muted); }
+.c-verde { color: var(--ok); }
+.c-ambar { color: var(--warn); }
+.c-texto2 { color: var(--text2); }
+.c-blanco { color: white; }
+.c-ambar-oscuro { color: #8a6000; }
+.c-gris-azulado { color: #7080a0; }
+.c-oro { color: #c8a830; }
+.c-azul-claro { color: #c8d8ff; }
+.c-blanco-tenue { color: rgba(255,255,255,.55); }
+.c-oro-claro { color: #ffd060; }
+
+/* ── Fondo ── */
+.bg-rojo { background: #fde8e8; }
+.bg-ambar { background: #fdf3d8; }
+.bg-azul { background: #e8eef8; }
+.bg-verde { background: #e0f4ea; }
+.bg-gris { background: var(--surface2); }
+.bg-gris-azulado { background: #e4e8f2; }
+.bg-nivel1 { background: #1a3a6b; }
+.bg-nivel2 { background: #1e4080; }
+.bg-nivel3 { background: #234a94; }
+.bg-nivel4 { background: #2a5aaa; }
+.bg-nivel5 { background: #306abf; }
+.bg-nivel6 { background: #3878cc; }
+
+/* ── Bordes ── */
+.borde { border: 1px solid var(--border); }
+.borde-rojo { border: 1px solid #f5b8b8; }
+.borde-ambar { border: 1px solid #e8d080; }
+.borde-sup-oro { border-top: 2px solid #c8a830; }
+.bl-marino { border-left: 3px solid var(--accent); }
+.bl-rojo { border-left: 3px solid var(--danger); }
+.bl-ambar { border-left: 3px solid var(--warn); }
+.r-4 { border-radius: 4px; }
+.r-8 { border-radius: 8px; }
+
+/* ── Márgenes ── */
+.mt-2px { margin-top: 2px; }
+.mt-5px { margin-top: 5px; }
+.mt-03 { margin-top: .3rem; }
+.mt-05 { margin-top: .5rem; }
+.mt-06 { margin-top: .6rem; }
+.mt-08 { margin-top: .8rem; }
+.mt-1 { margin-top: 1rem; }
+.mt-15 { margin-top: 1.5rem; }
+.mb-05 { margin-bottom: .5rem; }
+.mb-06 { margin-bottom: .6rem; }
+.mb-08 { margin-bottom: .8rem; }
+.mb-1 { margin-bottom: 1rem; }
+.m-subtitulo { margin: .6rem 0 .3rem; }
+.my-08 { margin: .8rem 0; }
+.m-lista { margin: .4rem 0 0 1rem; }
+.m-selector-lateral { margin: .4rem .5rem .2rem; }
+
+/* ── Relleno ── */
+.p-4-6 { padding: 4px 6px; }
+.p-07-1 { padding: .7rem 1rem; }
+.p-06-1 { padding: .6rem 1rem; }
+.p-05-08 { padding: .5rem .8rem; }
+.p-06-08 { padding: .6rem .8rem; }
+.p-2 { padding: 2rem; }
+.p-04-05 { padding: .4rem .5rem; }
+
+/* ── Tipografía, tamaño y disposición ── */
+.fs-10 { font-size: 10px; }
+.fs-11 { font-size: 11px; }
+.fs-12 { font-size: 12px; }
+.fs-13 { font-size: 13px; }
+.fw-600 { font-weight: 600; }
+.fw-700 { font-weight: 700; }
+.mono { font-family: var(--mono); }
+.mayus { text-transform: uppercase; }
+.ls-06 { letter-spacing: .06em; }
+.ls-08 { letter-spacing: .08em; }
+.ta-izq { text-align: left; }
+.ta-centro { text-align: center; }
+.va-arriba { vertical-align: top; }
+.sin-salto { white-space: nowrap; }
+.lh-18 { line-height: 1.8; }
+.w-100 { width: 100%; }
+.w-75px { width: 75px; }
+.w-115px { width: 115px; }
+.w-110px { width: 110px; }
+.w-68px { width: 68px; }
+.w-58px { width: 58px; }
+.w-18 { width: 18%; }
+.w-22 { width: 22%; }
+.w-casi-100 { width: calc(100% - 1rem); }
+.oculto { display: none; }
+.flex { display: flex; }
+.bloque { display: block; }
+.gap-04 { gap: .4rem; }
+.recortar { overflow: hidden; }
+.tabla-fija { table-layout: fixed; }
+.puntero { cursor: pointer; }
+.sin-contorno { outline: none; }

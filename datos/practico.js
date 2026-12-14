@@ -24,10 +24,10 @@ var practicoData = {
     + "</tbody></table>",
 
   agresion_sexual: "<h3>Agresi&#243;n Sexual (LO 10/2022 + LO 4/2023)</h3>"
-    + "<div style='background:#fde8e8;border-left:3px solid var(--danger);padding:.5rem .8rem;margin-bottom:.6rem;font-size:11px;border-radius:0 4px 4px 0'>"
+    + "<div class='aviso bg-rojo bl-rojo p-05-08 mb-06 fs-11'>"
     + "<strong>Reforma clave:</strong> La LO 10/2022 unific&#243; agresi&#243;n y abuso sexual bajo un &#250;nico tipo. Ya no existe el 'abuso sexual'. El eje es el <strong>consentimiento</strong>: si no hay consentimiento libre y expl&#237;cito, es agresi&#243;n sexual independientemente de que haya violencia o no. La LO 4/2023 elev&#243; la pena m&#237;nima de la violaci&#243;n con violencia/intimidaci&#243;n a 6 a&#241;os."
     + "</div>"
-    + "<div style='background:#fdf3d8;border-left:3px solid var(--warn);padding:.5rem .8rem;margin-bottom:.6rem;font-size:11px;border-radius:0 4px 4px 0'>"
+    + "<div class='aviso bg-ambar bl-ambar p-05-08 mb-06 fs-11'>"
     + "<strong>Protocolo:</strong> Evitar que la v&#237;ctima se asee antes del reconocimiento forense. No repetir el relato innecesariamente. Traslado urgente a centro sanitario con protocolo SAVA (ISES 5/2023). Prueba preconstituida siempre que sea posible. Un solo relato forense al menor."
     + "</div>"
     + pracHead()
@@ -41,9 +41,9 @@ var practicoData = {
     + "</tbody></table>",
 
   robos: "<h3>Robo y Hurto <span class=\"ises-badge\">LO 1/2026</span></h3>"
-    + "<div style='background:#fde8e8;border-left:3px solid var(--danger);padding:.6rem 1rem;margin-bottom:.6rem;font-size:11px;border-radius:0 4px 4px 0'>"
+    + "<div class='aviso bg-rojo bl-rojo p-06-1 mb-06 fs-11'>"
     + "<strong>LO 1/2026 (en vigor 10/4/2026) — Multirreincidencia y hurto de m&oacute;viles:</strong>"
-    + "<ul style='margin:.4rem 0 0 1rem;line-height:1.8'>"
+    + "<ul class='m-lista lh-18'>"
     + "<li><strong>Art. 234.2 (hurto leve &lt;400&euro;):</strong> si el autor acumula <strong>&ge;3 condenas previas por hurto de la misma naturaleza siendo al menos 1 leve</strong> &rarr; pena del tipo b&aacute;sico (pris&oacute;n 6-18 meses) en lugar de multa. No computan antecedentes cancelados.</li>"
     + "<li><strong>Art. 235.1.7&ordf; (multirreincidencia agravada):</strong> solo cuentan condenas MG o graves (no leves). Requiere &ge;3 condenas menos graves o graves del T&iacute;tulo XIII.</li>"
     + "<li><strong>Art. 235.1.10&ordf; NUEVO:</strong> hurto agravado cuando el objeto sea <strong>tel&eacute;fono m&oacute;vil o dispositivo con datos personales</strong> (excluidos los que est&aacute;n en venta en comercios). Pena: pris&oacute;n 1-3 a&ntilde;os.</li>"
@@ -61,13 +61,13 @@ var practicoData = {
     + prac('rojo','244','Robo/hurto de uso de veh&#237;culo','S&#237;','Abrev.','<strong>Raramente flagrante.</strong> Detener si el autor conduce el veh&#237;culo en el momento. Si ya lo abandon&#243;: verificar denuncia previa y citar. Restituir veh&#237;culo.')
     + prac('rojo','253','Apropiaci&#243;n indebida','S&#237;','Abrev.','<strong>Casi nunca flagrante</strong> (el incumplimiento es posterior a la entrega l&#237;cita). Lo habitual: denuncia y atestado. Detener si el autor est&#225; presente y hay riesgo de fuga.')
     + "</tbody></table>"
-    + "<div style='margin-top:.5rem;padding:.5rem .8rem;background:var(--surface2);border:1px solid var(--border);border-radius:4px;font-size:11px'>"
-    + "<strong style='color:var(--accent)'>&#128204; Fuente:</strong> STS 351 y 352/2026, de 20 de mayo (recursos de casaci&oacute;n 3642/2023 y 4559/2023) &middot; LO 1/2026, de 8 de abril (BOE-A-2026-7966)"
+    + "<div class='caja-nota-compacta mt-05'>"
+    + "<strong class='c-marino'>&#128204; Fuente:</strong> STS 351 y 352/2026, de 20 de mayo (recursos de casaci&oacute;n 3642/2023 y 4559/2023) &middot; LO 1/2026, de 8 de abril (BOE-A-2026-7966)"
     + "</div>",
 
 
   falsedades: "<h3>Falsedades documentales</h3>"
-    + "<div style='background:#e8eef8;border-left:3px solid var(--accent);padding:.5rem .8rem;margin-bottom:.6rem;font-size:11px;border-radius:0 4px 4px 0'>"
+    + "<div class='aviso bg-azul bl-marino p-05-08 mb-06 fs-11'>"
     + "<strong>Situaci&#243;n habitual en patrulla:</strong> persona que exhibe DNI, TIE, permiso de conducci&#243;n o tarjeta de residencia que no es suyo o que est&#225; falsificado. En todos los casos: <strong>aprehender el documento</strong>, consignar en el atestado y remitir al Juzgado."
     + "</div>"
     + pracHead()
@@ -80,7 +80,7 @@ var practicoData = {
     + prac('rojo','400','Tenencia de &#250;tiles para falsificar (m&#225;quinas, tintas, plantillas...)','S&#237;','Abrev.','Detenci&#243;n. Aprehender todos los &#250;tiles. Diligencia de entrada y registro si hay base suficiente. Posible concurso con 390.')
     + prac('verde','403','Intrusismo profesional (ejercer profesi&#243;n sin t&#237;tulo: m&#233;dico, abogado, agente de polic&#237;a...)','No','Abrev.','Detenci&#243;n si hay ejercicio activo y flagrante. Documentar la actividad ejercida y la falta de titulaci&#243;n.')
     + "</tbody></table>"
-    + "<div style='margin-top:.5rem;padding:.6rem .8rem;background:var(--surface2);border:1px solid var(--border);border-radius:4px;font-size:11px'>"
-    + "<strong style='color:var(--danger)'>&#9888; Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
+    + "<div class='caja-nota mt-05'>"
+    + "<strong class='c-rojo'>&#9888; Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
     + "</div>",
 };

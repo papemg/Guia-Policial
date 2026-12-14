@@ -1,3 +1,8 @@
+/* Estilos generales de la página.
+ * Van dentro de @layer base para que las clases de css/contenido.css (fuera de capa)
+ * tengan siempre prioridad, como la tenían antes los estilos en línea. */
+@layer base {
+
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --bg:#f0f2f7;
@@ -195,3 +200,5 @@ header{flex-direction:row;justify-content:space-between;align-items:center;paddi
   nav button{font-size:9px;padding:0 .45rem}
   main{padding:.5rem .4rem}
 }
+
+} /* fin @layer base */

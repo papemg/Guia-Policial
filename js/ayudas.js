@@ -1,36 +1,45 @@
-// Funciones y estilos compartidos para construir las tablas de los datos.
+// Funciones compartidas para construir las tablas de los datos.
 // Debe cargarse ANTES que los archivos de datos/.
+// Las clases (celda-fila, num-articulo, c-rojo...) están definidas en css/contenido.css.
 
-function ref(id){ return document.getElementById(id).innerHTML; }
-var TD  = "padding:6px 8px;border-bottom:1px solid var(--border);vertical-align:top;";
-var TDA = "padding:6px 8px;border-bottom:1px solid var(--border);color:var(--accent);white-space:nowrap;vertical-align:top;font-weight:600;font-size:12px;font-family:var(--mono);";
-var TDG = "padding:6px 8px;border-bottom:1px solid var(--border);color:var(--ok);white-space:nowrap;vertical-align:top;font-weight:600;font-size:12px;font-family:var(--mono);";
-var TDR = "padding:6px 8px;border-bottom:1px solid var(--border);color:var(--danger);white-space:nowrap;vertical-align:top;font-weight:600;font-size:12px;font-family:var(--mono);";
-var TBL = "<table style=\"width:100%;border-collapse:collapse;font-size:13px\">";
+function ref(id) {
+  return document.getElementById(id).innerHTML;
+}
+
+// Clases de la primera columna de tr(): número de artículo en azul (por defecto), verde o rojo.
+var TD  = "celda-fila va-arriba";
+var TDA = "celda-fila num-articulo c-marino";
+var TDG = "celda-fila num-articulo c-verde";
+var TDR = "celda-fila num-articulo c-rojo";
+var TBL = "<table class=\"tabla fs-13\">";
 var TBE = "</table>";
-function tr(a,b,s){ return "<tr><td style=\"" + (s||TDA) + "\">" + a + "</td><td style=\"" + TD + "\">" + b + "</td></tr>"; }
+
+// Fila de dos columnas: a = artículo, b = texto. "clase" cambia el estilo de la primera columna.
+function tr(a, b, clase) {
+  return "<tr><td class=\"" + (clase || TDA) + "\">" + a + "</td><td class=\"" + TD + "\">" + b + "</td></tr>";
+}
 
 // ── DELITOS FRECUENTES ───────────────────────────────────────────
-function prac(color, art, nombre, det, proc, actuacion){
-  var bgC = color==='rojo' ? '#fde8e8' : color==='amarillo' ? '#fdf3d8' : '#e0f4ea';
-  var txC = color==='rojo' ? 'var(--danger)' : color==='amarillo' ? 'var(--warn)' : 'var(--ok)';
-  var emoji = color==='rojo' ? '&#128308;' : color==='amarillo' ? '&#128993;' : '&#128994;';
+// Fila de la tabla de delitos frecuentes. color: "rojo" | "amarillo" | "verde".
+function prac(color, art, nombre, det, proc, actuacion) {
+  var emoji = color === "rojo" ? "&#128308;" : color === "amarillo" ? "&#128993;" : "&#128994;";
   return "<tr>"
-    + "<td style='padding:6px 8px;border:1px solid var(--border);font-family:var(--mono);font-size:11px;color:var(--accent);white-space:nowrap;vertical-align:top'>" + art + "</td>"
-    + "<td style='padding:6px 8px;border:1px solid var(--border);vertical-align:top'><strong>" + nombre + "</strong></td>"
-    + "<td style='padding:6px 8px;border:1px solid var(--border);vertical-align:top;text-align:center'>" + emoji + " " + det + "</td>"
-    + "<td style='padding:6px 8px;border:1px solid var(--border);vertical-align:top;font-size:11px;color:var(--muted)'>" + proc + "</td>"
-    + "<td style='padding:6px 8px;border:1px solid var(--border);vertical-align:top;font-size:11px'>" + actuacion + "</td>"
+    + "<td class='celda mono fs-11 c-marino sin-salto va-arriba'>" + art + "</td>"
+    + "<td class='celda va-arriba'><strong>" + nombre + "</strong></td>"
+    + "<td class='celda va-arriba ta-centro'>" + emoji + " " + det + "</td>"
+    + "<td class='celda va-arriba fs-11 c-gris'>" + proc + "</td>"
+    + "<td class='celda va-arriba fs-11'>" + actuacion + "</td>"
     + "</tr>";
 }
 
-function pracHead(){
-  return "<table style='width:100%;border-collapse:collapse;font-size:12px;margin-bottom:.8rem;table-layout:fixed'>"
+// Cabecera de la tabla de delitos frecuentes (abre <table> y <tbody>).
+function pracHead() {
+  return "<table class='tabla fs-12 mb-08 tabla-fija'>"
     + "<thead><tr>"
-    + "<th style='padding:6px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase;width:58px'>Art.</th>"
-    + "<th style='padding:6px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase;width:18%'>Delito</th>"
-    + "<th style='padding:6px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase;width:68px'>Det.</th>"
-    + "<th style='padding:6px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase;width:68px'>Proc.</th>"
-    + "<th style='padding:6px 8px;border:1px solid var(--border);background:var(--surface2);font-size:10px;color:var(--muted);text-transform:uppercase'>Actuaci&#243;n policial inmediata</th>"
+    + "<th class='celda encabezado w-58px'>Art.</th>"
+    + "<th class='celda encabezado w-18'>Delito</th>"
+    + "<th class='celda encabezado w-68px'>Det.</th>"
+    + "<th class='celda encabezado w-68px'>Proc.</th>"
+    + "<th class='celda encabezado'>Actuaci&#243;n policial inmediata</th>"
     + "</tr></thead><tbody>";
 }
