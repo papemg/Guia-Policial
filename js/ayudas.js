@@ -43,3 +43,24 @@ function pracHead() {
     + "<th class='celda encabezado'>Actuaci&#243;n policial inmediata</th>"
     + "</tr></thead><tbody>";
 }
+
+// ── CÓDIGO PENAL: tablas de umbrales (arts. 368-370) ─────────────
+// u = {fondo: clase de color de la cabecera, columna: título de la 2ª columna,
+//      filas: [[sustancia, cantidad], ...], nota: texto opcional bajo la tabla}
+function tablaUmbrales(u) {
+  var th = "<th class='celda-umbral " + u.fondo + " ta-izq'>";
+  var html = "<table class='tabla mt-5px fs-11'><thead><tr>"
+    + th + "Sustancia</th>" + th + u.columna + "</th></tr></thead><tbody>";
+  u.filas.forEach(function (f) {
+    html += "<tr><td class='celda-umbral'>" + f[0] + "</td><td class='celda-umbral'>" + f[1] + "</td></tr>";
+  });
+  html += "</tbody></table>";
+  if (u.nota) html += "<p class='fs-10 mt-2px c-gris-azulado'>" + u.nota + "</p>";
+  return html;
+}
+
+// Texto de la tabla de umbrales para el buscador (sustancias, cantidades y nota).
+function textoUmbrales(u) {
+  if (!u) return "";
+  return [u.columna, u.nota || ""].concat(u.filas.map(function (f) { return f.join(" "); })).join(" ");
+}

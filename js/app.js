@@ -33,6 +33,7 @@ function renderTable(query) {
     var ms = !q
       || (row.art||"").toLowerCase().indexOf(q) >= 0
       || (row.delito||"").toLowerCase().indexOf(q) >= 0
+      || textoUmbrales(row.umbrales).toLowerCase().indexOf(q) >= 0
       || (row.pena||"").toLowerCase().indexOf(q) >= 0;
     var mt = !activeTitulo || currentTitulo.indexOf(activeTitulo) === 0;
     show.push(mf && ms && mt ? true : false);
@@ -78,7 +79,7 @@ function renderTable(query) {
       var uid = "r" + visible;
       var uid = "r" + visible;
       var uid = "r" + visible;
-      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + "</td>" + "<td class=\"td-pena c-texto2\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span class=\"c-gris fs-10\">Pena: </span>" + (row.pena||"") + "<br><span class=\"c-gris fs-10\">Procedimiento: </span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
+      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + (row.umbrales ? " " + tablaUmbrales(row.umbrales) : "") + "</td>" + "<td class=\"td-pena c-texto2\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span class=\"c-gris fs-10\">Pena: </span>" + (row.pena||"") + "<br><span class=\"c-gris fs-10\">Procedimiento: </span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
     }
   }
 
