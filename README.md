@@ -88,6 +88,32 @@ prac("rojo", "147.1", "Lesiones", "Sí", "Abrev.", "Detención…") // fila de d
 - No se usan estilos en línea (`style="…"`). Se usan las clases de `css/contenido.css`: **componentes** (`celda`, `encabezado`, `caja-nota`, `aviso`…) y **utilidades** de una propiedad (`c-rojo`, `bg-ambar`, `fs-11`, `mb-06`…).
 - `css/estilos.css` está dentro de `@layer base`, de modo que las clases de `contenido.css` siempre tienen prioridad sobre él.
 
+## Vigilancia automática del BOE
+
+Las leyes cambian y la guía tiene que seguirlas. Para no depender de enterarse por casualidad, la bifurcación tiene una **vigilancia automática del BOE**: un pequeño servicio que funciona fuera de GitHub, en un equipo del mantenedor de la bifurcación, y que no modifica nunca el contenido de la guía.
+
+**Qué leyes vigila** (texto consolidado del BOE, mediante su [API de datos abiertos](https://www.boe.es/datosabiertos/)):
+
+Código Penal, LECrim, LO 4/2015 (LOSC), LOPJ, LO 2/1986 (LOFCS), LO 1/2004 (violencia de género), LO 4/2000 (extranjería), LO 5/2000 (menores) y Ley 4/2009 (precursores de drogas).
+
+**Cómo funciona:**
+
+1. Cada día a las 07:30 compara la fecha de actualización de cada artículo con la que vio la última vez.
+2. Si un artículo cambia, descarga la versión nueva y la anterior y comprueba que el **texto legal** ha cambiado de verdad (ignora las notas editoriales del BOE y los retoques de metadatos).
+3. Abre **un issue por cada norma modificadora** en [papemg/Guia-Policial](https://github.com/papemg/Guia-Policial/issues?q=label%3A%22seguimiento+normativo%22), con la etiqueta `seguimiento normativo` y el título `BOE: <ley> modificado por <norma> (…)`. El issue incluye:
+   - el enlace a la norma que modifica y la fecha de entrada en vigor;
+   - la lista de artículos afectados, con **en negrita los que aparecen en la guía** (los detecta leyendo los datos de la guía en la rama `main` del repositorio original);
+   - para cada artículo, el texto anterior y el nuevo en formato *diff* (líneas con `-` eliminadas, con `+` añadidas) y el enlace al BOE.
+4. Si la misma norma modifica más artículos en días posteriores, los añade como comentario al mismo issue.
+
+**Qué hacer con un issue de la vigilancia:**
+
+- Revisa el cambio en el BOE (el *diff* es una ayuda, no sustituye a la lectura del texto consolidado).
+- Si afecta a la guía, actualiza las entradas (pena, detención, procedimiento, notas) en un *pull request* que incluya `Closes #<número>` en la descripción, para que el issue se cierre al fusionarlo.
+- Si no afecta a la guía (por ejemplo, un artículo que la guía no recoge), ciérralo como *not planned* indicando el motivo.
+
+La vigilancia tiene una página de estado privada (cuándo se ejecutó, leyes revisadas, issues abiertos y en qué *pull request* y repositorio se han fusionado) y avisa al mantenedor cuando abre un issue. Si quieres que vigile otra ley, abre un issue pidiéndolo.
+
 ## Contribuir
 
 Lee [CONTRIBUTING.md](CONTRIBUTING.md). Si trabajas con un agente de IA, este debe leer [AGENTS.md](AGENTS.md).

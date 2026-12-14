@@ -42,3 +42,4 @@ Web estática en español: un compendio jurídico para policías (Código Penal,
 - **Sin atribución automática**: nada de `Co-Authored-By`, «Generated with…» ni similares en commits y *pull requests*.
 - Este repositorio es una bifurcación de [pauan9616/Guia-Policial](https://github.com/pauan9616/Guia-Policial), cuyo autor es el dueño del contenido. Los *pull requests* al original los decide la persona que mantiene la bifurcación, no el agente: pide confirmación antes de abrirlos o de publicar nada.
 - Las tareas pendientes están en los issues de la bifurcación, con las etiquetas `contenido pendiente`, `mejora técnica` y `seguimiento normativo`.
+- Los issues titulados `BOE: <ley> modificado por <norma> (…)` los abre la vigilancia automática del BOE (ver README). Traen el *diff* del texto legal; contrástalo siempre con el texto consolidado del BOE antes de cambiar la guía, y cierra el issue desde el *pull request* con `Closes #<número>`.
