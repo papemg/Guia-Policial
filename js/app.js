@@ -1,0 +1,217 @@
+// Lógica de la página: tabla del Código Penal, búsqueda, filtros, navegación y paneles.
+// Se carga DESPUÉS de js/ayudas.js y de los archivos de datos/.
+
+var detLabel = {si:"Si",circ:"Circunstancial",no:"No",disp:"-"};
+var detBadge = {si:"badge-red",circ:"badge-gold",no:"badge-muted",disp:"badge-disp"};
+var procLabel = {ord:"Ordinario",abr:"Abreviado",rap:"Rápido",lev:"Leve",disp:"Disposición"};
+var procBadge = {ord:"badge-blue",abr:"badge-green",rap:"badge-warn",lev:"badge-muted",disp:"badge-disp"};
+var activeFilter = "all";
+
+function renderTable(query) {
+  var q = (query||"").toLowerCase().trim();
+  var tbody = document.getElementById("cp-body");
+  var total = 0, dets = 0, visible = 0;
+
+  // Paso 1: marcar artículos visibles
+  var show = [];
+  var currentTitulo = "";
+  CP.forEach(function(row) {
+    if (row.tipo === "titulo") { currentTitulo = row.texto; show.push(null); return; }
+    if (row.tipo) { show.push(null); return; }
+    total++;
+    if (row.det === "grave" || row.det === "menos_grave") dets++;
+    var isDisp = (row.det === "disp" || row.proc === "disp");
+    var mf = (activeFilter === "all"
+      || (activeFilter === "det-grave" && row.det === "grave")
+      || (activeFilter === "det-mg" && row.det === "menos_grave")
+      || (activeFilter === "det-no" && row.det === "leve")
+      || (activeFilter === "solo-disp" && isDisp)
+      || (activeFilter === "proc-ord" && row.proc === "ord")
+      || (activeFilter === "proc-abr" && row.proc === "abr")
+      || (activeFilter === "proc-rap" && row.proc === "rap")
+      || (activeFilter === "proc-lev" && row.proc === "lev"));
+    var ms = !q
+      || (row.art||"").toLowerCase().indexOf(q) >= 0
+      || (row.delito||"").toLowerCase().indexOf(q) >= 0
+      || (row.pena||"").toLowerCase().indexOf(q) >= 0;
+    var mt = !activeTitulo || currentTitulo.indexOf(activeTitulo) === 0;
+    show.push(mf && ms && mt ? true : false);
+  });
+
+  // Paso 2: para cada fila de estructura, ver si tiene algún artículo visible en su bloque
+  // Construir un índice: para cada índice de estructura, ¿hay algún true después hasta la siguiente estructura del mismo nivel?
+  var shouldShow = show.slice(); // copia
+  for (var i = 0; i < CP.length; i++) {
+    if (!CP[i].tipo) continue; // artículo, ya marcado
+    // Es estructura: buscar si hay algún artículo visible a continuación antes de otra fila del mismo tipo
+    var hasVisible = false;
+    for (var j = i + 1; j < CP.length; j++) {
+      if (CP[j].tipo === CP[i].tipo && j > i) break; // mismo nivel, nuevo bloque
+      if (!CP[j].tipo && show[j]) { hasVisible = true; break; }
+    }
+    shouldShow[i] = hasVisible;
+  }
+
+  // Paso 3: construir HTML
+  var html = "";
+  var dL = {grave:"🔴 Sí (grave)",menos_grave:"🟡 Sí (menos grave)",leve:"🟢 No (leve)",disp:"⚪ —"};
+  var dB = {grave:"badge-red",menos_grave:"badge-gold",leve:"badge-green",disp:"badge-disp"};
+  var pL = {ord:"Ordinario",abr:"Abreviado",rap:"Rápido",lev:"Leve",disp:"Disposición"};
+  var pB = {ord:"badge-blue",abr:"badge-blue",rap:"badge-warn",lev:"badge-muted",disp:"badge-disp"};
+
+  for (var i = 0; i < CP.length; i++) {
+    var row = CP[i];
+    if (!shouldShow[i] && show[i] === null) continue; // estructura sin visibles, saltar
+    if (row.tipo === "titulo") {
+      if (shouldShow[i]) html += "<tr class=\"row-titulo\"><td colspan=\"5\">&#9656; " + row.texto + "</td></tr>";
+    } else if (row.tipo === "capitulo") {
+      if (shouldShow[i]) html += "<tr class=\"row-cap\"><td colspan=\"5\">&nbsp;&nbsp;&#9702; " + row.texto + "</td></tr>";
+    } else if (row.tipo === "seccion") {
+      if (shouldShow[i]) html += "<tr class=\"row-sec\"><td colspan=\"5\">&nbsp;&nbsp;&nbsp;&nbsp;&#183; " + row.texto + "</td></tr>";
+    } else {
+      if (!show[i]) continue;
+      visible++;
+      var isDisp = (row.det === "disp" || row.proc === "disp");
+      var dk = isDisp ? "disp" : (row.det||"leve");
+      var pk = isDisp ? "disp" : (row.proc||"ord");
+      var uid = "r" + visible;
+      var uid = "r" + visible;
+      var uid = "r" + visible;
+      var uid = "r" + visible;
+      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + "</td>" + "<td class=\"td-pena\" style=\"color:var(--text2)\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span style=\"color:var(--muted);font-size:10px\">Pena: </span>" + (row.pena||"") + "<br><span style=\"color:var(--muted);font-size:10px\">Procedimiento: </span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
+    }
+  }
+
+  if (!html) html = "<tr><td colspan=\"5\" style=\"text-align:center;padding:2rem;color:var(--muted)\">Sin resultados para &ldquo;" + q + "&rdquo;</td></tr>";
+  tbody.innerHTML = html;
+  document.getElementById("stat-total").textContent = total;
+  document.getElementById("stat-det").textContent = dets;
+  document.getElementById("stat-visible").textContent = visible;
+}
+renderTable("");
+document.getElementById("cp-search").addEventListener("input", function(e){ renderTable(e.target.value); });
+document.querySelectorAll(".filter-btn").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    if (btn.classList.contains("active") && btn.dataset.filter !== "all") {
+      // Desactivar — volver a Todos
+      document.querySelectorAll(".filter-btn").forEach(function(b){ b.classList.remove("active"); });
+      document.querySelector(".filter-btn[data-filter='all']").classList.add("active");
+      activeFilter = "all";
+    } else {
+      document.querySelectorAll(".filter-btn").forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      activeFilter = btn.dataset.filter;
+    }
+    renderTable(document.getElementById("cp-search").value);
+  });
+});
+function navTo(sectionId) {
+  document.querySelectorAll("#main-nav button").forEach(function(b){ b.classList.remove("active"); });
+  document.querySelectorAll(".section").forEach(function(s){ s.classList.remove("visible"); });
+  var btn = document.querySelector("#main-nav button[data-section='" + sectionId + "']");
+  if (btn) btn.classList.add("active");
+  var sec = document.getElementById(sectionId);
+  if (sec) sec.classList.add("visible");
+}
+document.querySelectorAll("#main-nav button").forEach(function(btn){
+  btn.addEventListener("click", function(){ navTo(btn.dataset.section); });
+});
+
+document.querySelectorAll(".lecrim-sidebar-item").forEach(function(item){
+  item.addEventListener("click", function(){
+    document.querySelectorAll(".lecrim-sidebar-item").forEach(function(i){ i.classList.remove("active"); });
+    item.classList.add("active");
+    document.getElementById("lecrim-content").innerHTML = lecrimData[item.dataset.panel] || "<p>Contenido próximamente.</p>";
+  });
+});
+
+document.querySelectorAll(".losc-sidebar-item").forEach(function(item){
+  item.addEventListener("click", function(){
+    document.querySelectorAll(".losc-sidebar-item").forEach(function(i){ i.classList.remove("active"); });
+    item.classList.add("active");
+    document.getElementById("losc-content").innerHTML = loscData[item.dataset.losc] || "<p>Contenido próximamente.</p>";
+  });
+});
+
+// ── LIBRO I: navegación ─────────────────────────────────────────
+function showL(n) {
+  document.getElementById("libro1-wrap").style.display = (n===1) ? "block" : "none";
+  document.getElementById("libro2-wrap").style.display = (n===2) ? "block" : "none";
+  document.getElementById("btn-l1").classList.toggle("active", n===1);
+  document.getElementById("btn-l2").classList.toggle("active", n===2);
+  if (n===1 && document.getElementById("l1-content").innerHTML.indexOf("Selecciona") >= 0) {
+    document.getElementById("l1-content").innerHTML = libro1Data["tpreliminar"];
+    document.querySelector("[data-l1='tpreliminar']").classList.add("active");
+  }
+}
+
+document.getElementById("l1-sidebar").addEventListener("click", function(e){
+  var item = e.target.closest("[data-l1]");
+  if (!item) return;
+  document.querySelectorAll("[data-l1]").forEach(function(i){ i.classList.remove("active"); });
+  item.classList.add("active");
+  document.getElementById("l1-content").innerHTML = libro1Data[item.dataset.l1] || "<p>Contenido próximamente.</p>";
+});
+
+document.querySelectorAll(".ises-item").forEach(function(item){
+  item.addEventListener("click", function(){
+    var key = item.dataset.ises;
+    if (key === "goto-detencion") {
+      navTo("lecrim");
+      setTimeout(function(){
+        var panel = document.querySelector("[data-panel='detencion']");
+        if (panel) {
+          document.querySelectorAll(".lecrim-sidebar-item").forEach(function(i){ i.classList.remove("active"); });
+          panel.classList.add("active");
+          document.getElementById("lecrim-content").innerHTML = lecrimData["detencion"];
+        }
+      }, 80);
+      return;
+    }
+    document.querySelectorAll(".ises-item").forEach(function(i){ i.classList.remove("active"); });
+    item.classList.add("active");
+    document.getElementById("ises-content").innerHTML = isesData[key] || "<p>Contenido próximamente.</p>";
+  });
+});
+// ── SELECTOR TÍTULO LIBRO II ────────────────────────────────────
+var activeTitulo = "";
+document.getElementById("cp-titulo-select").addEventListener("change", function(){
+  activeTitulo = this.value;
+  renderTable(document.getElementById("cp-search").value);
+});
+
+// ── SELECTOR APARTADO LIBRO I ───────────────────────────────────
+document.getElementById("l1-select").addEventListener("change", function(){
+  var key = this.value;
+  if (!key) return;
+  document.querySelectorAll("[data-l1]").forEach(function(i){ i.classList.remove("active"); });
+  var item = document.querySelector("[data-l1='" + key + "']");
+  if (item) item.classList.add("active");
+  document.getElementById("l1-content").innerHTML = libro1Data[key] || "<p>Contenido próximamente.</p>";
+});
+
+document.querySelectorAll("[data-ley]").forEach(function(item){
+  item.addEventListener("click", function(){
+    document.querySelectorAll("[data-ley]").forEach(function(i){ i.classList.remove("active"); });
+    item.classList.add("active");
+    document.getElementById("leyes-content").innerHTML = leyesData[item.dataset.ley] || "<p>Pr&#243;ximamente.</p>";
+  });
+});
+
+document.querySelectorAll("[data-prac]").forEach(function(item){
+  item.addEventListener("click", function(){
+    document.querySelectorAll("[data-prac]").forEach(function(i){ i.classList.remove("active"); });
+    item.classList.add("active");
+    document.getElementById("practico-content").innerHTML = practicoData[item.dataset.prac] || "<p>Pr&#243;ximamente.</p>";
+  });
+});
+// ── TOGGLE DESPLEGABLE CP TABLE (móvil) ──────────────────────────
+document.addEventListener("click", function(e){
+  var row = e.target.closest(".row-art");
+  if (!row) return;
+  var uid = row.dataset.uid;
+  if (!uid) return;
+  var detail = document.getElementById("d" + uid);
+  if (!detail) return;
+  detail.classList.toggle("open");
+});
