@@ -72,6 +72,72 @@ var practicoData = {
     + "</div>",
 
 
+  "daños": "<h3>Daños</h3>"
+    + "<div class='aviso bg-azul bl-marino p-05-08 mb-06 fs-11'>"
+    + "<strong>Clave: la cuantía.</strong> El coste de reparar o reponer lo dañado decide si es delito leve (hasta 400 €) o menos grave. "
+    + "Unir al atestado factura, presupuesto o tasación pericial, y fotografías anteriores a la reparación. "
+    + "Los daños dolosos se persiguen de oficio; los imprudentes (art. 267), solo con denuncia del perjudicado."
+    + "</div>"
+    + pracHead()
+    + prac('verde','263.1','Daños leves (hasta 400 €)','No','Leve','<strong>Regla general: no se detiene</strong> (art. 495 LECrim: solo si no tiene domicilio conocido o no presta fianza). Identificar, fotografiar el daño, pedir presupuesto de reparación y remitir el atestado al Juzgado.')
+    + prac('amarillo','263.1','Daños (más de 400 €)','Sí','Rápido','<strong>Circ.: la pena es solo de multa.</strong> Detener si es flagrante y no se le puede identificar o hay riesgo de que siga dañando. Si está identificado: investigado no detenido y citación al Juzgado de guardia (juicio rápido, art. 795.1.2.ª f LECrim). Testigos, cámaras y tasación.')
+    + prac('amarillo','263.2','Daños agravados: para impedir la actuación de la autoridad o en represalia, con sustancias venenosas o corrosivas, en bienes de uso público (mobiliario urbano, señales, contenedores), con ruina de la víctima o de especial gravedad','Sí','Rápido','Detención si es flagrante. Hacer constar en el atestado la circunstancia que agrava, por ejemplo que rompió el vehículo policial para impedir el traslado. Bienes públicos: informe de valoración del ayuntamiento u organismo titular.')
+    + prac('amarillo','265','Daños en vehículos, instalaciones o material de las FFCCS o de las Fuerzas Armadas (más de 1.000 €)','Sí','Abrev.','Detención. <strong>Es el tipo del vehículo policial dañado</strong>: si el daño supera 1.000 €, art. 265 (prisión 2–4 años); si no, 263.2.1.º. Peritación del taller o parque móvil. Reportaje fotográfico antes de reparar.')
+    + prac('amarillo','266','Daños mediante incendio, explosión u otro medio de similar potencia destructiva, o poniendo en peligro la vida o integridad de las personas','Sí','Abrev.','Detención. Asegurar la zona y avisar a bomberos. Recoger restos y acelerantes para Policía Científica. Si el incendio pone en peligro la vida o integridad de las personas, se aplica el art. 351 (incendio). Daños a medios de las FFCCS, patrimonio histórico o infraestructuras por estos medios: 4–8 años (266.3).')
+    + prac('amarillo','264','Daños informáticos: borrar, dañar o hacer inaccesibles datos, programas o documentos electrónicos ajenos, con resultado grave','Sí','Abrev.','Raramente flagrante. Recoger la denuncia y preservar las evidencias: no apagar ni manipular los equipos. Coordinar con la unidad de delitos tecnológicos.')
+    + prac('verde','267','Daños por imprudencia grave (más de 80.000 €)','No','Abrev.','Solo con denuncia del perjudicado; su perdón extingue la acción. Por debajo de 80.000 €, o sin imprudencia grave, no hay delito: vía civil. Frecuente en accidentes de tráfico: atestado e informe técnico.')
+    + prac('verde','LOSC 37.13','Daños o deslucimiento (pintadas, carteles) de bienes de uso público, o de bienes privados en la vía pública, sin delito','No','LOSC','Infracción leve, multa 100–600 €: acta-denuncia. Si limpiar o reparar tiene un coste, valorar el delito del art. 263.')
+    + "</tbody></table>"
+    + "<div class='caja-nota mt-05'>"
+    + "<strong class='c-rojo'>Entre parientes (art. 268):</strong> cónyuges no separados, ascendientes, descendientes y hermanos, y afines en primer grado si conviven, "
+    + "están exentos de responsabilidad penal por los daños que se causen entre sí (responden solo civilmente), "
+    + "salvo que haya violencia, intimidación o abuso de la vulnerabilidad de la víctima por edad o discapacidad. No se aplica a los extraños que participen."
+    + "</div>",
+
+  resistencia: "<h3>Resistencia y atentado</h3>"
+    + "<div class='aviso bg-azul bl-marino p-05-08 mb-06 fs-11'>"
+    + "<strong>De más a menos grave</strong> (los policías son agentes de la autoridad, art. 7.1 LO 2/1986):"
+    + "<ol class='m-lista lh-18'>"
+    + "<li><strong>Atentado (art. 550):</strong> agredir o acometer al agente, u oponerle resistencia grave con violencia o intimidación grave. Contra agentes: prisión 6 meses – 3 años.</li>"
+    + "<li><strong>Resistencia o desobediencia grave (art. 556.1):</strong> sin esa violencia o intimidación. Prisión 3 meses – 1 año o multa.</li>"
+    + "<li><strong>Desobediencia o resistencia no grave, negarse a identificarse o dar datos falsos (LOSC 36.6):</strong> infracción grave, 601–30.000 €.</li>"
+    + "<li><strong>Faltas de respeto a un agente (LOSC 37.4):</strong> infracción leve, 100–600 €. Solo es delito (leve, art. 556.2) la falta de respeto a la autoridad, no a sus agentes.</li>"
+    + "</ol></div>"
+    + pracHead()
+    + prac('amarillo','550','Atentado contra agentes: agredir, acometer (basta el ataque, aunque no cause lesión) u oponer resistencia grave con violencia o intimidación grave, de servicio o con ocasión de él','Sí','Rápido','Detención. En el atestado: qué hizo exactamente y contra qué agente; que los agentes iban identificados (uniforme, placa o aviso verbal) y actuaban en sus funciones. Parte de lesiones de cada agente. Testigos y grabaciones. Las lesiones se castigan además del atentado.')
+    + prac('amarillo','551','Atentado agravado: con armas u objetos peligrosos, lanzando objetos contundentes o líquidos inflamables, con vehículo de motor, o en motín en prisión','Sí','Abrev.','Detención. Intervenir y precintar el arma u objeto. Vehículo: inmovilizarlo y hacer reportaje fotográfico. Contra agentes: prisión 3 años y 1 día – 4 años y 6 meses.')
+    + prac('amarillo','554.2–3','Atentado contra quien auxilia a los agentes, contra bomberos, sanitarios o equipos de socorro en una emergencia, o contra vigilantes de seguridad privada que cooperan con las FFCCS','Sí','Rápido','Detención. Mismas penas que el atentado. Recoger la declaración y el parte de lesiones de cada víctima, e identificar a los vigilantes (TIP).')
+    + prac('amarillo','556.1','Resistencia o desobediencia grave a la autoridad o sus agentes, sin violencia ni intimidación graves','Sí','Rápido','<strong>Circ.: detener si la resistencia impide la actuación o persiste.</strong> Desobediencia: debe constar una orden previa, clara y concreta, de un agente identificado, y la negativa abierta a cumplirla. Recoger en el atestado las palabras exactas de la orden y de la respuesta. Si no es grave: LOSC 36.6.')
+    + prac('verde','LOSC 36.6','Desobediencia o resistencia no grave; negarse a identificarse o dar datos falsos','No','LOSC','Infracción grave, multa 601–30.000 €: acta-denuncia. Si no se puede identificar o se niega: traslado a dependencias solo para identificarle, máximo 6 horas (art. 16.2 LOSC). No es una detención.')
+    + prac('verde','LOSC 37.4','Faltas de respeto y consideración a un agente en sus funciones','No','LOSC','Infracción leve, multa 100–600 €. Anotar las expresiones exactas. Si son amenazas, valorar los arts. 169–171 CP.')
+    + prac('verde','556.2','Falta de respeto a la autoridad (no a sus agentes) en el ejercicio de sus funciones','No','Leve','Delito leve, multa 1–3 meses. Solo protege a la autoridad (alcaldes, jueces, fiscales…). A un policía se le aplica la LOSC 37.4.')
+    + "</tbody></table>"
+    + "<div class='caja-nota mt-05'>"
+    + "<strong class='c-rojo'>Fuera de servicio:</strong> si se agrede a un agente <strong>con ocasión</strong> de sus funciones (por ejemplo, en represalia por una actuación anterior), también es atentado. "
+    + "Si la agresión no tiene nada que ver con su cargo, son lesiones o el delito que corresponda."
+    + "</div>",
+
+  orden_publico: "<h3>Desórdenes públicos <span class=\"ises-badge\">LO 14/2022</span></h3>"
+    + "<div class='aviso bg-ambar bl-ambar p-05-08 mb-06 fs-11'>"
+    + "<strong>LO 14/2022 (en vigor 12/1/2023):</strong> suprime la sedición y reescribe el art. 557. "
+    + "El tipo agravado es ahora el 557.2 (multitud). Ya no existen el 557 ter ni el 559 (difusión de mensajes que inciten a los desórdenes)."
+    + "</div>"
+    + pracHead()
+    + prac('amarillo','557.1','Desórdenes públicos: en grupo y para atentar contra la paz pública, con violencia o intimidación sobre personas o cosas, cortando vías públicas con peligro para la vida o la salud, o invadiendo instalaciones y alterando gravemente servicios esenciales','Sí','Rápido','Detención de los autores identificados en el acto. <strong>Individualizar a cada detenido:</strong> qué hizo, cuándo y quién lo vio; no basta con que formara parte del grupo. Grabaciones propias y de cámaras. Lesiones, amenazas y daños se castigan aparte (557.6).')
+    + prac('amarillo','557.2','Desórdenes cometidos por una multitud cuyo número, organización y propósito sean idóneos para afectar gravemente el orden público','Sí','Abrev.','Detención. Prisión 3–5 años e inhabilitación. Documentar el número de personas, la organización (convocatoria, coordinación, material) y el propósito.')
+    + prac('amarillo','557.3','Desórdenes llevando instrumentos peligrosos o con pillaje','Sí','Abrev.','Pena en su mitad superior; con armas de fuego, pena superior en grado. Intervenir los instrumentos. Pillaje: inventariar los efectos recuperados y localizar a sus dueños.')
+    + prac('amarillo','557.5','Provocar una avalancha o estampida en un lugar concurrido, con peligro para la vida o la salud','Sí','Abrev.','Prisión 6 meses – 2 años. Identificar al autor y el medio (grito de alarma, bengala, gas). Testigos y grabaciones del recinto.')
+    + prac('amarillo','557 bis','Invadir u ocupar en grupo oficinas, establecimientos o locales (aunque estén abiertos al público), con perturbación relevante','Sí','Abrev.','<strong>Circ.: pena de prisión 3–6 meses o multa.</strong> Requerir antes a los ocupantes que salgan y dejar constancia. Detener si persisten o hay incidentes; si no, identificar y denunciar. Una vivienda no es este delito: usurpación (art. 245) o allanamiento (art. 202).')
+    + prac('amarillo','558','Perturbación grave del orden en juzgados, actos públicos, colegios electorales, oficinas públicas, centros docentes o espectáculos deportivos o culturales','Sí','Abrev.','<strong>Circ.: pena de prisión 3–6 meses o multa.</strong> Detener si la perturbación persiste tras el requerimiento. Se le puede prohibir acudir a esos lugares o eventos. Si no es grave: LOSC 36.1.')
+    + prac('amarillo','561','Falsa alarma: afirmar o simular un peligro o siniestro que moviliza a policía, sanitarios o salvamento','Sí','Abrev.','Identificar el origen: pedir a la sala (112, 091, 062) la grabación y el número de la llamada, y la relación de medios movilizados con su coste.')
+    + prac('verde','LOSC 36.3','Desórdenes en vías o espacios públicos, o cortar la vía con mobiliario urbano, vehículos, contenedores o neumáticos, con alteración grave, sin delito','No','LOSC','Infracción grave, multa 601–30.000 €: acta-denuncia con la identificación de los responsables.')
+    + prac('verde','LOSC 36.7','Negarse a disolver una reunión o manifestación cuando la autoridad lo ordena (art. 5 LO 9/1983)','No','LOSC','Infracción grave. Antes de disolver, avisar de forma audible y dejar constancia de la hora, el medio y quién dio la orden.')
+    + "</tbody></table>"
+    + "<div class='caja-nota mt-05'>"
+    + "<strong class='c-rojo'>Cortes de calle:</strong> solo son delito (557.1.b) si se hacen en grupo, con violencia o intimidación y con peligro para la vida o la salud. "
+    + "Sin eso, LOSC 36.3 si la alteración es grave, o 37.1 / 37.3 en una reunión o manifestación."
+    + "</div>",
+
   falsedades: "<h3>Falsedades documentales</h3>"
     + "<div class='aviso bg-azul bl-marino p-05-08 mb-06 fs-11'>"
     + "<strong>Situaci&#243;n habitual en patrulla:</strong> persona que exhibe DNI, TIE, permiso de conducci&#243;n o tarjeta de residencia que no es suyo o que est&#225; falsificado. "

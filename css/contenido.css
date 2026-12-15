@@ -143,3 +143,27 @@
 .tabla-fija { table-layout: fixed; }
 .puntero { cursor: pointer; }
 .sin-contorno { outline: none; }
+
+/* Móvil: cada fila de «Delitos frecuentes» en bloque. Aquí y no en estilos.css porque
+   tiene que ganar a .celda, que está en este archivo (sin @layer). */
+@media (max-width: 700px) {
+  .tabla-prac,.tabla-prac>tbody{display:block}
+  .tabla-prac>thead{display:none}
+  .tabla-prac>tbody>tr{
+    display:grid;
+    grid-template-columns:auto auto 1fr;
+    grid-template-areas:"art nombre nombre" "det proc proc" "act act act";
+    column-gap:10px;
+    row-gap:6px;
+    padding:12px 4px;
+    border-bottom:1px solid var(--border);
+  }
+  .tabla-prac>tbody>tr:last-child{border-bottom:none}
+  .tabla-prac>tbody>tr>td{display:block;padding:0;border:none;text-align:left;white-space:normal}
+  .tabla-prac>tbody>tr>td:nth-child(1){grid-area:art;white-space:nowrap;line-height:22px}
+  .tabla-prac>tbody>tr>td:nth-child(2){grid-area:nombre}
+  .tabla-prac>tbody>tr>td:nth-child(3){grid-area:det;white-space:nowrap}
+  .tabla-prac>tbody>tr>td:nth-child(4){grid-area:proc}
+  .tabla-prac>tbody>tr>td:nth-child(5){grid-area:act;font-size:14px;line-height:1.6}
+  .tabla-prac>tbody>tr:hover>td{background:none}
+}
