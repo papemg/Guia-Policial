@@ -219,6 +219,9 @@ footer strong{color:var(--accent);font-weight:600;font-family:var(--mono)}
   .cp-table tbody tr.row-art{cursor:pointer;-webkit-tap-highlight-color:rgba(26,58,107,.06)}
   .cp-table td.td-delito{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto;color:var(--text)}
   .cp-table td.td-delito table td,.cp-table td.td-delito table th{padding:4px!important}
+  /* Dentro de las tablas desplegables no se parte en cualquier letra: si no, Safari estrecha
+     una columna hasta una letra por línea («Ám-bi-t-o»). Se parte entre palabras o en los guiones. */
+  .cp-table td.td-delito table{overflow-wrap:break-word;word-break:normal;hyphens:manual;-webkit-hyphens:manual}
   .cp-table>tbody>tr.row-detail.open{display:block;background:var(--surface2)}
   .meta-movil{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
   .chevron{flex:none;width:8px;height:8px;margin-right:6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s var(--ease)}
