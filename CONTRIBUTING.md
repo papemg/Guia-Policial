@@ -23,6 +23,7 @@
 - [ ] Abres `index.html` con doble clic y la página carga sin errores (en el navegador: F12 → Consola).
 - [ ] La sección que has tocado se ve bien **en el móvil** (o con la ventana estrecha, unos 390 px), sin que la página se desplace hacia los lados.
 - [ ] El buscador del Código Penal encuentra lo que has añadido.
+- [ ] Si has tocado `css/`, `js/` o `datos/`, has ejecutado `node herramientas/versiones.js` (para que los navegadores descarguen la versión nueva y no usen la que tenían guardada).
 - [ ] Todo el texto está en **español**, con tildes y eñes correctas.
 
 ## 4. Normas de estilo del código
