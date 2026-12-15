@@ -64,3 +64,51 @@ function textoUmbrales(u) {
   if (!u) return "";
   return [u.columna, u.nota || ""].concat(u.filas.map(function (f) { return f.join(" "); })).join(" ");
 }
+
+// ── CÓDIGO PENAL: tablas desplegables (art. 371, listas de precursores) ──
+// t = [{titulo: texto del desplegable, fondo: clase de color de la cabecera,
+//       columnas: [títulos], nota: texto opcional bajo la tabla,
+//       filas: [ ["celda", ...]                         fila normal
+//              | {seccion: "texto"}                     fila de sección (ocupa todo el ancho)
+//              | {f: ["celda", ...], nuevo: true, soloUE: true} ]}]   fila marcada
+// nuevo: fondo ámbar y etiqueta «NUEVO 2026»; soloUE: etiqueta «solo UE».
+function tablasDesplegables(t) {
+  return t.map(function (d) {
+    var n = d.columnas.length;
+    var html = "<details class='mt-6px'><summary class='puntero fs-11 fw-600 c-azul-resumen'"
+      + " onclick='event.stopPropagation()'>" + d.titulo + "</summary>"
+      + "<table class='tabla mt-5px fs-11'><thead><tr>";
+    d.columnas.forEach(function (c) {
+      html += "<th class='celda-umbral " + d.fondo + " ta-izq'>" + c + "</th>";
+    });
+    html += "</tr></thead><tbody>";
+    d.filas.forEach(function (f) {
+      if (f.seccion) {
+        html += "<tr><td colspan='" + n + "' class='celda-umbral bg-seccion fw-600'>" + f.seccion + "</td></tr>";
+        return;
+      }
+      var celdas = Array.isArray(f) ? f : f.f;
+      var marcas = (f.nuevo ? "<span class='fs-9 fw-700 c-ambar-nuevo'>&nbsp;NUEVO 2026</span>" : "")
+        + (f.soloUE ? "<span class='fs-9 fw-700 c-gris-azulado'>&nbsp;solo UE</span>" : "");
+      html += f.nuevo ? "<tr class='bg-ambar'>" : "<tr>";
+      celdas.forEach(function (c, i) {
+        html += "<td class='celda-umbral'>" + c + (i === 0 ? marcas : "") + "</td>";
+      });
+      html += "</tr>";
+    });
+    html += "</tbody></table>";
+    if (d.nota) html += "<p class='fs-10 mt-2px c-gris-azulado'>" + d.nota + "</p>";
+    return html + "</details>";
+  }).join("");
+}
+
+// Texto de las tablas desplegables para el buscador (sin código HTML).
+function textoTablas(t) {
+  if (!t) return "";
+  return t.map(function (d) {
+    var filas = d.filas.map(function (f) {
+      return f.seccion || (Array.isArray(f) ? f : f.f).join(" ") + (f.soloUE ? " solo UE" : "");
+    });
+    return [d.titulo, d.columnas.join(" "), d.nota || ""].concat(filas).join(" ");
+  }).join(" ").replace(/<[^>]*>/g, "");
+}
