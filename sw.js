@@ -7,12 +7,12 @@
 // La lista y la VERSION las escribe herramientas/versiones.js: no las edites a mano.
 
 // <precarga>
-var VERSION = "3c7884c397";
+var VERSION = "488dcc83fc";
 var PRECARGA = [
   "css/estilos.css?v=619be3ac",
   "css/contenido.css?v=639a79cd",
   "js/ayudas.js?v=071d757f",
-  "datos/codigo-penal.js?v=0af51f3f",
+  "datos/codigo-penal.js?v=d14d5733",
   "datos/lecrim.js?v=968b2ddc",
   "datos/losc.js?v=1bd326a9",
   "datos/libro1.js?v=9c818628",
