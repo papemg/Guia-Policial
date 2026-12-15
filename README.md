@@ -2,7 +2,7 @@
 
 Compendio de la normativa fundamental aplicable al día a día policial: Código Penal con pena, detención y procedimiento de cada delito, delitos frecuentes con la actuación policial inmediata, LECrim e Instrucciones de la Secretaría de Estado de Seguridad (ISES), LOSC 4/2015 y otras leyes de interés para las Fuerzas y Cuerpos de Seguridad.
 
-**Web publicada (versión original, sin las mejoras de este repositorio):** https://pauan9616.github.io/Guia-Policial/
+**Web publicada:** https://papemg.github.io/Guia-Policial/ (la versión original, sin las mejoras de este repositorio, sigue en https://pauan9616.github.io/Guia-Policial/)
 
 > ⚠️ Herramienta de apoyo formativo e interno. Comprueba siempre la vigencia de cada norma en el [BOE](https://www.boe.es) antes de aplicarla.
 
