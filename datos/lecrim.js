@@ -2,7 +2,7 @@
 var lecrimData = {
   intro: "<h3>LECrim & ISES 10/2025 — Estructura</h3>"
     + "<p>La Ley de Enjuiciamiento Criminal (Real Decreto de 14 de septiembre de 1882, actualizada) es la norma procesal penal que regula la actuación de FFCCS desde la noticia del delito hasta la entrega a la autoridad judicial.</p>"
-    + "<p class=\"mt-06\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policíal, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. Deroga la ISES 1/2024.</p>"
+    + "<p class=\"mt-06\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policial, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. Deroga la ISES 1/2024.</p>"
     + "<p class=\"mt-06 c-dorado\">Materias de interes policíal:</p>"
     + "<p>Policía Judicial (282-298) · Detención (489-501) · Derechos del detenido (520) · Entrada y registro (545-578) · Intervención de comunicaciónes (579-588) · Juicio rápido (795-803) · Proc. abreviado (757-794) · Delito leve (962-977)</p>"
     + ref("ref-lecrim"),
@@ -17,12 +17,12 @@ var lecrimData = {
     + "<th class='celda-amplia encabezado'>&Oacute;rgano competente</th>"
     + "<th class='celda-amplia encabezado'>Actuaci&oacute;n PJ clave</th>"
     + "</tr></thead><tbody>"
-    + "<tr class='bg-rojo'><td class='celda-amplia fw-700 c-rojo'>&#128308; ORDINARIO</td>"
+    + "<tr class='bg-rojo'><td class='celda-amplia fw-700 c-rojo'><i class='dot dot-grave'></i>ORDINARIO</td>"
     + "<td class='celda-amplia fs-11'>Arts. 259&ndash;649 LECrim</td>"
     + "<td class='celda-amplia fs-11'>Delitos <strong>graves</strong>: pena privativa de libertad <strong>&gt;5 a&ntilde;os</strong></td>"
     + "<td class='celda-amplia fs-11'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Audiencia Provincial</strong> o <strong>Audiencia Nacional</strong> (terrorismo, crimen organizado)</td>"
     + "<td class='celda-amplia fs-11'>Atestado al JI. Detenido en 72h. Toda prueba requiere autorizaci&oacute;n judicial. Instrucci&oacute;n larga.</td></tr>"
-    + "<tr class='bg-ambar'><td class='celda-amplia fw-700 c-ambar'>&#128993; ABREVIADO</td>"
+    + "<tr class='bg-ambar'><td class='celda-amplia fw-700 c-ambar'><i class='dot dot-mg'></i>ABREVIADO</td>"
     + "<td class='celda-amplia fs-11'>Arts. 757&ndash;803 LECrim</td>"
     + "<td class='celda-amplia fs-11'>Pena privativa de libertad <strong>3 meses&ndash;5 a&ntilde;os</strong>, o cualquier otra pena de distinta naturaleza superior a 6 meses (art. 757 LECrim)</td>"
     + "<td class='celda-amplia fs-11'>Instrucci&oacute;n: JI &middot; Juicio oral: <strong>Juzgado de lo Penal</strong> (pena &le;5 a&ntilde;os) o <strong>AP</strong> (pena &gt;5 a&ntilde;os por acumulaci&oacute;n)</td>"
@@ -32,7 +32,7 @@ var lecrimData = {
     + "<td class='celda-amplia fs-11'>Delitos menos graves <strong>&le;5 a&ntilde;os</strong> + flagrancia o autor conocido + instrucci&oacute;n sencilla. LO 1/2025: a&ntilde;ade allanamiento (202 CP) y usurpaci&oacute;n (245 CP)</td>"
     + "<td class='celda-amplia fs-11'><strong>Juzgado de Guardia</strong> (fase inicial). Juicio oral: <strong>Juzgado de lo Penal</strong>. Conformidad posible en el propio Juzgado de Guardia (art. 801)</td>"
     + "<td class='celda-amplia fs-11'>Atestado e imputado al Juzgado de Guardia de forma inmediata. PJ practica diligencias in situ. Si conformidad: sentencia en horas.</td></tr>"
-    + "<tr class='bg-verde'><td class='celda-amplia fw-700 c-verde'>&#128994; DELITO LEVE</td>"
+    + "<tr class='bg-verde'><td class='celda-amplia fw-700 c-verde'><i class='dot dot-leve'></i>DELITO LEVE</td>"
     + "<td class='celda-amplia fs-11'>Arts. 962&ndash;977 LECrim (LO 1/2015)</td>"
     + "<td class='celda-amplia fs-11'>Delitos leves: pena de multa o privativa de libertad <strong>&le;3 meses</strong>. Sustituye a las antiguas faltas (derogadas LO 1/2015)</td>"
     + "<td class='celda-amplia fs-11'><strong>Juzgado de Instrucci&oacute;n</strong>. Si es flagrante (lesi&oacute;n leve, hurto flagrante, amenaza leve, coacci&oacute;n leve, injuria): juicio inmediato ante <strong>Juzgado de Guardia</strong> (art. 962 LECrim)</td>"
@@ -183,7 +183,7 @@ var lecrimData = {
     + tr("Art. 802", "Recursos: apelaci&oacute;n ante la Audiencia Provincial. LO 1/2025: el acusado puede pedir declarar en &uacute;ltimo lugar (art. 701 LECrim).")
     + TBE
     + "<div class=\"mt-06 p-06-08 bg-ambar borde r-4 fs-11\">"
-    + "<strong class=\"c-ambar\">&#9888; Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
+    + "<strong class=\"c-ambar\">Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
     + "</div>",
 
   abreviado: "<h3>Procedimiento abreviado (Arts. 757-794 LECrim)</h3>"

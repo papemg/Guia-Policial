@@ -17,7 +17,7 @@ var leyesData = {
     + tr("Tribunal Constitucional", "NO es poder judicial. Ampara derechos fundamentales. Recurso de amparo al agotar v&#237;as ordinarias. Relevante policial: detenciones contrarias al art. 17 CE.")
     + TBE
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-marino'>&#128204; Referencia:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666' target='_blank'>BOE &#8212; LOPJ LO 6/1985 (texto consolidado)</a>"
+    + "<strong class='c-marino'>Referencia:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666' target='_blank'>BOE &#8212; LOPJ LO 6/1985 (texto consolidado)</a>"
     + "</div>",
 
   habeas: "<h3>LO 6/1984 &#8212; Procedimiento de H&#225;beas Corpus</h3>"
@@ -35,7 +35,7 @@ var leyesData = {
     + tr("<strong>Responsabilidad policial</strong>", "La negativa o dilaci&#243;n en tramitarlo puede constituir detenci&#243;n ilegal (art. 167 CP) y falta disciplinaria grave. Obligatorio tramitarlo aunque el agente est&#233; convencido de la legalidad de la detenci&#243;n.")
     + TBE
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-marino'>&#128204; Referencias:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1984-13158' target='_blank'>BOE &#8212; LO 6/1984 H&#225;beas Corpus</a> &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1982-11821#a17' target='_blank'>CE Art. 17.4</a>"
+    + "<strong class='c-marino'>Referencias:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1984-13158' target='_blank'>BOE &#8212; LO 6/1984 H&#225;beas Corpus</a> &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1982-11821#a17' target='_blank'>CE Art. 17.4</a>"
     + "</div>",
 
   ffccs: "<h3>LO 2/1986 &#8212; Ley Org&#225;nica de FFCCS</h3>"
@@ -75,7 +75,7 @@ var leyesData = {
     + tr("Art. 69 &#8212; Mantenimiento de medidas", "Las medidas cautelares se mantienen durante la tramitaci&#243;n del proceso penal e incluso durante la ejecutoria. El juez puede modificarlas o alzarlas seg&#250;n la evoluci&#243;n del caso.")
     + TBE
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-marino'>&#128204; Referencias:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760' target='_blank'>BOE &#8212; LO 1/2004 VG</a> &nbsp;|&nbsp; <a class='c-dorado' href='https://violenciagenero.igualdad.gob.es' target='_blank'>Portal VioGén</a> &nbsp;|&nbsp; Ver tambi&#233;n: ISES Operativas &#8594; ISES 1/2025 VioG&#233;n-2"
+    + "<strong class='c-marino'>Referencias:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760' target='_blank'>BOE &#8212; LO 1/2004 VG</a> &nbsp;|&nbsp; <a class='c-dorado' href='https://violenciagenero.igualdad.gob.es' target='_blank'>Portal VioGén</a> &nbsp;|&nbsp; Ver tambi&#233;n: ISES Operativas &#8594; ISES 1/2025 VioG&#233;n-2"
     + "</div>",
   extranjeria: "<h3>LO 4/2000 &#8212; Extranjer&#237;a: Infracciones y Detenci&#243;n</h3>"
     + "<p class='mb-06 fs-12'>LO 4/2000, de 11 de enero (texto consolidado). Solo arts. de aplicaci&#243;n policial directa. Se excluyen infracciones cuyo procedimiento corresponde a Inspecci&#243;n de Trabajo (arts. 52.c,d,e / 53.1.b / 53.2.a / 54.1.d,f).</p>"
@@ -84,7 +84,7 @@ var leyesData = {
 
     + "<table class='tabla fs-12 mb-05'>"
     + "<thead><tr>"
-    + "<th class='celda bg-rojo c-rojo ta-izq fs-10'>&#128308; MUY GRAVES (art. 54) &mdash; Multa 10.001&#8211;100.000 &euro; &middot; Prescr. 3 a&#241;os</th>"
+    + "<th class='celda bg-rojo c-rojo ta-izq fs-10'><i class='dot dot-grave'></i>MUY GRAVES (art. 54) &mdash; Multa 10.001&#8211;100.000 &euro; &middot; Prescr. 3 a&#241;os</th>"
     + "</tr></thead><tbody>"
     + "<tr><td class='celda'>"
     + "54.1.a) Participar en actividades contrarias a la seguridad nacional o que perjudiquen relaciones con otros pa&#237;ses.<br>"
@@ -97,7 +97,7 @@ var leyesData = {
 
     + "<table class='tabla fs-12 mb-05'>"
     + "<thead><tr>"
-    + "<th class='celda bg-ambar c-ambar ta-izq fs-10'>&#128993; GRAVES (art. 53) &mdash; Multa 501&#8211;10.000 &euro; o expulsi&#243;n &middot; Prescr. 2 a&#241;os</th>"
+    + "<th class='celda bg-ambar c-ambar ta-izq fs-10'><i class='dot dot-mg'></i>GRAVES (art. 53) &mdash; Multa 501&#8211;10.000 &euro; o expulsi&#243;n &middot; Prescr. 2 a&#241;os</th>"
     + "</tr></thead><tbody>"
     + "<tr><td class='celda'>"
     + "53.1.a) Encontrarse irregularmente en territorio espa&#241;ol por carecer de autorizaci&#243;n de estancia o residencia en vigor.<br>"
@@ -112,7 +112,7 @@ var leyesData = {
 
     + "<table class='tabla fs-12 mb-08'>"
     + "<thead><tr>"
-    + "<th class='celda bg-verde c-verde ta-izq fs-10'>&#128994; LEVES (art. 52) &mdash; Multa hasta 500 &euro; &middot; Prescr. 6 meses</th>"
+    + "<th class='celda bg-verde c-verde ta-izq fs-10'><i class='dot dot-leve'></i>LEVES (art. 52) &mdash; Multa hasta 500 &euro; &middot; Prescr. 6 meses</th>"
     + "</tr></thead><tbody>"
     + "<tr><td class='celda'>"
     + "52.a) No dar de alta en el padr&#243;n municipal o no comunicar cambio de domicilio en plazo.<br>"
@@ -145,7 +145,7 @@ var leyesData = {
     + TBE
 
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-rojo'>&#9888; Clave:</strong> La irregularidad documental (art. 53.1.a) es infracci&#243;n <strong>administrativa</strong>, no penal. No habilita por s&#237; sola a la detenci&#243;n penal. La detenci&#243;n cautelar del art. 61.d requiere expediente de expulsi&#243;n incoado. &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2000-544' target='_blank'>BOE &#8212; LO 4/2000 (texto consolidado)</a>"
+    + "<strong class='c-rojo'>Clave:</strong> La irregularidad documental (art. 53.1.a) es infracci&#243;n <strong>administrativa</strong>, no penal. No habilita por s&#237; sola a la detenci&#243;n penal. La detenci&#243;n cautelar del art. 61.d requiere expediente de expulsi&#243;n incoado. &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2000-544' target='_blank'>BOE &#8212; LO 4/2000 (texto consolidado)</a>"
     + "</div>",
   deporte: "<h3>Ley 10/1990 &#8212; Ley del Deporte</h3><p class='c-gris'>Contenido en desarrollo. Pr&#243;ximamente.</p>",
   penitenciaria: "<h3>LO 1/1979 &#8212; Ley Penitenciaria</h3><p class='c-gris'>Contenido en desarrollo. Pr&#243;ximamente.</p>",

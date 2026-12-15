@@ -62,7 +62,7 @@ var practicoData = {
     + prac('rojo','253','Apropiaci&#243;n indebida','S&#237;','Abrev.','<strong>Casi nunca flagrante</strong> (el incumplimiento es posterior a la entrega l&#237;cita). Lo habitual: denuncia y atestado. Detener si el autor est&#225; presente y hay riesgo de fuga.')
     + "</tbody></table>"
     + "<div class='caja-nota-compacta mt-05'>"
-    + "<strong class='c-marino'>&#128204; Fuente:</strong> STS 351 y 352/2026, de 20 de mayo (recursos de casaci&oacute;n 3642/2023 y 4559/2023) &middot; LO 1/2026, de 8 de abril (BOE-A-2026-7966)"
+    + "<strong class='c-marino'>Fuente:</strong> STS 351 y 352/2026, de 20 de mayo (recursos de casaci&oacute;n 3642/2023 y 4559/2023) &middot; LO 1/2026, de 8 de abril (BOE-A-2026-7966)"
     + "</div>",
 
 
@@ -81,6 +81,6 @@ var practicoData = {
     + prac('verde','403','Intrusismo profesional (ejercer profesi&#243;n sin t&#237;tulo: m&#233;dico, abogado, agente de polic&#237;a...)','No','Abrev.','Detenci&#243;n si hay ejercicio activo y flagrante. Documentar la actividad ejercida y la falta de titulaci&#243;n.')
     + "</tbody></table>"
     + "<div class='caja-nota mt-05'>"
-    + "<strong class='c-rojo'>&#9888; Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
+    + "<strong class='c-rojo'>Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
     + "</div>",
 };

@@ -138,7 +138,7 @@ var isesData = {
     "<td class='celda'>Atestado al Ministerio Fiscal (no al Juzgado). Solo MF puede ordenar diligencias adicionales a la polic&iacute;a</td></tr>" +
     "</tbody></table>" +
     "<div class='caja-nota mt-08'>" +
-    "<strong class='c-rojo'>&#9888; Clave operativa:</strong> En menores de 14 años NO HAY detención policial. La conducción a dependencias es solo para entrega, no instructora. Cualquier declaración sin padres/tutores es nula. El abogado en 14-17 años es SIEMPRE de oficio y previo a cualquier diligencia." +
+    "<strong class='c-rojo'>Clave operativa:</strong> En menores de 14 años NO HAY detención policial. La conducción a dependencias es solo para entrega, no instructora. Cualquier declaración sin padres/tutores es nula. El abogado en 14-17 años es SIEMPRE de oficio y previo a cualquier diligencia." +
     "</div>",
 
   det_extranjeros: "<h3>Detención: Extranjeros vs Nacionales</h3>" +
@@ -188,7 +188,7 @@ var isesData = {
     "<td class='celda'>Misma protección que MENA extranjero</td></tr>" +
     "</tbody></table>" +
     "<div class='caja-nota mt-08'>" +
-    "<strong class='c-rojo'>&#9888; Clave operativa:</strong> La comunicación consular es INMEDIATA e IRRENUNCIABLE por parte del agente, aunque el detenido puede declinar recibirla. La omision de este derecho puede invalidar actuaciones. Verificar siempre si hay inmunidad diplomatica antes de actuar (lista MAEC)." +
+    "<strong class='c-rojo'>Clave operativa:</strong> La comunicación consular es INMEDIATA e IRRENUNCIABLE por parte del agente, aunque el detenido puede declinar recibirla. La omision de este derecho puede invalidar actuaciones. Verificar siempre si hay inmunidad diplomatica antes de actuar (lista MAEC)." +
     "</div>",
   registros: "<h3>ISES 14/2018 — Libros de Registro Oficiales</h3>" +
     "<p class=\"mb-05\">Regula los libros de registro oficiales de la Secretaría de Estado de Seguridad relacionados con limitaciones al derecho deambulatorio. Complementado por el Apéndice I de la ISES 10/2025.</p>" +
