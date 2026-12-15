@@ -1,0 +1,16 @@
+{
+  "name": "Compendio Jurídico Policial",
+  "short_name": "Guía Policial",
+  "description": "Código Penal, LECrim, LOSC e ISES para el día a día policial: pena, detención y procedimiento de cada delito.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f2f7",
+  "theme_color": "#1a3a6b",
+  "icons": [
+    {"src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

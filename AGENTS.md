@@ -33,7 +33,9 @@ Web estática en español: un compendio jurídico para policías (Código Penal,
 ## Cómo comprobar un cambio
 
 - Sintaxis: `node --check js/*.js datos/*.js`.
-- Si has tocado `css/`, `js/` o `datos/`, ejecuta `node herramientas/versiones.js` antes del commit: actualiza el `?v=` de cada archivo en `index.html` para que los navegadores (Safari en el iPhone, sobre todo) no sigan usando la versión antigua.
+- Si has tocado `css/`, `js/`, `datos/`, `iconos/` o `manifest.webmanifest`, ejecuta `node herramientas/versiones.js` antes del commit: actualiza el `?v=` de cada archivo en `index.html` y la lista y la `VERSION` de `sw.js`. Sin eso, los móviles con la app instalada no reciben la versión nueva.
+- La app funciona sin conexión gracias a `sw.js` (service worker). No edites a mano el bloque `<precarga>` de `sw.js`. Un archivo nuevo que cargue `index.html` entra solo en la lista; uno que se cargue de otra forma hay que añadirlo a mano en `herramientas/versiones.js`.
+- El logo está en `herramientas/logo.html`; los PNG de `iconos/` se generan con `herramientas/iconos.sh`.
 - Ábrelo en un navegador, incluido con 390 px de ancho, y revisa la consola: ningún error y nada que desborde hacia los lados.
 - Si el cambio es solo de estructura (refactorización), la página debe quedar **idéntica**: mismo texto y, en cada estado (pestañas, menús, filtros, búsquedas), el mismo estilo calculado y la misma posición de cada elemento. Compáralo antes y después.
 

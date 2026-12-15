@@ -5,10 +5,19 @@
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>Compendio Jurídico Policial</title>
   <meta name="theme-color" content="#1a3a6b"/>
+  <meta name="description" content="Código Penal, LECrim, LOSC e ISES para el día a día policial: pena, detención y procedimiento de cada delito."/>
+  <!-- App instalable (manifest.webmanifest, sw.js, iconos/) -->
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="iconos/favicon-32.png"/>
+  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-title" content="Guía Policial"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="css/estilos.css?v=501a5de0"/>
+  <link rel="stylesheet" href="css/estilos.css?v=619be3ac"/>
   <link rel="stylesheet" href="css/contenido.css?v=639a79cd"/>
 </head>
 <body>
@@ -448,7 +457,43 @@
 </section>
 
 </main>
-<footer><strong>CJP</strong> · Compendio Jurídico Policial · Uso interno y formativo · Verificar siempre vigencia en BOE antes de aplicar</footer>
+<footer>
+  <p><strong>CJP</strong> · Compendio Jurídico Policial · Uso interno y formativo · Verificar siempre vigencia en BOE antes de aplicar</p>
+  <p class="pie-app">
+    <button type="button" class="enlace-app" id="abrir-instalar">Instalar en el móvil y usar sin conexión</button>
+    <span class="estado-app" id="estado-app"></span>
+  </p>
+</footer>
+
+<!-- VENTANA: cómo instalar la app -->
+<dialog id="dlg-instalar" class="dialogo" aria-labelledby="dlg-instalar-titulo">
+  <div class="dialogo-cab">
+    <h2 id="dlg-instalar-titulo">Instalar la guía en el móvil</h2>
+    <button type="button" class="dialogo-cerrar" data-cerrar aria-label="Cerrar">×</button>
+  </div>
+  <p>La guía se puede instalar como una app: tendrá su icono en la pantalla de inicio, se abrirá a pantalla completa y <strong>funcionará sin cobertura</strong>.</p>
+
+  <button type="button" class="filter-btn active boton-instalar" id="boton-instalar" hidden>Instalar ahora</button>
+
+  <h3>iPhone (Safari)</h3>
+  <ol>
+    <li>Abre esta página en <strong>Safari</strong>.</li>
+    <li>Toca el botón <strong>Compartir</strong> <svg class="icono-compartir" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> (abajo en el centro, o arriba a la derecha en el iPad).</li>
+    <li>Baja y elige <strong>Añadir a pantalla de inicio</strong>.</li>
+    <li>Toca <strong>Añadir</strong>. Aparecerá el icono <strong>Guía Policial</strong>.</li>
+  </ol>
+
+  <h3>Android (Chrome)</h3>
+  <ol>
+    <li>Toca el menú <strong>⋮</strong> (arriba a la derecha).</li>
+    <li>Elige <strong>Instalar aplicación</strong> o <strong>Añadir a pantalla de inicio</strong>.</li>
+    <li>Confirma con <strong>Instalar</strong>.</li>
+  </ol>
+
+  <h3>Sin conexión</h3>
+  <p>Basta con abrir la guía una vez con conexión: queda guardada en el móvil y se puede consultar sin cobertura. Cada vez que la abras con conexión se actualiza sola a la última versión.</p>
+  <p class="dialogo-nota">Herramienta de apoyo formativo e interno. Comprueba siempre la vigencia de cada norma en el BOE antes de aplicarla.</p>
+</dialog>
 
 <!-- Orden de carga: ayudas → datos → app -->
 <script src="js/ayudas.js?v=071d757f"></script>
@@ -459,6 +504,6 @@
 <script src="datos/ises.js?v=0a45cc5e"></script>
 <script src="datos/leyes.js?v=de4a3e15"></script>
 <script src="datos/practico.js?v=ebe2f2cc"></script>
-<script src="js/app.js?v=6dfebcf5"></script>
+<script src="js/app.js?v=d52f8552"></script>
 </body>
 </html>

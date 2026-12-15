@@ -12,6 +12,10 @@ Este compendio, su contenido jurídico y el código original son obra de **[paua
 
 El autor original ha dejado el proyecto, así que el desarrollo continúa en este repositorio ([papemg/Guia-Policial](https://github.com/papemg/Guia-Policial)), que nació como bifurcación (*fork*) del original y ahora es el repositorio principal. Las aportaciones posteriores (reestructura en archivos, listas de precursores del art. 371, arreglos para móvil, vigilancia del BOE…) se indican en el historial de commits.
 
+## Instalar en el móvil
+
+La guía se puede instalar como una app (icono **Guía Policial** en la pantalla de inicio, a pantalla completa) y **funciona sin conexión**: basta con abrirla una vez con cobertura. En la web, al pie de la página, el enlace «Instalar en el móvil y usar sin conexión» explica cómo hacerlo en iPhone y Android.
+
 ## Qué contiene
 
 | Pestaña | Contenido |

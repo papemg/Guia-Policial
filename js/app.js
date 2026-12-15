@@ -294,3 +294,41 @@ document.addEventListener("click", function (e) {
   var contenido = layout && layout.querySelector(".lecrim-content,.losc-content");
   if (contenido) setTimeout(function () { contenido.scrollIntoView({behavior: "smooth", block: "start"}); }, 0);
 });
+
+// ── APP INSTALABLE: ventana de instrucciones, botón de Android y modo sin conexión ──
+(function () {
+  var dlg = document.getElementById("dlg-instalar");
+  var estado = document.getElementById("estado-app");
+  var botonInstalar = document.getElementById("boton-instalar");
+  var aviso = null;   // evento de Chrome (Android) para instalar desde la página
+
+  document.getElementById("abrir-instalar").addEventListener("click", function () {
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  });
+  dlg.addEventListener("click", function (e) {
+    // cerrar con la ×, o tocando fuera de la ventana
+    if (e.target.closest("[data-cerrar]") || e.target === dlg) dlg.close();
+  });
+
+  var instalada = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  if (instalada) estado.textContent = "App instalada · disponible sin conexión";
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    aviso = e;
+    botonInstalar.hidden = false;
+  });
+  botonInstalar.addEventListener("click", function () {
+    if (!aviso) return;
+    aviso.prompt();
+    aviso.userChoice.then(function () { aviso = null; botonInstalar.hidden = true; });
+  });
+  window.addEventListener("appinstalled", function () {
+    estado.textContent = "App instalada · disponible sin conexión";
+  });
+
+  // Sin conexión (sw.js). Solo en https o localhost: abriendo index.html con doble clic no hace nada.
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    navigator.serviceWorker.register("sw.js");
+  }
+})();
