@@ -26,7 +26,7 @@
   --shadow:0 2px 8px rgba(26,58,107,.10);
   --shadow2:0 4px 16px rgba(26,58,107,.14);
 }
-html{scroll-behavior:smooth;font-size:16px}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;min-height:100vh}
 
 /* HEADER */
@@ -186,14 +186,21 @@ header{flex-direction:row;justify-content:space-between;align-items:center;paddi
 
   /* CP TABLE móvil — colapsar pena y proc, mostrar desplegable */
   .cp-table{font-size:11px}
-  .cp-table td.td-pena,.cp-table th:nth-child(3){display:none}
-  .cp-table td.td-proc,.cp-table th:nth-child(5){display:none}
+  .cp-table td.td-pena,.cp-table>thead>tr>th:nth-child(3){display:none}
+  .cp-table td.td-proc,.cp-table>thead>tr>th:nth-child(5){display:none}
   .cp-table tbody tr.row-art{cursor:pointer}
   .cp-table tbody tr.row-detail{display:none}
   .cp-table tbody tr.row-detail.open{display:table-row;background:var(--bg2)}
   .cp-table tbody tr.row-detail td{padding:5px 8px 8px;border-bottom:2px solid var(--border);font-size:11px;color:var(--text2)}
-  .cp-table td.art-num{white-space:nowrap}
-  .cp-table td.td-det{white-space:nowrap;text-align:center}
+  /* Que la tabla quepa en pantallas estrechas (iPhone ~390px): permitir saltos de línea y reducir márgenes */
+  .cp-table th,.cp-table td{padding:.45rem .4rem}
+  .cp-table>thead>tr>th:first-child{width:auto!important}
+  .cp-table>thead>tr>th:nth-child(4){width:auto!important}
+  .cp-table td.art-num{white-space:normal;font-size:11px}
+  .cp-table td.td-det{white-space:normal;text-align:center}
+  .cp-table td.td-det .badge{white-space:normal;padding:2px 4px;letter-spacing:0}
+  .cp-table td.td-delito{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+  .cp-table td.td-delito table td,.cp-table td.td-delito table th{padding:3px 4px!important}
 }
 @media(max-width:480px){
   .card-grid{grid-template-columns:1fr}
