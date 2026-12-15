@@ -94,7 +94,12 @@ Las leyes cambian y la guía tiene que seguirlas. Para no depender de enterarse 
 
 **Qué leyes vigila** (texto consolidado del BOE, mediante su [API de datos abiertos](https://www.boe.es/datosabiertos/)):
 
-Código Penal, LECrim, LO 4/2015 (LOSC), LOPJ, LO 2/1986 (LOFCS), LO 1/2004 (violencia de género), LO 4/2000 (extranjería), LO 5/2000 (menores) y Ley 4/2009 (precursores de drogas).
+Código Penal, LECrim, LO 4/2015 (LOSC), LOPJ, LO 2/1986 (LOFCS), LO 1/2004 (violencia de género), LO 4/2000 (extranjería), LO 5/2000 (menores), Ley 4/2009 y RD 129/2017 (precursores de drogas).
+
+**Fuera del BOE**, por el art. 371 CP (precursores):
+
+- **UE**, cada día: los actos que modifican los Reglamentos (CE) 273/2004 y 111/2005 (lista de sustancias catalogadas), según la base de datos de la Oficina de Publicaciones de la UE (la de EUR-Lex).
+- **ONU**, solo de marzo a mayo (la Comisión de Estupefacientes se reúne en marzo): la Lista Roja de la JIFE y los documentos de decisiones de la CND. El art. 371 remite a los Cuadros I y II de la Convención de 1988, así que un cambio en la ONU cambia el delito sin que cambie el texto del BOE.
 
 **Cómo funciona:**
 
