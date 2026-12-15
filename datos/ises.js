@@ -191,31 +191,31 @@ var isesData = {
         [
           "Comunicación obligatoria",
           "Familiar o persona designada (art. 520.2.f LECrim)",
-          "<strong>Consul de su país INMEDIATAMENTE</strong> (art. 520.3 LECrim + art. 36 CV 1963). El detenido puede renunciar a la comunicación consular, pero debe ser informado del derecho sí o sí",
-          "Mismas garantias que nacional + notificación consular si lo solicita"
+          "<strong>Cónsul de su país INMEDIATAMENTE</strong> (art. 520.3 LECrim + art. 36 CV 1963). El detenido puede renunciar a la comunicación consular, pero debe ser informado del derecho sí o sí",
+          "Mismas garantías que nacional + notificación consular si lo solicita"
         ],
         [
           "Derecho a intérprete",
           "Solo si no comprende el castellano",
           "<strong>Siempre garantizado</strong> si no habla castellano: gratuito e inmediato desde la detención (art. 520.2.e LECrim). Lectura de derechos, declaración y todas las diligencias",
-          "Mismas garantias que extranjero no comunitario"
+          "Mismas garantías que extranjero no comunitario"
         ],
         [
           "Documentación",
           "DNI. Obligatorio portarlo (art. 9 LOSC)",
-          "Pasaporte + documento de situación regular. <strong>No puede privarsele de su documentación</strong> salvo investigación penal judicial (art. 13 LOSC)",
+          "Pasaporte + documento de situación regular. <strong>No puede privársele de su documentación</strong> salvo investigación penal judicial (art. 13 LOSC)",
           "Pasaporte o DNI de su país. Certificado de registro de ciudadano UE si reside más de 3 meses"
         ],
         [
           "Situación irregular",
           "No aplica",
-          "Irregularidad documental = infraccion administrativa (NO penal). No justifica detencion penal por si sola. Puede dar lugar a expediente de expulsión con detencion administrativa max. <strong>72h antes de CIE</strong>",
-          "No puede haber situacion irregular por libre circulación. Solo expulsión por orden publica o seguridad"
+          "Irregularidad documental = infracción administrativa (NO penal). No justifica detención penal por si sola. Puede dar lugar a expediente de expulsión con detención administrativa max. <strong>72h antes de CIE</strong>",
+          "No puede haber situación irregular por libre circulación. Solo expulsión por orden público o seguridad"
         ],
         [
-          "Plazo máximo detencion",
+          "Plazo máximo detención",
           "72 horas (art. 500 LECrim)",
-          "72 horas penal (igual). Detencion administrativa por expulsión: max. 72h, luego CIE con autorización judicial (max. 60 dias, art. 62 LO 4/2000)",
+          "72 horas penal (igual). Detención administrativa por expulsión: max. 72h, luego CIE con autorización judicial (max. 60 días, art. 62 LO 4/2000)",
           "72 horas (igual que nacional)"
         ],
         [
@@ -225,21 +225,21 @@ var isesData = {
           "Solo por razones graves de orden público o seguridad. Proporcionalidad exigida. Protección reforzada si lleva > 10 años en España"
         ],
         [
-          "Victima de TSH o VG",
+          "Víctima de TSH o VG",
           "Protección ISES 1/2025 y ISES 6/2016",
-          "<strong>Suspension inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 dias (TSH) · "
+          "<strong>Suspensión inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 días (TSH) · "
             + "Autorización de residencia temporal por colaboración. ISES 6/2016",
           "Mismas protecciones + libre circulación garantizada durante el procedimiento"
         ],
         [
-          "MENA (menor no acompanado)",
+          "MENA (menor no acompañado)",
           "No aplica",
-          "<strong>NO puede ser expulsado.</strong> Traslado inmediato a proteccion de menores. Comunicacion al MF. Registro en sistema MENA. Art. 35 LO 4/2000",
+          "<strong>NO puede ser expulsado.</strong> Traslado inmediato a protección de menores. Comunicación al MF. Registro en sistema MENA. Art. 35 LO 4/2000",
           "Misma protección que MENA extranjero"
         ]
       ]}) +
     "<div class='caja-nota mt-08'>" +
-    "<strong class='c-rojo'>Clave operativa:</strong> La comunicación consular es INMEDIATA e IRRENUNCIABLE por parte del agente, aunque el detenido puede declinar recibirla. La omision de este derecho puede invalidar actuaciones. Verificar siempre si hay inmunidad diplomatica antes de actuar (lista MAEC)." +
+    "<strong class='c-rojo'>Clave operativa:</strong> La comunicación consular es INMEDIATA e IRRENUNCIABLE por parte del agente, aunque el detenido puede declinar recibirla. La omisión de este derecho puede invalidar actuaciones. Verificar siempre si hay inmunidad diplomática antes de actuar (lista MAEC)." +
     "</div>",
   registros: "<h3>ISES 14/2018 — Libros de Registro Oficiales</h3>" +
     "<p class=\"mb-05\">Regula los libros de registro oficiales de la Secretaría de Estado de Seguridad relacionados con limitaciones al derecho deambulatorio. Complementado por el Apéndice I de la ISES 10/2025.</p>" +
