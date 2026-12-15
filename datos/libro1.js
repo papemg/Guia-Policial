@@ -90,73 +90,144 @@ var libro1Data = {
     + "</div>"
 
     + "<h3 class='m-subtitulo'>1. Por su naturaleza</h3>"
-    + "<table class='tabla fs-12 mb-08'>"
-    + "<thead><tr>"
-    + "<th class='celda encabezado'>Tipo</th>"
-    + "<th class='celda encabezado'>Penas incluidas</th>"
-    + "<th class='celda encabezado'>Art.</th>"
-    + "</tr></thead><tbody>"
-    + "<tr><td class='celda fw-600 c-rojo'>Privativas de libertad</td><td class='celda'>Prisión · Localización permanente · Responsabilidad personal subsidiaria por impago de multa</td><td class='celda mono fs-11'>35-37</td></tr>"
-    + "<tr><td class='celda fw-600 c-marino'>Privativas de otros derechos</td><td class='celda'>Inhabilitación absoluta · Inhabilitación especial · Suspensión de empleo · Privación del permiso de conducción o armas · Prohibiciones (residencia, aproximación, comunicación) · Privación de patria potestad · Trabajos en beneficio de la comunidad</td><td class='celda mono fs-11'>39-49</td></tr>"
-    + "<tr><td class='celda fw-600 c-ambar'>Multa</td><td class='celda'>Sistema de días-multa · Cuota: 2-400 €/día · Duración: mín. 10 días, máx. 2 años (graves) / 6 meses (menos graves)</td><td class='celda mono fs-11'>50-53</td></tr>"
-    + "</tbody></table>"
+    + tabla({clase: "tabla fs-12 mb-08",
+      th: "celda encabezado",
+      cabecera: ["Tipo", "Penas incluidas", "Art."],
+      columnas: ["celda fw-600 c-rojo", "celda", "celda mono fs-11"],
+      filas: [
+        [
+          "Privativas de libertad",
+          "Prisión · Localización permanente · Responsabilidad personal subsidiaria por impago de multa",
+          "35-37"
+        ],
+        [
+          {t: "Privativas de otros derechos", clase: "celda fw-600 c-marino"},
+          "Inhabilitación absoluta · Inhabilitación especial · Suspensión de empleo · Privación del permiso de conducción o armas · "
+            + "Prohibiciones (residencia, aproximación, comunicación) · Privación de patria potestad · Trabajos en beneficio de la comunidad",
+          "39-49"
+        ],
+        [
+          {t: "Multa", clase: "celda fw-600 c-ambar"},
+          "Sistema de días-multa · Cuota: 2-400 €/día · Duración: mín. 10 días, máx. 2 años (graves) / 6 meses (menos graves)",
+          "50-53"
+        ]
+      ]})
 
     + "<h3 class='m-subtitulo'>2. Por su gravedad (Art. 33)</h3>"
-    + "<table class='tabla fs-12 mb-08'>"
-    + "<thead><tr>"
-    + "<th class='celda bg-rojo c-rojo fs-10 w-22'><i class='dot dot-grave'></i>Graves</th>"
-    + "<th class='celda bg-ambar c-ambar fs-10 w-22'><i class='dot dot-mg'></i>Menos graves</th>"
-    + "<th class='celda bg-verde c-verde fs-10 w-22'><i class='dot dot-leve'></i>Leves</th>"
-    + "<th class='celda encabezado'>Consecuencia práctica</th>"
-    + "</tr></thead><tbody>"
-    + "<tr>"
-    + "<td class='celda va-arriba'>· Prisión permanente revisable<br>· Prisión &gt;5 años<br>· Inh. absoluta &gt;5 años<br>· Inh. especial &gt;5 años<br>· Suspensión empleo &gt;5 años<br>· Privación permiso &gt;8 años</td>"
-    + "<td class='celda va-arriba'>· Prisión 3 meses–5 años<br>· Inhabilitación 1–5 años<br>· Suspensión empleo 1–5 años<br>· Privación permiso 1–8 años<br>· Multa &gt;2 meses<br>· TBC &gt;30 días<br>· Loc. permanente 1–3 meses</td>"
-    + "<td class='celda va-arriba'>· Privación permiso 3m–1 año<br>· Multa 1–2 meses<br>· TBC 1–30 días<br>· Loc. permanente 1–3 meses</td>"
-    + "<td class='celda va-arriba fs-11'>"
-    + "<strong>Graves:</strong> Procedimiento ordinario · Competencia AP o AN<br><br>"
-    + "<strong>Menos graves:</strong> Proc. abreviado · Competencia JPI/JI<br><br>"
-    + "<strong>Leves:</strong> Juicio por delito leve · NO detención salvo sin domicilio o sin fianza (art. 495 LECrim)"
-    + "</td></tr></tbody></table>"
+    + tabla({clase: "tabla fs-12 mb-08",
+      th: "celda bg-rojo c-rojo fs-10 w-22",
+      cabecera: ["<i class='dot dot-grave'></i>Graves", {
+        t: "<i class='dot dot-mg'></i>Menos graves",
+        clase: "celda bg-ambar c-ambar fs-10 w-22"
+      }, {t: "<i class='dot dot-leve'></i>Leves", clase: "celda bg-verde c-verde fs-10 w-22"}, {t: "Consecuencia práctica", clase: "celda encabezado"}],
+      columnas: ["celda va-arriba", "celda va-arriba", "celda va-arriba", "celda va-arriba fs-11"],
+      filas: [
+        [
+          [
+            "· Prisión permanente revisable",
+            "· Prisión &gt;5 años",
+            "· Inh. absoluta &gt;5 años",
+            "· Inh. especial &gt;5 años",
+            "· Suspensión empleo &gt;5 años",
+            "· Privación permiso &gt;8 años"
+          ],
+          [
+            "· Prisión 3 meses–5 años",
+            "· Inhabilitación 1–5 años",
+            "· Suspensión empleo 1–5 años",
+            "· Privación permiso 1–8 años",
+            "· Multa &gt;2 meses",
+            "· TBC &gt;30 días",
+            "· Loc. permanente 1–3 meses"
+          ],
+          ["· Privación permiso 3m–1 año", "· Multa 1–2 meses", "· TBC 1–30 días", "· Loc. permanente 1–3 meses"],
+          "<strong>Graves:</strong> Procedimiento ordinario · Competencia AP o AN<br><br><strong>Menos graves:</strong> Proc. abreviado · Competencia JPI/JI<br>"
+            + "<br><strong>Leves:</strong> Juicio por delito leve · NO detención salvo sin domicilio o sin fianza (art. 495 LECrim)"
+        ]
+      ]})
 
     + "<h3 class='m-subtitulo'>3. Penas privativas de libertad — Duración</h3>"
-    + "<table class='tabla fs-12 mb-08'>"
-    + "<thead><tr>"
-    + "<th class='celda encabezado'>Pena</th>"
-    + "<th class='celda encabezado'>Duración</th>"
-    + "<th class='celda encabezado'>Notas</th>"
-    + "</tr></thead><tbody>"
-    + "<tr><td class='celda fw-600 c-rojo'>Prisión permanente revisable</td><td class='celda'>Indefinida</td><td class='celda fs-11'>Revisión a los 25 años (30 en terrorismo/org. criminal). Reservada para los delitos más graves (asesinato hiperagravado, genocidio...)</td></tr>"
-    + "<tr><td class='celda fw-600'>Prisión</td><td class='celda'>Mín. 3 meses — Máx. 20 años<br><small class='c-gris'>(excepcionalmente 25, 30 o 40 años)</small></td><td class='celda fs-11'>Pena &gt;5 años: mitad en régimen cerrado antes del 3er grado. Concurso real: suma con límites de 20-40 años</td></tr>"
-    + "<tr><td class='celda fw-600'>Localización permanente</td><td class='celda'>1 día — 3 meses</td><td class='celda fs-11'>Obliga a permanecer en domicilio o lugar fijado por el Juez. Propia de delitos leves.</td></tr>"
-    + "<tr><td class='celda fw-600'>R.P.S. (impago multa)</td><td class='celda'>1 día por cada 2 cuotas impagadas</td><td class='celda fs-11'>Responsabilidad personal subsidiaria. Máx.: la mitad de la pena de prisión que hubiera correspondido.</td></tr>"
-    + "</tbody></table>"
+    + tabla({clase: "tabla fs-12 mb-08",
+      th: "celda encabezado",
+      cabecera: ["Pena", "Duración", "Notas"],
+      columnas: ["celda fw-600", "celda", "celda fs-11"],
+      filas: [
+        [
+          {t: "Prisión permanente revisable", clase: "celda fw-600 c-rojo"},
+          "Indefinida",
+          "Revisión a los 25 años (30 en terrorismo/org. criminal). Reservada para los delitos más graves (asesinato hiperagravado, genocidio...)"
+        ],
+        [
+          "Prisión",
+          "Mín. 3 meses — Máx. 20 años<br><small class='c-gris'>(excepcionalmente 25, 30 o 40 años)</small>",
+          "Pena &gt;5 años: mitad en régimen cerrado antes del 3er grado. Concurso real: suma con límites de 20-40 años"
+        ],
+        [
+          "Localización permanente",
+          "1 día — 3 meses",
+          "Obliga a permanecer en domicilio o lugar fijado por el Juez. Propia de delitos leves."
+        ],
+        [
+          "R.P.S. (impago multa)",
+          "1 día por cada 2 cuotas impagadas",
+          "Responsabilidad personal subsidiaria. Máx.: la mitad de la pena de prisión que hubiera correspondido."
+        ]
+      ]})
 
     + "<h3 class='m-subtitulo'>4. Penas privativas de derechos — Resumen</h3>"
-    + "<table class='tabla fs-12 mb-08'>"
-    + "<thead><tr>"
-    + "<th class='celda encabezado'>Pena</th>"
-    + "<th class='celda encabezado'>Duración</th>"
-    + "<th class='celda encabezado'>Contenido</th>"
-    + "</tr></thead><tbody>"
-    + "<tr><td class='celda fw-600'>Inhabilitación absoluta</td><td class='celda'>6–20 años</td><td class='celda fs-11'>Pérdida de empleos y cargos públicos, derechos políticos, honores. Inhabilita para obtenerlos durante la condena.</td></tr>"
-    + "<tr><td class='celda fw-600'>Inhabilitación especial</td><td class='celda'>1–20 años</td><td class='celda fs-11'>Solo el empleo o cargo concreto y otros análogos. Más frecuente en delitos de funcionarios.</td></tr>"
-    + "<tr><td class='celda fw-600'>Suspensión de empleo</td><td class='celda'>1–6 años</td><td class='celda fs-11'>Priva del ejercicio sin perder el cargo. Menos grave que la inhabilitación.</td></tr>"
-    + "<tr><td class='celda fw-600'>Privación permiso conducción</td><td class='celda'>3 meses–10 años</td><td class='celda fs-11'>Habitual en delitos de tráfico. La policía ejecuta la retirada del carnet.</td></tr>"
-    + "<tr><td class='celda fw-600'>Privación tenencia/porte armas</td><td class='celda'>3 meses–10 años</td><td class='celda fs-11'>La policía retira y custodia el arma. Incluye armas de servicio si el condenado es FCSE.</td></tr>"
-    + "<tr><td class='celda fw-600'>Prohibición aproximación/comunicación</td><td class='celda'>Variable</td><td class='celda fs-11'>Esencial en VG y delitos contra personas. Su incumplimiento es delito de quebrantamiento (art. 468 CP).</td></tr>"
-    + "<tr><td class='celda fw-600'>Trabajos en beneficio comunidad (TBC)</td><td class='celda'>1 día–1 año</td><td class='celda fs-11'>Requiere consentimiento del penado. No se puede imponer sin él. Frecuente como sustitutivo.</td></tr>"
-    + "</tbody></table>"
+    + tabla({clase: "tabla fs-12 mb-08",
+      th: "celda encabezado",
+      cabecera: ["Pena", "Duración", "Contenido"],
+      columnas: ["celda fw-600", "celda", "celda fs-11"],
+      filas: [
+        [
+          "Inhabilitación absoluta",
+          "6–20 años",
+          "Pérdida de empleos y cargos públicos, derechos políticos, honores. Inhabilita para obtenerlos durante la condena."
+        ],
+        [
+          "Inhabilitación especial",
+          "1–20 años",
+          "Solo el empleo o cargo concreto y otros análogos. Más frecuente en delitos de funcionarios."
+        ],
+        ["Suspensión de empleo", "1–6 años", "Priva del ejercicio sin perder el cargo. Menos grave que la inhabilitación."],
+        [
+          "Privación permiso conducción",
+          "3 meses–10 años",
+          "Habitual en delitos de tráfico. La policía ejecuta la retirada del carnet."
+        ],
+        [
+          "Privación tenencia/porte armas",
+          "3 meses–10 años",
+          "La policía retira y custodia el arma. Incluye armas de servicio si el condenado es FCSE."
+        ],
+        [
+          "Prohibición aproximación/comunicación",
+          "Variable",
+          "Esencial en VG y delitos contra personas. Su incumplimiento es delito de quebrantamiento (art. 468 CP)."
+        ],
+        [
+          "Trabajos en beneficio comunidad (TBC)",
+          "1 día–1 año",
+          "Requiere consentimiento del penado. No se puede imponer sin él. Frecuente como sustitutivo."
+        ]
+      ]})
 
     + "<h3 class='m-subtitulo'>5. Penas accesorias automáticas (Arts. 55-56)</h3>"
-    + "<table class='tabla fs-12 mb-05'>"
-    + "<thead><tr>"
-    + "<th class='celda encabezado'>Pena principal</th>"
-    + "<th class='celda encabezado'>Accesoria automática</th>"
-    + "</tr></thead><tbody>"
-    + "<tr><td class='celda'>Prisión &gt;10 años</td><td class='celda'><strong>Inhabilitación absoluta</strong> durante el tiempo de condena (automática, no hace falta que el juez la imponga expresamente)</td></tr>"
-    + "<tr><td class='celda'>Prisión 1–10 años</td><td class='celda'>Inhabilitación especial para empleo o cargo público si el delito se relaciona con el ejercicio de funciones públicas</td></tr>"
-    + "</tbody></table>"
+    + tabla({clase: "tabla fs-12 mb-05",
+      th: "celda encabezado",
+      cabecera: ["Pena principal", "Accesoria automática"],
+      columnas: ["celda", "celda"],
+      filas: [
+        [
+          "Prisión &gt;10 años",
+          "<strong>Inhabilitación absoluta</strong> durante el tiempo de condena (automática, no hace falta que el juez la imponga expresamente)"
+        ],
+        [
+          "Prisión 1–10 años",
+          "Inhabilitación especial para empleo o cargo público si el delito se relaciona con el ejercicio de funciones públicas"
+        ]
+      ]})
 
     + "<div class='caja-nota mt-08'>"
     + "<strong class='c-marino'>Referencia:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a32' target='_blank'>BOE — CP Arts. 32-49</a>"

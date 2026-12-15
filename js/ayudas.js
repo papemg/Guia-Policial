@@ -112,3 +112,47 @@ function textoTablas(t) {
     return [d.titulo, d.columnas.join(" "), d.nota || ""].concat(filas).join(" ");
   }).join(" ").replace(/<[^>]*>/g, "");
 }
+
+// ── TABLAS GENÉRICAS (LECrim, Libro I, LOSC, ISES, Leyes) ─────────
+// t = {
+//   clase:    clases de <table>,
+//   th:       clase de las cabeceras (si una cabecera es {t, clase}, usa la suya),
+//   cabecera: ["Título", {t: "Título", clase: "..."}, ...]   (opcional),
+//   columnas: [clase de <td> de cada columna],
+//   filas:    [fila, ...]
+// }
+// fila  = [celda, ...] o {clase: clase de <tr>, celdas: [celda, ...]}
+// celda = "texto" | ["línea", "línea", ...] (se unen con <br>) | {t: texto o líneas, clase: clase propia}
+function tabla(t) {
+  var html = "<table class='" + t.clase + "'>";
+  if (t.cabecera) {
+    html += "<thead><tr>";
+    t.cabecera.forEach(function (c) {
+      var o = typeof c === "string" ? {t: c} : c;
+      html += "<th class='" + (o.clase || t.th) + "'>" + o.t + "</th>";
+    });
+    html += "</tr></thead>";
+  }
+  html += "<tbody>";
+  t.filas.forEach(function (f) {
+    var celdas = Array.isArray(f) ? f : f.celdas;
+    html += f.clase ? "<tr class='" + f.clase + "'>" : "<tr>";
+    celdas.forEach(function (c, i) {
+      var o = (typeof c === "string" || Array.isArray(c)) ? {t: c} : c;
+      var cls = o.clase !== undefined ? o.clase : t.columnas[i];
+      html += "<td class='" + cls + "'>" + (Array.isArray(o.t) ? o.t.join("<br>") : o.t) + "</td>";
+    });
+    html += "</tr>";
+  });
+  return html + "</tbody></table>";
+}
+
+// Esquema de tribunales (Leyes FFCCS → LOPJ): un nivel por fila, de arriba abajo.
+// n = [{fondo, nombre, desc, color: color de la descripción, cNombre: clases del nombre (opcional), clase: extra}]
+function esquemaTribunales(n) {
+  return "<table class='tabla fs-12 r-8 recortar'>" + n.map(function (x) {
+    return "<tr><td class='piramide " + x.fondo + (x.clase ? " " + x.clase : "") + "'>"
+      + "<span class='" + (x.cNombre || "c-blanco fw-700 fs-11") + "'>" + x.nombre + "</span>"
+      + "<br><span class='" + x.color + " fs-10'>" + x.desc + "</span></td></tr>";
+  }).join("") + "</table>";
+}

@@ -25,10 +25,13 @@ var practicoData = {
 
   agresion_sexual: "<h3>Agresi&#243;n Sexual (LO 10/2022 + LO 4/2023)</h3>"
     + "<div class='aviso bg-rojo bl-rojo p-05-08 mb-06 fs-11'>"
-    + "<strong>Reforma clave:</strong> La LO 10/2022 unific&#243; agresi&#243;n y abuso sexual bajo un &#250;nico tipo. Ya no existe el 'abuso sexual'. El eje es el <strong>consentimiento</strong>: si no hay consentimiento libre y expl&#237;cito, es agresi&#243;n sexual independientemente de que haya violencia o no. La LO 4/2023 elev&#243; la pena m&#237;nima de la violaci&#243;n con violencia/intimidaci&#243;n a 6 a&#241;os."
+    + "<strong>Reforma clave:</strong> La LO 10/2022 unific&#243; agresi&#243;n y abuso sexual bajo un &#250;nico tipo. Ya no existe el 'abuso sexual'. "
+    + "El eje es el <strong>consentimiento</strong>: si no hay consentimiento libre y expl&#237;cito, es agresi&#243;n sexual independientemente de que haya violencia o no. "
+    + "La LO 4/2023 elev&#243; la pena m&#237;nima de la violaci&#243;n con violencia/intimidaci&#243;n a 6 a&#241;os."
     + "</div>"
     + "<div class='aviso bg-ambar bl-ambar p-05-08 mb-06 fs-11'>"
-    + "<strong>Protocolo:</strong> Evitar que la v&#237;ctima se asee antes del reconocimiento forense. No repetir el relato innecesariamente. Traslado urgente a centro sanitario con protocolo SAVA (ISES 5/2023). Prueba preconstituida siempre que sea posible. Un solo relato forense al menor."
+    + "<strong>Protocolo:</strong> Evitar que la v&#237;ctima se asee antes del reconocimiento forense. No repetir el relato innecesariamente. "
+    + "Traslado urgente a centro sanitario con protocolo SAVA (ISES 5/2023). Prueba preconstituida siempre que sea posible. Un solo relato forense al menor."
     + "</div>"
     + pracHead()
     + prac('rojo','178.1','Agresi&#243;n sexual b&#225;sica (cualquier acto de significaci&#243;n sexual sin consentimiento, sin acceso carnal)','S&#237;','Abrev.','Detenci&#243;n. Protocolo SAVA. No lavar escena. Preservar prendas en bolsa de papel. Parte forense urgente. Cadena de custodia.')
@@ -44,10 +47,13 @@ var practicoData = {
     + "<div class='aviso bg-rojo bl-rojo p-06-1 mb-06 fs-11'>"
     + "<strong>LO 1/2026 (en vigor 10/4/2026) — Multirreincidencia y hurto de m&oacute;viles:</strong>"
     + "<ul class='m-lista lh-18'>"
-    + "<li><strong>Art. 234.2 (hurto leve &lt;400&euro;):</strong> si el autor acumula <strong>&ge;3 condenas previas por hurto de la misma naturaleza siendo al menos 1 leve</strong> &rarr; pena del tipo b&aacute;sico (pris&oacute;n 6-18 meses) en lugar de multa. No computan antecedentes cancelados.</li>"
+    + "<li><strong>Art. 234.2 (hurto leve &lt;400&euro;):</strong> si el autor acumula <strong>&ge;3 condenas previas por hurto de la misma naturaleza siendo al menos 1 leve</strong> &rarr; pena del tipo b&aacute;sico (pris&oacute;n 6-18 meses) en lugar de multa. "
+    + "No computan antecedentes cancelados.</li>"
     + "<li><strong>Art. 235.1.7&ordf; (multirreincidencia agravada):</strong> solo cuentan condenas MG o graves (no leves). Requiere &ge;3 condenas menos graves o graves del T&iacute;tulo XIII.</li>"
-    + "<li><strong>Art. 235.1.10&ordf; NUEVO:</strong> hurto agravado cuando el objeto sea <strong>tel&eacute;fono m&oacute;vil o dispositivo con datos personales</strong> (excluidos los que est&aacute;n en venta en comercios). Pena: pris&oacute;n 1-3 a&ntilde;os.</li>"
-    + "<li><strong>STS 351 y 352/2026 (20/5/2026):</strong> para aplicar 234.2 multirreincidencia, al menos 1 de las 3 condenas previas debe ser leve; para 235.1.7&ordf;, las 3 deben ser MG o graves. Las condenas anteriores al 10/4/2026 s&iacute; computan.</li>"
+    + "<li><strong>Art. 235.1.10&ordf; NUEVO:</strong> hurto agravado cuando el objeto sea <strong>tel&eacute;fono m&oacute;vil o dispositivo con datos personales</strong> (excluidos los que est&aacute;n en venta en comercios). "
+    + "Pena: pris&oacute;n 1-3 a&ntilde;os.</li>"
+    + "<li><strong>STS 351 y 352/2026 (20/5/2026):</strong> para aplicar 234.2 multirreincidencia, al menos 1 de las 3 condenas previas debe ser leve; para 235.1.7&ordf;, las 3 deben ser MG o graves. "
+    + "Las condenas anteriores al 10/4/2026 s&iacute; computan.</li>"
     + "</ul></div>"
     + pracHead()
     + prac('verde','234.1','Hurto leve (&lt;400&euro; · sin multirreincidencia)','No','Leve','Citar. Identificar. Verificar <strong>antecedentes en SIRAJ (Reg. Central de Penados — Ministerio de Justicia)</strong>: si tiene &ge;3 condenas previas por hurto (al menos 1 leve) &rarr; aplicar 234.2 multirreincidencia &rarr; <strong>pena de pris&oacute;n &rarr; detenci&oacute;n</strong> (LO 1/2026).')
@@ -68,7 +74,8 @@ var practicoData = {
 
   falsedades: "<h3>Falsedades documentales</h3>"
     + "<div class='aviso bg-azul bl-marino p-05-08 mb-06 fs-11'>"
-    + "<strong>Situaci&#243;n habitual en patrulla:</strong> persona que exhibe DNI, TIE, permiso de conducci&#243;n o tarjeta de residencia que no es suyo o que est&#225; falsificado. En todos los casos: <strong>aprehender el documento</strong>, consignar en el atestado y remitir al Juzgado."
+    + "<strong>Situaci&#243;n habitual en patrulla:</strong> persona que exhibe DNI, TIE, permiso de conducci&#243;n o tarjeta de residencia que no es suyo o que est&#225; falsificado. "
+    + "En todos los casos: <strong>aprehender el documento</strong>, consignar en el atestado y remitir al Juzgado."
     + "</div>"
     + pracHead()
     + prac('rojo','390','Falsificaci&#243;n de documento p&#250;blico por particular (alterar, simular, falsificar DNI, TIE, pasaporte...)','S&#237;','Ord.','Detenci&#243;n si flagrante. Aprehender el documento. Cotejo con SAID (Sistema Autom&#225;tico de Identificaci&#243;n Dactilar — huellas dactilares e impresiones de la escena del delito) y SIS II (Sistema de Informaci&#243;n Schengen — alertas europeas sobre personas y objetos buscados). Informe pericial de documentoscopia. Atestado al JCI si hay organizaci&#243;n.')
@@ -81,6 +88,8 @@ var practicoData = {
     + prac('verde','403','Intrusismo profesional (ejercer profesi&#243;n sin t&#237;tulo: m&#233;dico, abogado, agente de polic&#237;a...)','No','Abrev.','Detenci&#243;n si hay ejercicio activo y flagrante. Documentar la actividad ejercida y la falta de titulaci&#243;n.')
     + "</tbody></table>"
     + "<div class='caja-nota mt-05'>"
-    + "<strong class='c-rojo'>Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
+    + "<strong class='c-rojo'>Clave:</strong> Quien <strong>fabrica</strong> el documento responde por el art. 390 (m&#225;s grave). "
+    + "Quien solo lo <strong>usa</strong> sin haberlo fabricado responde por el 392/393 (pena inferior en grado). "
+    + "Pueden concurrir ambos si la misma persona fabrica y usa. El DNI ajeno sin falsificar es el <strong>393</strong>, no el 390."
     + "</div>",
 };

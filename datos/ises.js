@@ -81,112 +81,163 @@ var isesData = {
 
   det_comparativa: "<h3>Detención: Menores vs Mayores</h3>" +
     "<p class='mb-08 fs-12'>Fuentes: LORPM LO 5/2000 (arts. 17, 22 y 23) &middot; LECrim arts. 489-501 y 520 &middot; ISES 10/2025 (Sec. 10.2) &middot; ISES 1/2017</p>" +
-    "<table class='tabla fs-12'>" +
-    "<thead><tr>" +
-    "<th class='celda encabezado ta-izq ls-06'>Aspecto</th>" +
-    "<th class='celda bg-azul ta-izq c-marino fs-10 ls-06 mayus'>Mayores de 18 años</th>" +
-    "<th class='celda bg-ambar ta-izq c-ambar-oscuro fs-10 ls-06 mayus'>Menores de 14 años</th>" +
-    "<th class='celda bg-verde ta-izq c-verde fs-10 ls-06 mayus'>14-17 años</th>" +
-    "</tr></thead><tbody>" +
-    "<tr><td class='celda fw-600 bg-gris'>Marco legal</td>" +
-    "<td class='celda'>LECrim arts. 489-501 &middot; ISES 10/2025</td>" +
-    "<td class='celda'>Art. 19 CP (inimputables) &middot; ISES 1/2017</td>" +
-    "<td class='celda'>LORPM LO 5/2000 &middot; ISES 1/2017 &middot; ISES 10/2025 Sec.10.2</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Responsabilidad penal</td>" +
-    "<td class='celda'>Plena. CP y LECrim</td>" +
-    "<td class='celda'><strong class='c-rojo'>NINGUNA.</strong> No son imputables. No pueden ser detenidos en sentido estricto</td>" +
-    "<td class='celda'>Responsabilidad penal especial. Solo LORPM</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Plazo máximo detención</td>" +
-    "<td class='celda'><strong>72 horas</strong> desde la detención</td>" +
-    "<td class='celda'>No detención. Conducción inmediata. Entrega a padres/tutores o SS.SS.</td>" +
-    "<td class='celda'><strong class='c-rojo'>24 horas</strong> máximo (art. 17.4 LORPM). Puesto a disposición del Ministerio Fiscal</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Prórroga terrorismo</td>" +
-    "<td class='celda'>+48 h con autorizaci&oacute;n judicial (art. 520 bis LECrim)</td>" +
-    "<td class='celda'>No aplicable</td>" +
-    "<td class='celda'>72 h + prórroga 48 h con autorización judicial (art. 520 bis LECrim por remisión LORPM)</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Comunicación obligatoria</td>" +
-    "<td class='celda'>Familiar o persona designada (art. 520.2.f LECrim) &middot; Cónsul si es extranjero</td>" +
-    "<td class='celda'><strong>Inmediata</strong> a padres/tutores y al Ministerio Fiscal</td>" +
-    "<td class='celda'><strong>Inmediata</strong> a padres/tutores y al <strong>Ministerio Fiscal</strong> (no al Juzgado de Instrucción)</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Asistencia letrada</td>" +
-    "<td class='celda'>Abogado elegido o de oficio. Máx. 3 h desde notificación (art. 520.5 LECrim)</td>" +
-    "<td class='celda'>No detención, pero tiene derecho a ser asistido</td>" +
-    "<td class='celda'><strong>Siempre de oficio</strong> (art. 22.1 LORPM). Abogado presente desde el primer momento. Entrevista reservada previa a declaración</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Declaración</td>" +
-    "<td class='celda'>Voluntaria. Puede declarar o no. Con abogado presente</td>" +
-    "<td class='celda'>No se toma declaración sin presencia de padres/tutores</td>" +
-    "<td class='celda'>Voluntaria. <strong>Siempre con abogado Y con padres/tutores o representante legal</strong> (art. 17.2 LORPM)</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Custodia durante la detención</td>" +
-    "<td class='celda'>ACUDE (Área de Custodia de Detenidos). Separación por sexo y peligrosidad</td>" +
-    "<td class='celda'>No ACUDE. Espera en zona adecuada hasta entrega</td>" +
-    "<td class='celda'><strong>Dependencias separadas de adultos</strong> (art. 17.3 LORPM). Atención social, psicológica y médica según edad y características</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Incomunicación</td>" +
-    "<td class='celda'>Autorización judicial. Máx. 5 días (10 en terrorismo)</td>" +
-    "<td class='celda'><strong class='c-rojo'>PROHIBIDA</strong></td>" +
-    "<td class='celda'><strong class='c-rojo'>PROHIBIDA</strong> para menores de 16 años. Mayores de 16: solo terrorismo con autorizaci&oacute;n judicial</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Reseña e identificación</td>" +
-    "<td class='celda'>Reseña dactilar obligatoria. Fotograf&iacute;a. ACUDE</td>" +
-    "<td class='celda'>Solo identificación. Sin reseña dactilar ni fichero policial permanente</td>" +
-    "<td class='celda'>Reseña dactilar posible. Datos de carácter <strong>estrictamente confidencial</strong> (art. 4 Rgto LORPM). No acceso por terceros</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Puesta a disposición</td>" +
-    "<td class='celda'>Juzgado de Instrucción / Juzgado de Guardia</td>" +
-    "<td class='celda'>Entrega a padres/tutores o Servicios Sociales. Comunicación al Ministerio Fiscal</td>" +
-    "<td class='celda'><strong>Ministerio Fiscal</strong> (no al Juzgado de Instrucción). El MF dirige la investigación y decide sobre medidas cautelares</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Actuación policial posterior</td>" +
-    "<td class='celda'>Atestado al Juzgado de Guardia. Instructor: Juzgado</td>" +
-    "<td class='celda'>Informe a Servicios Sociales y al MF. Sin atestado penal</td>" +
-    "<td class='celda'>Atestado al Ministerio Fiscal (no al Juzgado). Solo MF puede ordenar diligencias adicionales a la polic&iacute;a</td></tr>" +
-    "</tbody></table>" +
+    tabla({clase: "tabla fs-12",
+      th: "celda encabezado ta-izq ls-06",
+      cabecera: ["Aspecto", {
+        t: "Mayores de 18 años",
+        clase: "celda bg-azul ta-izq c-marino fs-10 ls-06 mayus"
+      }, {
+        t: "Menores de 14 años",
+        clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 ls-06 mayus"
+      }, {t: "14-17 años", clase: "celda bg-verde ta-izq c-verde fs-10 ls-06 mayus"}],
+      columnas: ["celda fw-600 bg-gris", "celda", "celda", "celda"],
+      filas: [
+        [
+          "Marco legal",
+          "LECrim arts. 489-501 &middot; ISES 10/2025",
+          "Art. 19 CP (inimputables) &middot; ISES 1/2017",
+          "LORPM LO 5/2000 &middot; ISES 1/2017 &middot; ISES 10/2025 Sec.10.2"
+        ],
+        [
+          "Responsabilidad penal",
+          "Plena. CP y LECrim",
+          "<strong class='c-rojo'>NINGUNA.</strong> No son imputables. No pueden ser detenidos en sentido estricto",
+          "Responsabilidad penal especial. Solo LORPM"
+        ],
+        [
+          "Plazo máximo detención",
+          "<strong>72 horas</strong> desde la detención",
+          "No detención. Conducción inmediata. Entrega a padres/tutores o SS.SS.",
+          "<strong class='c-rojo'>24 horas</strong> máximo (art. 17.4 LORPM). Puesto a disposición del Ministerio Fiscal"
+        ],
+        [
+          "Prórroga terrorismo",
+          "+48 h con autorizaci&oacute;n judicial (art. 520 bis LECrim)",
+          "No aplicable",
+          "72 h + prórroga 48 h con autorización judicial (art. 520 bis LECrim por remisión LORPM)"
+        ],
+        [
+          "Comunicación obligatoria",
+          "Familiar o persona designada (art. 520.2.f LECrim) &middot; Cónsul si es extranjero",
+          "<strong>Inmediata</strong> a padres/tutores y al Ministerio Fiscal",
+          "<strong>Inmediata</strong> a padres/tutores y al <strong>Ministerio Fiscal</strong> (no al Juzgado de Instrucción)"
+        ],
+        [
+          "Asistencia letrada",
+          "Abogado elegido o de oficio. Máx. 3 h desde notificación (art. 520.5 LECrim)",
+          "No detención, pero tiene derecho a ser asistido",
+          "<strong>Siempre de oficio</strong> (art. 22.1 LORPM). Abogado presente desde el primer momento. Entrevista reservada previa a declaración"
+        ],
+        [
+          "Declaración",
+          "Voluntaria. Puede declarar o no. Con abogado presente",
+          "No se toma declaración sin presencia de padres/tutores",
+          "Voluntaria. <strong>Siempre con abogado Y con padres/tutores o representante legal</strong> (art. 17.2 LORPM)"
+        ],
+        [
+          "Custodia durante la detención",
+          "ACUDE (Área de Custodia de Detenidos). Separación por sexo y peligrosidad",
+          "No ACUDE. Espera en zona adecuada hasta entrega",
+          "<strong>Dependencias separadas de adultos</strong> (art. 17.3 LORPM). Atención social, psicológica y médica según edad y características"
+        ],
+        [
+          "Incomunicación",
+          "Autorización judicial. Máx. 5 días (10 en terrorismo)",
+          "<strong class='c-rojo'>PROHIBIDA</strong>",
+          "<strong class='c-rojo'>PROHIBIDA</strong> para menores de 16 años. Mayores de 16: solo terrorismo con autorizaci&oacute;n judicial"
+        ],
+        [
+          "Reseña e identificación",
+          "Reseña dactilar obligatoria. Fotograf&iacute;a. ACUDE",
+          "Solo identificación. Sin reseña dactilar ni fichero policial permanente",
+          "Reseña dactilar posible. Datos de carácter <strong>estrictamente confidencial</strong> (art. 4 Rgto LORPM). No acceso por terceros"
+        ],
+        [
+          "Puesta a disposición",
+          "Juzgado de Instrucción / Juzgado de Guardia",
+          "Entrega a padres/tutores o Servicios Sociales. Comunicación al Ministerio Fiscal",
+          "<strong>Ministerio Fiscal</strong> (no al Juzgado de Instrucción). El MF dirige la investigación y decide sobre medidas cautelares"
+        ],
+        [
+          "Actuación policial posterior",
+          "Atestado al Juzgado de Guardia. Instructor: Juzgado",
+          "Informe a Servicios Sociales y al MF. Sin atestado penal",
+          "Atestado al Ministerio Fiscal (no al Juzgado). Solo MF puede ordenar diligencias adicionales a la polic&iacute;a"
+        ]
+      ]}) +
     "<div class='caja-nota mt-08'>" +
     "<strong class='c-rojo'>Clave operativa:</strong> En menores de 14 años NO HAY detención policial. La conducción a dependencias es solo para entrega, no instructora. Cualquier declaración sin padres/tutores es nula. El abogado en 14-17 años es SIEMPRE de oficio y previo a cualquier diligencia." +
     "</div>",
 
   det_extranjeros: "<h3>Detención: Extranjeros vs Nacionales</h3>" +
     "<p class='mb-08 fs-12'>Fuentes: Art. 520 LECrim · Art. 36 Convenio de Viena Relaciones Consulares (1963) · LO 4/2000 Extranjería · ISES 10/2025 Sec. 10.4 · RD 1155/2024</p>" +
-    "<table class='tabla fs-12'>" +
-    "<thead><tr>" +
-    "<th class='celda encabezado ta-izq'>Aspecto</th>" +
-    "<th class='celda bg-azul ta-izq c-marino fs-10 mayus'>Nacional español</th>" +
-    "<th class='celda bg-verde ta-izq c-verde fs-10 mayus'>Extranjero (no comunitario)</th>" +
-    "<th class='celda bg-ambar ta-izq c-ambar-oscuro fs-10 mayus'>Ciudadano UE</th>" +
-    "</tr></thead><tbody>" +
-    "<tr><td class='celda fw-600 bg-gris'>Marco legal</td>" +
-    "<td class='celda'>LECrim · ISES 10/2025</td>" +
-    "<td class='celda'>LECrim · LO 4/2000 · Convenio de Viena 1963 · ISES 10/2025</td>" +
-    "<td class='celda'>LECrim · Directiva 2004/38/CE · RD 240/2007</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Comunicación obligatoria</td>" +
-    "<td class='celda'>Familiar o persona designada (art. 520.2.f LECrim)</td>" +
-    "<td class='celda'><strong>Consul de su país INMEDIATAMENTE</strong> (art. 520.3 LECrim + art. 36 CV 1963). El detenido puede renunciar a la comunicación consular, pero debe ser informado del derecho sí o sí</td>" +
-    "<td class='celda'>Mismas garantias que nacional + notificación consular si lo solicita</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Derecho a intérprete</td>" +
-    "<td class='celda'>Solo si no comprende el castellano</td>" +
-    "<td class='celda'><strong>Siempre garantizado</strong> si no habla castellano: gratuito e inmediato desde la detención (art. 520.2.e LECrim). Lectura de derechos, declaración y todas las diligencias</td>" +
-    "<td class='celda'>Mismas garantias que extranjero no comunitario</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Documentación</td>" +
-    "<td class='celda'>DNI. Obligatorio portarlo (art. 9 LOSC)</td>" +
-    "<td class='celda'>Pasaporte + documento de situación regular. <strong>No puede privarsele de su documentación</strong> salvo investigación penal judicial (art. 13 LOSC)</td>" +
-    "<td class='celda'>Pasaporte o DNI de su país. Certificado de registro de ciudadano UE si reside más de 3 meses</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Situación irregular</td>" +
-    "<td class='celda'>No aplica</td>" +
-    "<td class='celda'>Irregularidad documental = infraccion administrativa (NO penal). No justifica detencion penal por si sola. Puede dar lugar a expediente de expulsión con detencion administrativa max. <strong>72h antes de CIE</strong></td>" +
-    "<td class='celda'>No puede haber situacion irregular por libre circulación. Solo expulsión por orden publica o seguridad</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Plazo máximo detencion</td>" +
-    "<td class='celda'>72 horas (art. 500 LECrim)</td>" +
-    "<td class='celda'>72 horas penal (igual). Detencion administrativa por expulsión: max. 72h, luego CIE con autorización judicial (max. 60 dias, art. 62 LO 4/2000)</td>" +
-    "<td class='celda'>72 horas (igual que nacional)</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Expulsión judicial</td>" +
-    "<td class='celda'>No aplica</td>" +
-    "<td class='celda'>Posible sustitución de pena por expulsión (art. 89 CP) si pena > 1 año. Proh. reentrada 5-10 años. Si regresa: cumple condena pendiente</td>" +
-    "<td class='celda'>Solo por razones graves de orden público o seguridad. Proporcionalidad exigida. Protección reforzada si lleva > 10 años en España</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>Victima de TSH o VG</td>" +
-    "<td class='celda'>Protección ISES 1/2025 y ISES 6/2016</td>" +
-    "<td class='celda'><strong>Suspension inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 dias (TSH) · Autorización de residencia temporal por colaboración. ISES 6/2016</td>" +
-    "<td class='celda'>Mismas protecciones + libre circulación garantizada durante el procedimiento</td></tr>" +
-    "<tr><td class='celda fw-600 bg-gris'>MENA (menor no acompanado)</td>" +
-    "<td class='celda'>No aplica</td>" +
-    "<td class='celda'><strong>NO puede ser expulsado.</strong> Traslado inmediato a proteccion de menores. Comunicacion al MF. Registro en sistema MENA. Art. 35 LO 4/2000</td>" +
-    "<td class='celda'>Misma protección que MENA extranjero</td></tr>" +
-    "</tbody></table>" +
+    tabla({clase: "tabla fs-12",
+      th: "celda encabezado ta-izq",
+      cabecera: ["Aspecto", {
+        t: "Nacional español",
+        clase: "celda bg-azul ta-izq c-marino fs-10 mayus"
+      }, {
+        t: "Extranjero (no comunitario)",
+        clase: "celda bg-verde ta-izq c-verde fs-10 mayus"
+      }, {t: "Ciudadano UE", clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 mayus"}],
+      columnas: ["celda fw-600 bg-gris", "celda", "celda", "celda"],
+      filas: [
+        [
+          "Marco legal",
+          "LECrim · ISES 10/2025",
+          "LECrim · LO 4/2000 · Convenio de Viena 1963 · ISES 10/2025",
+          "LECrim · Directiva 2004/38/CE · RD 240/2007"
+        ],
+        [
+          "Comunicación obligatoria",
+          "Familiar o persona designada (art. 520.2.f LECrim)",
+          "<strong>Consul de su país INMEDIATAMENTE</strong> (art. 520.3 LECrim + art. 36 CV 1963). El detenido puede renunciar a la comunicación consular, pero debe ser informado del derecho sí o sí",
+          "Mismas garantias que nacional + notificación consular si lo solicita"
+        ],
+        [
+          "Derecho a intérprete",
+          "Solo si no comprende el castellano",
+          "<strong>Siempre garantizado</strong> si no habla castellano: gratuito e inmediato desde la detención (art. 520.2.e LECrim). Lectura de derechos, declaración y todas las diligencias",
+          "Mismas garantias que extranjero no comunitario"
+        ],
+        [
+          "Documentación",
+          "DNI. Obligatorio portarlo (art. 9 LOSC)",
+          "Pasaporte + documento de situación regular. <strong>No puede privarsele de su documentación</strong> salvo investigación penal judicial (art. 13 LOSC)",
+          "Pasaporte o DNI de su país. Certificado de registro de ciudadano UE si reside más de 3 meses"
+        ],
+        [
+          "Situación irregular",
+          "No aplica",
+          "Irregularidad documental = infraccion administrativa (NO penal). No justifica detencion penal por si sola. Puede dar lugar a expediente de expulsión con detencion administrativa max. <strong>72h antes de CIE</strong>",
+          "No puede haber situacion irregular por libre circulación. Solo expulsión por orden publica o seguridad"
+        ],
+        [
+          "Plazo máximo detencion",
+          "72 horas (art. 500 LECrim)",
+          "72 horas penal (igual). Detencion administrativa por expulsión: max. 72h, luego CIE con autorización judicial (max. 60 dias, art. 62 LO 4/2000)",
+          "72 horas (igual que nacional)"
+        ],
+        [
+          "Expulsión judicial",
+          "No aplica",
+          "Posible sustitución de pena por expulsión (art. 89 CP) si pena > 1 año. Proh. reentrada 5-10 años. Si regresa: cumple condena pendiente",
+          "Solo por razones graves de orden público o seguridad. Proporcionalidad exigida. Protección reforzada si lleva > 10 años en España"
+        ],
+        [
+          "Victima de TSH o VG",
+          "Protección ISES 1/2025 y ISES 6/2016",
+          "<strong>Suspension inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 dias (TSH) · "
+            + "Autorización de residencia temporal por colaboración. ISES 6/2016",
+          "Mismas protecciones + libre circulación garantizada durante el procedimiento"
+        ],
+        [
+          "MENA (menor no acompanado)",
+          "No aplica",
+          "<strong>NO puede ser expulsado.</strong> Traslado inmediato a proteccion de menores. Comunicacion al MF. Registro en sistema MENA. Art. 35 LO 4/2000",
+          "Misma protección que MENA extranjero"
+        ]
+      ]}) +
     "<div class='caja-nota mt-08'>" +
     "<strong class='c-rojo'>Clave operativa:</strong> La comunicación consular es INMEDIATA e IRRENUNCIABLE por parte del agente, aunque el detenido puede declinar recibirla. La omision de este derecho puede invalidar actuaciones. Verificar siempre si hay inmunidad diplomatica antes de actuar (lista MAEC)." +
     "</div>",
