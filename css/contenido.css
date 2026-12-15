@@ -17,7 +17,7 @@
 /* Celda de las tablas de umbrales (arts. 368-370 CP) */
 .celda-umbral { border: 1px solid #b8c0d8; padding: 3px 6px; }
 /* Cabecera gris de tabla */
-.encabezado { background: var(--surface2); font-size: 10px; color: var(--muted); text-transform: uppercase; }
+.encabezado { background: var(--surface2); font-size: 12px; color: var(--muted); font-weight: 600; }
 /* Número de artículo en la columna izquierda */
 .num-articulo { white-space: nowrap; vertical-align: top; font-weight: 600; font-size: 12px; font-family: var(--mono); }
 /* Recuadro gris de nota */
@@ -27,7 +27,7 @@
 /* Recuadro con barra de color a la izquierda (combinar con bl-* y bg-*) */
 .aviso { border-radius: 0 4px 4px 0; }
 /* Rótulo de grupo en menús laterales */
-.rotulo { padding: .6rem 0 .3rem; font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; font-weight: 600; }
+.rotulo { padding: 12px 0 4px; font-size: 13px; color: var(--muted); font-weight: 600; }
 /* Nivel del esquema de tribunales (LOPJ) */
 .piramide { padding: 10px 14px; text-align: center; }
 /* Desplegable <select> */
@@ -35,7 +35,7 @@
 /* Recuadro del aviso de uso */
 .aviso-uso { padding: .8rem 1rem; background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); }
 /* Leyenda bajo los filtros */
-.leyenda { padding: .3rem .2rem .6rem; line-height: 1.5; }
+.leyenda { padding: 4px 0; }
 
 /* ── Color de texto ── */
 .c-rojo { color: var(--danger); }

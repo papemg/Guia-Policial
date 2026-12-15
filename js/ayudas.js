@@ -22,11 +22,11 @@ function tr(a, b, clase) {
 // ── DELITOS FRECUENTES ───────────────────────────────────────────
 // Fila de la tabla de delitos frecuentes. color: "rojo" | "amarillo" | "verde".
 function prac(color, art, nombre, det, proc, actuacion) {
-  var emoji = color === "rojo" ? "&#128308;" : color === "amarillo" ? "&#128993;" : "&#128994;";
+  var punto = "<i class='dot " + (color === "rojo" ? "dot-grave" : color === "amarillo" ? "dot-mg" : "dot-leve") + "'></i>";
   return "<tr>"
     + "<td class='celda mono fs-11 c-marino sin-salto va-arriba'>" + art + "</td>"
     + "<td class='celda va-arriba'><strong>" + nombre + "</strong></td>"
-    + "<td class='celda va-arriba ta-centro'>" + emoji + " " + det + "</td>"
+    + "<td class='celda va-arriba ta-centro sin-salto'>" + punto + det + "</td>"
     + "<td class='celda va-arriba fs-11 c-gris'>" + proc + "</td>"
     + "<td class='celda va-arriba fs-11'>" + actuacion + "</td>"
     + "</tr>";

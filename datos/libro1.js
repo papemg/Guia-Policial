@@ -104,9 +104,9 @@ var libro1Data = {
     + "<h3 class='m-subtitulo'>2. Por su gravedad (Art. 33)</h3>"
     + "<table class='tabla fs-12 mb-08'>"
     + "<thead><tr>"
-    + "<th class='celda bg-rojo c-rojo fs-10 mayus w-22'>🔴 GRAVES</th>"
-    + "<th class='celda bg-ambar c-ambar fs-10 mayus w-22'>🟡 MENOS GRAVES</th>"
-    + "<th class='celda bg-verde c-verde fs-10 mayus w-22'>🟢 LEVES</th>"
+    + "<th class='celda bg-rojo c-rojo fs-10 w-22'><i class='dot dot-grave'></i>Graves</th>"
+    + "<th class='celda bg-ambar c-ambar fs-10 w-22'><i class='dot dot-mg'></i>Menos graves</th>"
+    + "<th class='celda bg-verde c-verde fs-10 w-22'><i class='dot dot-leve'></i>Leves</th>"
     + "<th class='celda encabezado'>Consecuencia práctica</th>"
     + "</tr></thead><tbody>"
     + "<tr>"
@@ -159,7 +159,7 @@ var libro1Data = {
     + "</tbody></table>"
 
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-marino'>📌 Referencia:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a32' target='_blank'>BOE — CP Arts. 32-49</a>"
+    + "<strong class='c-marino'>Referencia:</strong> <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a32' target='_blank'>BOE — CP Arts. 32-49</a>"
     + "</div>",
 
   t3c2: "<h3>Título III, Cap. II — Aplicación de las penas (Arts. 50-79)</h3>" +
