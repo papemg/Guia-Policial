@@ -6,6 +6,7 @@ var detBadge = {si:"badge-red",circ:"badge-gold",no:"badge-muted",disp:"badge-di
 var procLabel = {ord:"Ordinario",abr:"Abreviado",rap:"Rápido",lev:"Leve",disp:"Disposición"};
 var procBadge = {ord:"badge-blue",abr:"badge-green",rap:"badge-warn",lev:"badge-muted",disp:"badge-disp"};
 var activeFilter = "all";
+var NIVEL = {titulo: 1, capitulo: 2, seccion: 3};
 
 function renderTable(query) {
   var q = (query||"").toLowerCase().trim();
@@ -48,7 +49,9 @@ function renderTable(query) {
     // Es estructura: buscar si hay algún artículo visible a continuación antes de otra fila del mismo tipo
     var hasVisible = false;
     for (var j = i + 1; j < CP.length; j++) {
-      if (CP[j].tipo === CP[i].tipo && j > i) break; // mismo nivel, nuevo bloque
+      // El bloque acaba en la siguiente fila de estructura del mismo nivel o de uno superior
+      // (una sección acaba también donde empieza otro capítulo o título)
+      if (CP[j].tipo && NIVEL[CP[j].tipo] <= NIVEL[CP[i].tipo]) break;
       if (!CP[j].tipo && show[j]) { hasVisible = true; break; }
     }
     shouldShow[i] = hasVisible;
