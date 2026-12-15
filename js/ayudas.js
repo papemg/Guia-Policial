@@ -34,7 +34,7 @@ function prac(color, art, nombre, det, proc, actuacion) {
 
 // Cabecera de la tabla de delitos frecuentes (abre <table> y <tbody>).
 function pracHead() {
-  return "<table class='tabla fs-12 mb-08 tabla-fija'>"
+  return "<table class='tabla fs-12 mb-08 tabla-fija tabla-prac'>"
     + "<thead><tr>"
     + "<th class='celda encabezado w-58px'>Art.</th>"
     + "<th class='celda encabezado w-18'>Delito</th>"
