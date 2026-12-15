@@ -2,7 +2,7 @@
 
 Compendio de la normativa fundamental aplicable al día a día policial: Código Penal con pena, detención y procedimiento de cada delito, delitos frecuentes con la actuación policial inmediata, LECrim e Instrucciones de la Secretaría de Estado de Seguridad (ISES), LOSC 4/2015 y otras leyes de interés para las Fuerzas y Cuerpos de Seguridad.
 
-**Web publicada:** https://pauan9616.github.io/Guia-Policial/
+**Web publicada (versión original, sin las mejoras de este repositorio):** https://pauan9616.github.io/Guia-Policial/
 
 > ⚠️ Herramienta de apoyo formativo e interno. Comprueba siempre la vigencia de cada norma en el [BOE](https://www.boe.es) antes de aplicarla.
 
@@ -10,7 +10,7 @@ Compendio de la normativa fundamental aplicable al día a día policial: Código
 
 Este compendio, su contenido jurídico y el código original son obra de **[pauan9616](https://github.com/pauan9616)**, autor del repositorio original [pauan9616/Guia-Policial](https://github.com/pauan9616/Guia-Policial). Todo el mérito del trabajo de recopilación y redacción es suyo.
 
-Este repositorio ([papemg/Guia-Policial](https://github.com/papemg/Guia-Policial)) es una bifurcación (*fork*) para proponer mejoras al original mediante *pull requests*. Las aportaciones de la bifurcación se indican en el historial de commits.
+El autor original ha dejado el proyecto, así que el desarrollo continúa en este repositorio ([papemg/Guia-Policial](https://github.com/papemg/Guia-Policial)), que nació como bifurcación (*fork*) del original y ahora es el repositorio principal. Las aportaciones posteriores (reestructura en archivos, listas de precursores del art. 371, arreglos para móvil, vigilancia del BOE…) se indican en el historial de commits.
 
 ## Qué contiene
 
@@ -90,7 +90,7 @@ prac("rojo", "147.1", "Lesiones", "Sí", "Abrev.", "Detención…") // fila de d
 
 ## Vigilancia automática del BOE
 
-Las leyes cambian y la guía tiene que seguirlas. Para no depender de enterarse por casualidad, la bifurcación tiene una **vigilancia automática del BOE**: un pequeño servicio que funciona fuera de GitHub, en un equipo del mantenedor de la bifurcación, y que no modifica nunca el contenido de la guía.
+Las leyes cambian y la guía tiene que seguirlas. Para no depender de enterarse por casualidad, el repositorio tiene una **vigilancia automática del BOE**: un pequeño servicio que funciona fuera de GitHub, en un equipo de quien mantiene el repositorio, y que no modifica nunca el contenido de la guía.
 
 **Qué leyes vigila** (texto consolidado del BOE, mediante su [API de datos abiertos](https://www.boe.es/datosabiertos/)):
 
@@ -102,7 +102,7 @@ Código Penal, LECrim, LO 4/2015 (LOSC), LOPJ, LO 2/1986 (LOFCS), LO 1/2004 (vio
 2. Si un artículo cambia, descarga la versión nueva y la anterior y comprueba que el **texto legal** ha cambiado de verdad (ignora las notas editoriales del BOE y los retoques de metadatos).
 3. Abre **un issue por cada norma modificadora** en [papemg/Guia-Policial](https://github.com/papemg/Guia-Policial/issues?q=label%3A%22seguimiento+normativo%22), con la etiqueta `seguimiento normativo` y el título `BOE: <ley> modificado por <norma> (…)`. El issue incluye:
    - el enlace a la norma que modifica y la fecha de entrada en vigor;
-   - la lista de artículos afectados, con **en negrita los que aparecen en la guía** (los detecta leyendo los datos de la guía en la rama `main` del repositorio original);
+   - la lista de artículos afectados, con **en negrita los que aparecen en la guía** (los detecta leyendo los datos de la guía en la rama `main` de este repositorio);
    - para cada artículo, el texto anterior y el nuevo en formato *diff* (líneas con `-` eliminadas, con `+` añadidas) y el enlace al BOE.
 4. Si la misma norma modifica más artículos en días posteriores, los añade como comentario al mismo issue.
 
@@ -120,4 +120,4 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Si trabajas con un agente de IA, este de
 
 ## Licencia
 
-El repositorio original no indica ninguna licencia, así que el contenido y el código siguen siendo de su autor. Para reutilizarlos fuera de GitHub, consulta antes con [pauan9616](https://github.com/pauan9616).
+El repositorio original no indica ninguna licencia, así que el contenido y el código originales siguen siendo de su autor, [pauan9616](https://github.com/pauan9616). Para reutilizarlos fuera de GitHub, consulta antes con él.
