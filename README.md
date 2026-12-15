@@ -30,7 +30,7 @@ No hace falta instalar nada: descarga o clona el repositorio y **abre `index.htm
 
 ## Cómo se publica
 
-La web es estática y se publica con **GitHub Pages** desde la rama `main`: cualquier cambio que se fusione en `main` aparece en la web publicada en uno o dos minutos. Si tras una actualización ves la versión antigua, recarga la página sin caché (Ctrl+Mayús+R, o Cmd+Mayús+R en Mac).
+La web es estática y se publica con **GitHub Pages** desde la rama `master`: cualquier cambio que se fusione en `master` aparece en la web publicada en uno o dos minutos. Si tras una actualización ves la versión antigua, recarga la página sin caché (Ctrl+Mayús+R, o Cmd+Mayús+R en Mac).
 
 ## Estructura de archivos
 
@@ -102,7 +102,7 @@ Código Penal, LECrim, LO 4/2015 (LOSC), LOPJ, LO 2/1986 (LOFCS), LO 1/2004 (vio
 2. Si un artículo cambia, descarga la versión nueva y la anterior y comprueba que el **texto legal** ha cambiado de verdad (ignora las notas editoriales del BOE y los retoques de metadatos).
 3. Abre **un issue por cada norma modificadora** en [papemg/Guia-Policial](https://github.com/papemg/Guia-Policial/issues?q=label%3A%22seguimiento+normativo%22), con la etiqueta `seguimiento normativo` y el título `BOE: <ley> modificado por <norma> (…)`. El issue incluye:
    - el enlace a la norma que modifica y la fecha de entrada en vigor;
-   - la lista de artículos afectados, con **en negrita los que aparecen en la guía** (los detecta leyendo los datos de la guía en la rama `main` de este repositorio);
+   - la lista de artículos afectados, con **en negrita los que aparecen en la guía** (los detecta leyendo los datos de la guía en la rama principal (`master`) de este repositorio);
    - para cada artículo, el texto anterior y el nuevo en formato *diff* (líneas con `-` eliminadas, con `+` añadidas) y el enlace al BOE.
 4. Si la misma norma modifica más artículos en días posteriores, los añade como comentario al mismo issue.
 

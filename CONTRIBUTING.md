@@ -16,7 +16,7 @@
 2. Crea una **rama** con un nombre descriptivo (`art-371-precursores`, `fix-movil-ui`…).
 3. **Un tema por pull request.** No mezcles, por ejemplo, contenido nuevo con un arreglo visual: se revisan y se aceptan por separado.
 4. Escribe en el *pull request* **qué cambias, por qué y de dónde sale** (fuentes).
-5. Quien mantiene el repositorio ([papemg](https://github.com/papemg)) revisa el *pull request* y decide qué se incorpora a `main`.
+5. Quien mantiene el repositorio ([papemg](https://github.com/papemg)) revisa el *pull request* y decide qué se incorpora a `master`.
 
 ## 3. Antes de enviar, comprueba
 
