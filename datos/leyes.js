@@ -4,12 +4,44 @@ var leyesData = {
   lopj: "<h3>LO 6/1985 &#8212; LOPJ: Competencias judiciales</h3>"
     + "<p class='mb-08 fs-12'>Ley Org&#225;nica 6/1985, de 1 de julio. Regula la organizaci&#243;n y competencias de los &#243;rganos jurisdiccionales espa&#241;oles.</p>"
     + "<div class='my-08'>"+ esquemaTribunales([
-      {fondo: "bg-nivel1", nombre: "TRIBUNAL CONSTITUCIONAL", desc: "Control constitucional · Amparo · No es poder judicial", color: "c-blanco-tenue", cNombre: "c-oro fw-700 fs-11 ls-08"},
-      {fondo: "bg-nivel2", nombre: "TRIBUNAL SUPREMO — Sala 2&#170; Penal", desc: "Casaci&#243;n · Aforados nacionales (Ministros, Diputados, Senadores, Magistrados TS/AN)", color: "c-oro"},
-      {fondo: "bg-nivel3", nombre: "AUDIENCIA NACIONAL — JCI + Sala Penal", desc: "Terrorismo · Crimen organizado transnacional · Narcotr&#225;fico internacional · Falsificaci&#243;n de moneda · Delitos contra la Corona", color: "c-oro-claro"},
-      {fondo: "bg-nivel4", nombre: "TRIBUNALES SUPERIORES DE JUSTICIA — Sala Penal", desc: "Aforados auton&#243;micos · 2&#170; instancia penal · Recursos apelaci&#243;n contra AP", color: "c-azul-claro"},
-      {fondo: "bg-nivel5", nombre: "AUDIENCIAS PROVINCIALES", desc: "Delitos pena &gt;5 a&#241;os · Tribunal del Jurado · Recursos contra JI y JPI", color: "c-azul-claro"},
-      {fondo: "bg-nivel6", nombre: "JUZGADOS DE INSTRUCCI&#211;N · GUARDIA · JVM · MENORES · PENAL · LEVE", desc: "&#9733; Principal punto de contacto policial diario · Disponible 24h", color: "c-oro", clase: "borde-sup-oro"}
+      {
+        fondo: "bg-nivel1",
+        nombre: "TRIBUNAL CONSTITUCIONAL",
+        desc: "Control constitucional · Amparo · No es poder judicial",
+        color: "c-blanco-tenue",
+        cNombre: "c-oro fw-700 fs-11 ls-08"
+      },
+      {
+        fondo: "bg-nivel2",
+        nombre: "TRIBUNAL SUPREMO — Sala 2&#170; Penal",
+        desc: "Casaci&#243;n · Aforados nacionales (Ministros, Diputados, Senadores, Magistrados TS/AN)",
+        color: "c-oro"
+      },
+      {
+        fondo: "bg-nivel3",
+        nombre: "AUDIENCIA NACIONAL — JCI + Sala Penal",
+        desc: "Terrorismo · Crimen organizado transnacional · Narcotr&#225;fico internacional · Falsificaci&#243;n de moneda · Delitos contra la Corona",
+        color: "c-oro-claro"
+      },
+      {
+        fondo: "bg-nivel4",
+        nombre: "TRIBUNALES SUPERIORES DE JUSTICIA — Sala Penal",
+        desc: "Aforados auton&#243;micos · 2&#170; instancia penal · Recursos apelaci&#243;n contra AP",
+        color: "c-azul-claro"
+      },
+      {
+        fondo: "bg-nivel5",
+        nombre: "AUDIENCIAS PROVINCIALES",
+        desc: "Delitos pena &gt;5 a&#241;os · Tribunal del Jurado · Recursos contra JI y JPI",
+        color: "c-azul-claro"
+      },
+      {
+        fondo: "bg-nivel6",
+        nombre: "JUZGADOS DE INSTRUCCI&#211;N · GUARDIA · JVM · MENORES · PENAL · LEVE",
+        desc: "&#9733; Principal punto de contacto policial diario · Disponible 24h",
+        color: "c-oro",
+        clase: "borde-sup-oro"
+      }
     ]) + "</div>"
     + "<h3 class='mt-1'>Competencias por tipo de delito</h3>"
     + TBL
@@ -30,7 +62,8 @@ var leyesData = {
   habeas: "<h3>LO 6/1984 &#8212; Procedimiento de H&#225;beas Corpus</h3>"
     + "<p class='mb-06 fs-12'>Ley Org&#225;nica 6/1984, de 24 de mayo. Desarrollo del art. 17.4 CE. Control judicial inmediato de cualquier privaci&#243;n de libertad.</p>"
     + "<div class='bg-rojo borde-rojo r-4 p-07-1 mb-08 fs-12'>"
-    + "<strong class='c-rojo'>Obligaci&#243;n policial:</strong> Informar al detenido de su derecho al h&#225;beas corpus desde el momento de la detenci&#243;n (art. 520.2.h LECrim). Proporcionar el impreso de solicitud si lo pide. Tramitar con prioridad absoluta."
+    + "<strong class='c-rojo'>Obligaci&#243;n policial:</strong> Informar al detenido de su derecho al h&#225;beas corpus desde el momento de la detenci&#243;n (art. 520.2.h LECrim). "
+    + "Proporcionar el impreso de solicitud si lo pide. Tramitar con prioridad absoluta."
     + "</div>"
     + TBL
     + tr("<strong>&#191;Qui&#233;n puede solicitarlo?</strong><br><small>(Art. 3 LO 6/1984)</small>", "1) El propio detenido.<br>2) C&#243;nyuge o persona unida por an&#225;loga relaci&#243;n de afectividad.<br>3) Ascendientes, descendientes y hermanos.<br>4) Representantes legales del menor o incapaz.<br>5) El Ministerio Fiscal.<br>6) El Defensor del Pueblo.<br>7) El abogado del detenido.<br>8) El Juez o Tribunal, de oficio.")
@@ -65,7 +98,8 @@ var leyesData = {
   vg: "<h3>LO 1/2004 &#8212; Ley de Violencia de G&#233;nero (arts. operativos)</h3>"
     + "<p class='mb-06 fs-12'>LO 1/2004, de 28 de diciembre. Solo arts. con incidencia directa en la actuaci&#243;n policial. &#193;mbito: violencia f&#237;sica, ps&#237;quica, sexual, amenazas y coacciones del hombre sobre su pareja o expareja mujer.</p>"
     + "<div class='aviso bg-rojo bl-rojo p-06-1 mb-08 fs-12'>"
-    + "<strong class='c-rojo'>&#193;mbito:</strong> Solo aplica cuando el autor es hombre y la v&#237;ctima es o ha sido su pareja o expareja. Con o sin convivencia. No incluye violencia de hijos a padres ni entre hermanos (eso es violencia dom&#233;stica, art. 173.2 CP)."
+    + "<strong class='c-rojo'>&#193;mbito:</strong> Solo aplica cuando el autor es hombre y la v&#237;ctima es o ha sido su pareja o expareja. "
+    + "Con o sin convivencia. No incluye violencia de hijos a padres ni entre hermanos (eso es violencia dom&#233;stica, art. 173.2 CP)."
     + "</div>"
     + TBL
     + tr("Art. 31 &#8212; FFCCS", "Las FCSE adoptar&#225;n las medidas necesarias para la averiguaci&#243;n de los hechos y protecci&#243;n de la v&#237;ctima. <strong>Obligaci&#243;n de actuar aunque no haya denuncia</strong> si hay indicios de VG (ISES 1/2025). Elaborar&#225;n atestado y realizar&#225;n la valoraci&#243;n del riesgo (VPER) en el Sistema VioG&#233;n.")
@@ -95,7 +129,14 @@ var leyesData = {
       columnas: ["celda"],
       filas: [
         [
-          ["54.1.a) Participar en actividades contrarias a la seguridad nacional o que perjudiquen relaciones con otros pa&#237;ses.", "54.1.b) Introducci&#243;n ilegal en territorio espa&#241;ol de personas extranjeras eludiendo controles fronterizos (favorecimiento de inmigraci&#243;n ilegal). Comiso de veh&#237;culos/embarcaciones.", "54.1.c) Promoci&#243;n o favorecimiento de inmigaci&#243;n clandestina con &#225;nimo de lucro.", "54.1.e) Realizar conductas de discriminaci&#243;n por origen racial, &#233;tnico, nacional, religi&#243;n... con repercusi&#243;n econ&#243;mica o laboral grave.", "54.2.a) Reincidencia en infracciones graves cuando en un a&#241;o anterior se haya sancionado por dos graves de la misma naturaleza.", "54.2.b) El transporte de extranjeros sin comprobar validez de documentos y visados (responsable del transporte)."]
+          [
+            "54.1.a) Participar en actividades contrarias a la seguridad nacional o que perjudiquen relaciones con otros pa&#237;ses.",
+            "54.1.b) Introducci&#243;n ilegal en territorio espa&#241;ol de personas extranjeras eludiendo controles fronterizos (favorecimiento de inmigraci&#243;n ilegal). Comiso de veh&#237;culos/embarcaciones.",
+            "54.1.c) Promoci&#243;n o favorecimiento de inmigaci&#243;n clandestina con &#225;nimo de lucro.",
+            "54.1.e) Realizar conductas de discriminaci&#243;n por origen racial, &#233;tnico, nacional, religi&#243;n... con repercusi&#243;n econ&#243;mica o laboral grave.",
+            "54.2.a) Reincidencia en infracciones graves cuando en un a&#241;o anterior se haya sancionado por dos graves de la misma naturaleza.",
+            "54.2.b) El transporte de extranjeros sin comprobar validez de documentos y visados (responsable del transporte)."
+          ]
         ]
       ]})
 
@@ -105,7 +146,16 @@ var leyesData = {
       columnas: ["celda"],
       filas: [
         [
-          ["53.1.a) Encontrarse irregularmente en territorio espa&#241;ol por carecer de autorizaci&#243;n de estancia o residencia en vigor.", "53.1.c) Incurrir en ocultaci&#243;n dolosa o falsedad grave en cambios de nacionalidad, estado civil o domicilio.", "53.1.d) Incumplimiento de las medidas impuestas por seguridad p&#250;blica (presentaci&#243;n peri&#243;dica, alejamiento de fronteras...).", "53.1.e) Comisi&#243;n de tercera infracci&#243;n leve en un a&#241;o.", "53.1.f) Dar trabajo a extranjeros sin autorizaci&#243;n por cuenta ajena (un expediente por cada trabajador).", "53.1.g) Incumplimiento de obligaciones en materia de empadronamiento en t&#233;rminos que impidan o dificulten la determinaci&#243;n de su identidad o domicilio.", "53.1.h) Encontrarse trabajando sin autorizaci&#243;n de trabajo en ocupaci&#243;n/sector/&#225;mbito distinto al autorizado.", "53.1.i) Incumplimiento de las obligaciones de los menores extranjeros no acompa&#241;ados o de sus representantes."]
+          [
+            "53.1.a) Encontrarse irregularmente en territorio espa&#241;ol por carecer de autorizaci&#243;n de estancia o residencia en vigor.",
+            "53.1.c) Incurrir en ocultaci&#243;n dolosa o falsedad grave en cambios de nacionalidad, estado civil o domicilio.",
+            "53.1.d) Incumplimiento de las medidas impuestas por seguridad p&#250;blica (presentaci&#243;n peri&#243;dica, alejamiento de fronteras...).",
+            "53.1.e) Comisi&#243;n de tercera infracci&#243;n leve en un a&#241;o.",
+            "53.1.f) Dar trabajo a extranjeros sin autorizaci&#243;n por cuenta ajena (un expediente por cada trabajador).",
+            "53.1.g) Incumplimiento de obligaciones en materia de empadronamiento en t&#233;rminos que impidan o dificulten la determinaci&#243;n de su identidad o domicilio.",
+            "53.1.h) Encontrarse trabajando sin autorizaci&#243;n de trabajo en ocupaci&#243;n/sector/&#225;mbito distinto al autorizado.",
+            "53.1.i) Incumplimiento de las obligaciones de los menores extranjeros no acompa&#241;ados o de sus representantes."
+          ]
         ]
       ]})
 
@@ -115,7 +165,11 @@ var leyesData = {
       columnas: ["celda"],
       filas: [
         [
-          ["52.a) No dar de alta en el padr&#243;n municipal o no comunicar cambio de domicilio en plazo.", "52.b) Retraso hasta 3 meses en solicitud de renovaci&#243;n de autorizaciones caducadas.", "52.f) Encontrarse trabajando por cuenta propia sin autorizaci&#243;n, teniendo autorizaci&#243;n de residencia temporal."]
+          [
+            "52.a) No dar de alta en el padr&#243;n municipal o no comunicar cambio de domicilio en plazo.",
+            "52.b) Retraso hasta 3 meses en solicitud de renovaci&#243;n de autorizaciones caducadas.",
+            "52.f) Encontrarse trabajando por cuenta propia sin autorizaci&#243;n, teniendo autorizaci&#243;n de residencia temporal."
+          ]
         ]
       ]})
 
@@ -144,7 +198,8 @@ var leyesData = {
     + TBE
 
     + "<div class='caja-nota mt-08'>"
-    + "<strong class='c-rojo'>Clave:</strong> La irregularidad documental (art. 53.1.a) es infracci&#243;n <strong>administrativa</strong>, no penal. No habilita por s&#237; sola a la detenci&#243;n penal. La detenci&#243;n cautelar del art. 61.d requiere expediente de expulsi&#243;n incoado. &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2000-544' target='_blank'>BOE &#8212; LO 4/2000 (texto consolidado)</a>"
+    + "<strong class='c-rojo'>Clave:</strong> La irregularidad documental (art. 53.1.a) es infracci&#243;n <strong>administrativa</strong>, no penal. "
+    + "No habilita por s&#237; sola a la detenci&#243;n penal. La detenci&#243;n cautelar del art. 61.d requiere expediente de expulsi&#243;n incoado. &nbsp;|&nbsp; <a class='c-dorado' href='https://www.boe.es/buscar/act.php?id=BOE-A-2000-544' target='_blank'>BOE &#8212; LO 4/2000 (texto consolidado)</a>"
     + "</div>",
   deporte: "<h3>Ley 10/1990 &#8212; Ley del Deporte</h3><p class='c-gris'>Contenido en desarrollo. Pr&#243;ximamente.</p>",
   penitenciaria: "<h3>LO 1/1979 &#8212; Ley Penitenciaria</h3><p class='c-gris'>Contenido en desarrollo. Pr&#243;ximamente.</p>",

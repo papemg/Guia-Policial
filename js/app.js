@@ -59,7 +59,12 @@ function renderTable(query) {
 
   // Paso 3: construir HTML
   var html = "";
-  var dL = {grave:"<i class=\"dot dot-grave\"></i>Sí · grave",menos_grave:"<i class=\"dot dot-mg\"></i>Sí · menos grave",leve:"<i class=\"dot dot-leve\"></i>No · leve",disp:"<i class=\"dot dot-disp\"></i>—"};
+  var dL = {
+    grave:"<i class=\"dot dot-grave\"></i>Sí · grave",
+    menos_grave:"<i class=\"dot dot-mg\"></i>Sí · menos grave",
+    leve:"<i class=\"dot dot-leve\"></i>No · leve",
+    disp:"<i class=\"dot dot-disp\"></i>—"
+  };
   var dB = {grave:"badge-red",menos_grave:"badge-gold",leve:"badge-green",disp:"badge-disp"};
   var pL = {ord:"Ordinario",abr:"Abreviado",rap:"Rápido",lev:"Juicio leve",disp:"Disposición"};
   var pB = {ord:"badge-blue",abr:"badge-blue",rap:"badge-warn",lev:"badge-muted",disp:"badge-disp"};
@@ -83,7 +88,47 @@ function renderTable(query) {
       var uid = "r" + visible;
       var uid = "r" + visible;
       var uid = "r" + visible;
-      html += "<tr class=\"row-art\" data-uid=\"" + uid + "\">" + "<td class=\"art-num\">" + (row.art||"") + "</td>" + "<td class=\"td-delito\">" + (row.delito||"") + (row.umbrales ? " " + tablaUmbrales(row.umbrales) : "") + (row.tablas ? tablasDesplegables(row.tablas) : "") + "<div class=\"meta-movil\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span><span class=\"chevron\" aria-hidden=\"true\"></span></div>" + "</td>" + "<td class=\"td-pena c-texto2\">" + (row.pena||"") + "</td>" + "<td class=\"td-det\"><span class=\"badge " + dB[dk] + "\">" + dL[dk] + "</span></td>" + "<td class=\"td-proc\"><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>" + "<tr class=\"row-detail\" id=\"d" + uid + "\">" + "<td colspan=\"5\"><span class=\"detalle-rotulo\">Pena</span>" + (row.pena||"") + "<span class=\"detalle-rotulo\">Procedimiento</span><span class=\"badge " + pB[pk] + "\">" + pL[pk] + "</span></td>" + "</tr>";
+      html += "<tr class=\"row-art\" data-uid=\""
+        + uid
+        + "\">"
+        + "<td class=\"art-num\">"
+        + (row.art||"")
+        + "</td>"
+        + "<td class=\"td-delito\">"
+        + (row.delito||"")
+        + (row.umbrales ? " " + tablaUmbrales(row.umbrales) : "")
+        + (row.tablas ? tablasDesplegables(row.tablas) : "")
+        + "<div class=\"meta-movil\"><span class=\"badge "
+        + dB[dk]
+        + "\">"
+        + dL[dk]
+        + "</span><span class=\"chevron\" aria-hidden=\"true\"></span></div>"
+        + "</td>"
+        + "<td class=\"td-pena c-texto2\">"
+        + (row.pena||"")
+        + "</td>"
+        + "<td class=\"td-det\"><span class=\"badge "
+        + dB[dk]
+        + "\">"
+        + dL[dk]
+        + "</span></td>"
+        + "<td class=\"td-proc\"><span class=\"badge "
+        + pB[pk]
+        + "\">"
+        + pL[pk]
+        + "</span></td>"
+        + "</tr>"
+        + "<tr class=\"row-detail\" id=\"d"
+        + uid
+        + "\">"
+        + "<td colspan=\"5\"><span class=\"detalle-rotulo\">Pena</span>"
+        + (row.pena||"")
+        + "<span class=\"detalle-rotulo\">Procedimiento</span><span class=\"badge "
+        + pB[pk]
+        + "\">"
+        + pL[pk]
+        + "</span></td>"
+        + "</tr>";
     }
   }
 

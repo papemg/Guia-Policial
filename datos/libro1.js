@@ -102,7 +102,8 @@ var libro1Data = {
         ],
         [
           {t: "Privativas de otros derechos", clase: "celda fw-600 c-marino"},
-          "Inhabilitación absoluta · Inhabilitación especial · Suspensión de empleo · Privación del permiso de conducción o armas · Prohibiciones (residencia, aproximación, comunicación) · Privación de patria potestad · Trabajos en beneficio de la comunidad",
+          "Inhabilitación absoluta · Inhabilitación especial · Suspensión de empleo · Privación del permiso de conducción o armas · "
+            + "Prohibiciones (residencia, aproximación, comunicación) · Privación de patria potestad · Trabajos en beneficio de la comunidad",
           "39-49"
         ],
         [
@@ -115,14 +116,33 @@ var libro1Data = {
     + "<h3 class='m-subtitulo'>2. Por su gravedad (Art. 33)</h3>"
     + tabla({clase: "tabla fs-12 mb-08",
       th: "celda bg-rojo c-rojo fs-10 w-22",
-      cabecera: ["<i class='dot dot-grave'></i>Graves", {t: "<i class='dot dot-mg'></i>Menos graves", clase: "celda bg-ambar c-ambar fs-10 w-22"}, {t: "<i class='dot dot-leve'></i>Leves", clase: "celda bg-verde c-verde fs-10 w-22"}, {t: "Consecuencia práctica", clase: "celda encabezado"}],
+      cabecera: ["<i class='dot dot-grave'></i>Graves", {
+        t: "<i class='dot dot-mg'></i>Menos graves",
+        clase: "celda bg-ambar c-ambar fs-10 w-22"
+      }, {t: "<i class='dot dot-leve'></i>Leves", clase: "celda bg-verde c-verde fs-10 w-22"}, {t: "Consecuencia práctica", clase: "celda encabezado"}],
       columnas: ["celda va-arriba", "celda va-arriba", "celda va-arriba", "celda va-arriba fs-11"],
       filas: [
         [
-          ["· Prisión permanente revisable", "· Prisión &gt;5 años", "· Inh. absoluta &gt;5 años", "· Inh. especial &gt;5 años", "· Suspensión empleo &gt;5 años", "· Privación permiso &gt;8 años"],
-          ["· Prisión 3 meses–5 años", "· Inhabilitación 1–5 años", "· Suspensión empleo 1–5 años", "· Privación permiso 1–8 años", "· Multa &gt;2 meses", "· TBC &gt;30 días", "· Loc. permanente 1–3 meses"],
+          [
+            "· Prisión permanente revisable",
+            "· Prisión &gt;5 años",
+            "· Inh. absoluta &gt;5 años",
+            "· Inh. especial &gt;5 años",
+            "· Suspensión empleo &gt;5 años",
+            "· Privación permiso &gt;8 años"
+          ],
+          [
+            "· Prisión 3 meses–5 años",
+            "· Inhabilitación 1–5 años",
+            "· Suspensión empleo 1–5 años",
+            "· Privación permiso 1–8 años",
+            "· Multa &gt;2 meses",
+            "· TBC &gt;30 días",
+            "· Loc. permanente 1–3 meses"
+          ],
           ["· Privación permiso 3m–1 año", "· Multa 1–2 meses", "· TBC 1–30 días", "· Loc. permanente 1–3 meses"],
-          "<strong>Graves:</strong> Procedimiento ordinario · Competencia AP o AN<br><br><strong>Menos graves:</strong> Proc. abreviado · Competencia JPI/JI<br><br><strong>Leves:</strong> Juicio por delito leve · NO detención salvo sin domicilio o sin fianza (art. 495 LECrim)"
+          "<strong>Graves:</strong> Procedimiento ordinario · Competencia AP o AN<br><br><strong>Menos graves:</strong> Proc. abreviado · Competencia JPI/JI<br>"
+            + "<br><strong>Leves:</strong> Juicio por delito leve · NO detención salvo sin domicilio o sin fianza (art. 495 LECrim)"
         ]
       ]})
 

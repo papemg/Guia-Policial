@@ -83,7 +83,13 @@ var isesData = {
     "<p class='mb-08 fs-12'>Fuentes: LORPM LO 5/2000 (arts. 17, 22 y 23) &middot; LECrim arts. 489-501 y 520 &middot; ISES 10/2025 (Sec. 10.2) &middot; ISES 1/2017</p>" +
     tabla({clase: "tabla fs-12",
       th: "celda encabezado ta-izq ls-06",
-      cabecera: ["Aspecto", {t: "Mayores de 18 años", clase: "celda bg-azul ta-izq c-marino fs-10 ls-06 mayus"}, {t: "Menores de 14 años", clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 ls-06 mayus"}, {t: "14-17 años", clase: "celda bg-verde ta-izq c-verde fs-10 ls-06 mayus"}],
+      cabecera: ["Aspecto", {
+        t: "Mayores de 18 años",
+        clase: "celda bg-azul ta-izq c-marino fs-10 ls-06 mayus"
+      }, {
+        t: "Menores de 14 años",
+        clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 ls-06 mayus"
+      }, {t: "14-17 años", clase: "celda bg-verde ta-izq c-verde fs-10 ls-06 mayus"}],
       columnas: ["celda fw-600 bg-gris", "celda", "celda", "celda"],
       filas: [
         [
@@ -167,7 +173,13 @@ var isesData = {
     "<p class='mb-08 fs-12'>Fuentes: Art. 520 LECrim · Art. 36 Convenio de Viena Relaciones Consulares (1963) · LO 4/2000 Extranjería · ISES 10/2025 Sec. 10.4 · RD 1155/2024</p>" +
     tabla({clase: "tabla fs-12",
       th: "celda encabezado ta-izq",
-      cabecera: ["Aspecto", {t: "Nacional español", clase: "celda bg-azul ta-izq c-marino fs-10 mayus"}, {t: "Extranjero (no comunitario)", clase: "celda bg-verde ta-izq c-verde fs-10 mayus"}, {t: "Ciudadano UE", clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 mayus"}],
+      cabecera: ["Aspecto", {
+        t: "Nacional español",
+        clase: "celda bg-azul ta-izq c-marino fs-10 mayus"
+      }, {
+        t: "Extranjero (no comunitario)",
+        clase: "celda bg-verde ta-izq c-verde fs-10 mayus"
+      }, {t: "Ciudadano UE", clase: "celda bg-ambar ta-izq c-ambar-oscuro fs-10 mayus"}],
       columnas: ["celda fw-600 bg-gris", "celda", "celda", "celda"],
       filas: [
         [
@@ -215,7 +227,8 @@ var isesData = {
         [
           "Victima de TSH o VG",
           "Protección ISES 1/2025 y ISES 6/2016",
-          "<strong>Suspension inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 dias (TSH) · Autorización de residencia temporal por colaboración. ISES 6/2016",
+          "<strong>Suspension inmediata del expediente de expulsión.</strong> Periodo de reflexión 90 dias (TSH) · "
+            + "Autorización de residencia temporal por colaboración. ISES 6/2016",
           "Mismas protecciones + libre circulación garantizada durante el procedimiento"
         ],
         [

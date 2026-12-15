@@ -581,7 +581,10 @@ var CP = [
      ["2-Bromo-4’-cloropropiofenona", "Intermedio bromado", "4-CMC (clefedrona)"],
      ["Fenil-2-nitropropeno (P2NP)", "Precursor", "Anfetamina"]
    ],
-   nota:"Reglamento Delegado (UE) 2026/314, de 9 de febrero (DOUE L 2026/314, de 28/04/2026) &middot; Entrada en vigor: 18/05/2026 &middot; <b>Aplicable desde el 18/09/2026</b> &middot; Todas en categoría 1 (licencia + registro) &middot; Las propiofenonas bromadas están a un solo paso de síntesis de la catinona final &middot; Usos lícitos: bupropión (3’-cloropropiofenona), tolperisona (4’-metilpropiofenona) &middot; Aún no figuran en los Cuadros de la ONU."},
+   nota:"Reglamento Delegado (UE) 2026/314, de 9 de febrero (DOUE L 2026/314, de 28/04/2026) &middot; Entrada en vigor: 18/05/2026 &middot; "
+     + "<b>Aplicable desde el 18/09/2026</b> &middot; Todas en categoría 1 (licencia + registro) &middot; "
+     + "Las propiofenonas bromadas están a un solo paso de síntesis de la catinona final &middot; "
+     + "Usos lícitos: bupropión (3’-cloropropiofenona), tolperisona (4’-metilpropiofenona) &middot; Aún no figuran en los Cuadros de la ONU."},
   {titulo:"ONU — Cuadros I y II de la Convención de Viena de 1988",
    fondo:"bg-gris-azulado", columnas:["Sustancia", "Precursor de"],
    filas:[
@@ -623,7 +626,10 @@ var CP = [
      ["Ácido clorhídrico", "Reactivo (cocaína, heroína…)"],
      ["Ácido sulfúrico", "Reactivo (cocaína)"]
    ],
-   nota:"* Ésteres metílico, etílico, propílico, isopropílico, butílico, isobutílico, sec-butílico y terc-butílico (Decisión CND 67/25, en vigor 03/12/2024: 16 ésteres + 4-piperidona y 1-boc-4-piperidona). En 2025 el PMK glicidato de metilo pasó del cuerpo del Cuadro I a esa nota (CND, 12/03/2025). Incluye las sales cuando existan (salvo las de ácido clorhídrico y sulfúrico) &middot; Total: 51 sustancias bajo control internacional (JIFE, Informe Precursores 2025) &middot; Lista oficial: «Lista Roja» de la JIFE."},
+   nota:"* Ésteres metílico, etílico, propílico, isopropílico, butílico, isobutílico, sec-butílico y terc-butílico (Decisión CND 67/25, en vigor 03/12/2024: 16 ésteres + 4-piperidona y 1-boc-4-piperidona). "
+     + "En 2025 el PMK glicidato de metilo pasó del cuerpo del Cuadro I a esa nota (CND, 12/03/2025). "
+     + "Incluye las sales cuando existan (salvo las de ácido clorhídrico y sulfúrico) &middot; "
+     + "Total: 51 sustancias bajo control internacional (JIFE, Informe Precursores 2025) &middot; Lista oficial: «Lista Roja» de la JIFE."},
   {titulo:"UE — Sustancias catalogadas (Regl. 273/2004 y 111/2005)",
    fondo:"bg-gris-azulado", columnas:["Sustancia", "Nº CAS", "Precursor de / umbral"],
    filas:[
@@ -690,7 +696,9 @@ var CP = [
      {seccion:"Categoría 4 — solo comercio exterior (Regl. 111/2005)"},
      ["Medicamentos de uso humano o veterinario con efedrina o pseudoefedrina", "—", "Metanfetamina"]
    ],
-   nota:"Incluye sales y, en la categoría 1, estereoisómeros (salvo catina) &middot; Umbrales = cantidades anuales del anexo II Regl. 273/2004 (por debajo, el operador de categoría 2 queda exento de registro) &middot; Cat. 1–3: comercio intra-UE (Regl. 273/2004) y con terceros países (Regl. 111/2005) &middot; <b>solo UE</b> = no figura en los Cuadros I y II de la ONU."},
+   nota:"Incluye sales y, en la categoría 1, estereoisómeros (salvo catina) &middot; "
+     + "Umbrales = cantidades anuales del anexo II Regl. 273/2004 (por debajo, el operador de categoría 2 queda exento de registro) &middot; "
+     + "Cat. 1–3: comercio intra-UE (Regl. 273/2004) y con terceros países (Regl. 111/2005) &middot; <b>solo UE</b> = no figura en los Cuadros I y II de la ONU."},
   {titulo:"España — Normativa aplicable",
    fondo:"bg-gris-azulado", columnas:["Ámbito", "Norma", "Contenido"],
    filas:[

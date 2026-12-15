@@ -2,13 +2,17 @@
 var lecrimData = {
   intro: "<h3>LECrim & ISES 10/2025 — Estructura</h3>"
     + "<p>La Ley de Enjuiciamiento Criminal (Real Decreto de 14 de septiembre de 1882, actualizada) es la norma procesal penal que regula la actuación de FFCCS desde la noticia del delito hasta la entrega a la autoridad judicial.</p>"
-    + "<p class=\"mt-06\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policial, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. Deroga la ISES 1/2024.</p>"
+    + "<p class=\"mt-06\">La ISES 10/2025 (Instrucción de la Secretaria de Estado de Seguridad, 15 de septiembre de 2025) actualiza el Procedimiento Integral de la Detención Policial, integrando jurisprudencia del TC y TS y recomendaciones del Defensor del Pueblo y la FGE. "
+    + "Deroga la ISES 1/2024.</p>"
     + "<p class=\"mt-06 c-dorado\">Materias de interes policíal:</p>"
-    + "<p>Policía Judicial (282-298) · Detención (489-501) · Derechos del detenido (520) · Entrada y registro (545-578) · Intervención de comunicaciónes (579-588) · Juicio rápido (795-803) · Proc. abreviado (757-794) · Delito leve (962-977)</p>"
+    + "<p>Policía Judicial (282-298) · Detención (489-501) · Derechos del detenido (520) · Entrada y registro (545-578) · "
+    + "Intervención de comunicaciónes (579-588) · Juicio rápido (795-803) · Proc. abreviado (757-794) · Delito leve (962-977)</p>"
     + ref("ref-lecrim"),
 
   procedimientos: "<h3>Tipos de procedimiento penal (LECrim)</h3>"
-    + "<p class='mb-06 fs-12'>El tipo de procedimiento lo determina el Juez seg&uacute;n la pena del delito. La PJ no lo elige, pero debe conocerlo para actuar correctamente (detener/citar, juzgado de destino, urgencia del atestado). Fuentes: arts. 14, 757, 795, 962 LECrim &middot; LO 1/2015 &middot; LO 1/2025.</p>"
+    + "<p class='mb-06 fs-12'>El tipo de procedimiento lo determina el Juez seg&uacute;n la pena del delito. "
+    + "La PJ no lo elige, pero debe conocerlo para actuar correctamente (detener/citar, juzgado de destino, urgencia del atestado). "
+    + "Fuentes: arts. 14, 757, 795, 962 LECrim &middot; LO 1/2015 &middot; LO 1/2025.</p>"
     + tabla({clase: "tabla fs-12 mb-08",
       th: "celda-amplia encabezado",
       cabecera: ["Procedimiento", "Base legal", "&Aacute;mbito — pena", "&Oacute;rgano competente", "Actuaci&oacute;n PJ clave"],
@@ -51,7 +55,8 @@ var lecrimData = {
         ]}
       ]})
     + "<div class='caja-nota mt-05'>"
-    + "<strong class='c-marino'>Regla pr&aacute;ctica:</strong> La PJ no elige el procedimiento &mdash; lo determina el Juez. La PJ identifica el tipo de delito, act&uacute;a en consecuencia (detener/citar) y remite el atestado al juzgado competente. En duda entre abreviado y r&aacute;pido: al Juzgado de Guardia."
+    + "<strong class='c-marino'>Regla pr&aacute;ctica:</strong> La PJ no elige el procedimiento &mdash; lo determina el Juez. "
+    + "La PJ identifica el tipo de delito, act&uacute;a en consecuencia (detener/citar) y remite el atestado al juzgado competente. En duda entre abreviado y r&aacute;pido: al Juzgado de Guardia."
     + "</div>",
 
   policía: "<h3>Policía Judicial (Arts. 282-298 LECrim)</h3>" + TBL
@@ -190,7 +195,8 @@ var lecrimData = {
     + tr("Art. 802", "Recursos: apelaci&oacute;n ante la Audiencia Provincial. LO 1/2025: el acusado puede pedir declarar en &uacute;ltimo lugar (art. 701 LECrim).")
     + TBE
     + "<div class=\"mt-06 p-06-08 bg-ambar borde r-4 fs-11\">"
-    + "<strong class=\"c-ambar\">Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
+    + "<strong class=\"c-ambar\">Atenci&oacute;n allanamiento/usurpaci&oacute;n:</strong> La LO 1/2025 a&ntilde;ade estos delitos al art. 795 LECrim, pero el art. 202 CP sigue siendo competencia del Tribunal del Jurado (LOTJ art. 1). "
+    + "La dualidad no resuelta puede generar conflictos competenciales hasta que se reforme la LOTJ."
     + "</div>",
 
   abreviado: "<h3>Procedimiento abreviado (Arts. 757-794 LECrim)</h3>"
