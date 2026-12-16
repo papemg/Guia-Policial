@@ -7,18 +7,18 @@
 // La lista y la VERSION las escribe herramientas/versiones.js: no las edites a mano.
 
 // <precarga>
-var VERSION = "c9c1542d69";
+var VERSION = "4820e14ed5";
 var PRECARGA = [
   "css/estilos.css?v=619be3ac",
   "css/contenido.css?v=adaa6f73",
   "js/ayudas.js?v=91a98b6d",
-  "datos/codigo-penal.js?v=d14d5733",
+  "datos/codigo-penal.js?v=fdfbbb6c",
   "datos/lecrim.js?v=968b2ddc",
   "datos/losc.js?v=1bd326a9",
   "datos/libro1.js?v=9c818628",
   "datos/ises.js?v=0a45cc5e",
   "datos/leyes.js?v=de4a3e15",
-  "datos/practico.js?v=9a140f98",
+  "datos/practico.js?v=10df029f",
   "js/app.js?v=d52f8552",
   "manifest.webmanifest",
   "iconos/apple-touch-icon.png",

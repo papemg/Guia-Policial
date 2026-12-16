@@ -14,13 +14,17 @@ var practicoData = {
 
   amenazas: "<h3>Amenazas y Coacciones</h3>"
     + pracHead()
-    + prac('rojo','169','Amenazas condicionales de delito grave','S&#237;','Ord.','Detenci&#243;n. Documentar medio (verbal, escrito, WhatsApp, redes). Preservar capturas. Testigos.')
-    + prac('rojo','170','Amenaza condicional de mal que no sea delito','S&#237;','Abrev.','<strong>Circ.: detener si riesgo inmediato para la v&#237;ctima o el autor puede fugarse.</strong> Si no hay riesgo y se conoce identidad: citar. Documentar y recabar pruebas digitales.')
-    + prac('rojo','171.1','Amenaza no condicional','S&#237;','Abrev.','<strong>Circ.: detener si la amenaza es grave, reciente y hay riesgo de reiteraci&#243;n.</strong> Si el autor est&#225; identificado y no hay riesgo inmediato: citar. Si relaci&#243;n afectiva: art. 171.4 VG &#8594; detenci&#243;n y JVM.')
-    + prac('rojo','171.4','Amenaza leve VG (a pareja o expareja mujer)','S&#237;','R&#225;pido','Detenci&#243;n. Atestado al JVM. VPER VioG&#233;n. Orden de protecci&#243;n si procede.')
-    + prac('rojo','172.1','Coacci&#243;n (impedir hacer lo que la ley no proh&#237;be)','S&#237;','Abrev.','<strong>Circ.: detener si la coacci&#243;n est&#225; en curso o hay riesgo de que contin&#250;e.</strong> Si ya ces&#243; y el autor est&#225; identificado: citar. Documentar el acto de coacci&#243;n.')
-    + prac('rojo','172.2','Coacci&#243;n leve VG (a pareja o expareja mujer)','S&#237;','R&#225;pido','Detenci&#243;n. Atestado al JVM. Igual que 171.4.')
-    + prac('rojo','172 ter','Acecho/stalking (vigilancia, persecuci&#243;n reiterada)','S&#237;','Abrev.','<strong>Circ.: raramente flagrante. Se detiene si se sorprende al autor en el momento del acecho o hay riesgo grave.</strong> Lo habitual es documentar el patr&#243;n y citar. Prueba digital fundamental.')
+    + prac('amarillo','169.2','Amenaza de un mal que es delito (matar, lesionar, quemar el coche…), sin condición','Sí','Abrev.','Detención si es flagrante o hay riesgo para la víctima. Documentar el medio (verbal, escrito, WhatsApp, redes). Preservar capturas. Testigos.')
+    + prac('amarillo','169.1','Amenaza condicional de un mal que es delito: exige dinero o cualquier otra condición','Sí','Abrev.','Detención. Prisión 1–5 años si consigue lo exigido; 6 meses – 3 años si no. Mitad superior si es por escrito, teléfono u otro medio. Documentar la condición exigida.')
+    + prac('amarillo','171.1','Amenaza condicional de un mal que no es delito','Sí','Abrev.','<strong>Circ.: detener si hay riesgo inmediato para la víctima o el autor puede fugarse.</strong> Si no hay riesgo y se conoce su identidad: citar. Documentar y recabar pruebas digitales.')
+    + prac('amarillo','171.2','Chantaje: exige dinero a cambio de no revelar hechos de la vida privada o familiar','Sí','Abrev.','Detención si se le sorprende en la entrega o hay riesgo. Preservar los mensajes y, si se pacta una entrega, coordinar con la unidad de investigación.')
+    + prac('amarillo','171.4','Amenaza leve VG (a esposa o expareja mujer) o a persona vulnerable conviviente','Sí','Rápido','Detención. Atestado al JVM. VPER VioGén. Orden de protección si procede.')
+    + prac('amarillo','171.5','Amenaza leve con armas o instrumentos peligrosos a familiares o convivientes (art. 173.2)','Sí','Rápido','Detención. Intervenir el arma o instrumento. Atestado al Juzgado de Guardia (al JVM si la víctima es pareja o expareja mujer).')
+    + prac('verde','171.7','Amenaza leve (fuera de los casos anteriores)','No','Leve','<strong>Solo con denuncia del agraviado</strong>, salvo familiares o convivientes del art. 173.2. No se detiene (art. 495 LECrim). Identificar y citar a juicio por delito leve.')
+    + prac('amarillo','172.1','Coacción: impedir con violencia hacer lo que la ley no prohíbe, u obligar a hacer lo que no se quiere','Sí','Abrev.','<strong>Circ.: detener si la coacción está en curso o hay riesgo de que continúe.</strong> Si ya cesó y el autor está identificado: citar. Mitad superior si impide un derecho fundamental o el disfrute de la vivienda (por ejemplo, cambiar la cerradura al inquilino).')
+    + prac('amarillo','172.2','Coacción leve VG (a esposa o expareja mujer) o a persona vulnerable conviviente','Sí','Rápido','Detención. Atestado al JVM. Igual que 171.4.')
+    + prac('verde','172.3','Coacción leve (fuera de los casos anteriores)','No','Leve','Solo con denuncia del agraviado, salvo familiares o convivientes del art. 173.2. Identificar y citar.')
+    + prac('amarillo','172 ter','Acecho/stalking (vigilancia, persecución reiterada)','Sí','Abrev.','<strong>Circ.: raramente flagrante. Se detiene si se sorprende al autor en el momento del acecho o hay riesgo grave.</strong> Lo habitual es documentar el patrón y citar. Prueba digital fundamental.')
     + "</tbody></table>",
 
   agresion_sexual: "<h3>Agresi&#243;n Sexual (LO 10/2022 + LO 4/2023)</h3>"
